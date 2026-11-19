@@ -6,6 +6,7 @@
 extern DocumentCollection* load_collection(const char *folder_path);
 extern void free_collection(DocumentCollection *coll);
 extern void print_collection_stats(const DocumentCollection *coll);
+extern Document* get_document_by_id(DocumentCollection *coll, int doc_id);
 
 void show_menu() {
     printf("\n===== Document Search & IR System =====\n");
@@ -26,13 +27,18 @@ int main() {
     while (1) {
         show_menu();
         
-        if (scanf("%d", &choice) != 1) {
+        if (scanf(" %d", &choice) != 1) {
             printf("Invalid input! Please enter a number.\n");
             while (getchar() != '\n'); 
             continue;
         }
 
-        switch (choice) {   // <---- 看这里，这个大括号是必须的！
+        if (choice != 1 && choice != 7 && collection == NULL) {
+            printf("Error: Please load the document collection first (Option 1).\n");
+            continue; 
+        }
+
+        switch (choice) {
             case 1:
                 printf("Loading documents from 'data' folder...\n");
                 collection = load_collection("data"); 
@@ -47,7 +53,24 @@ int main() {
                 print_collection_stats(collection); 
                 break;
             case 4:
-            case 5:
+            case 5: {
+                int id;
+                printf("Enter Document ID to view: ");
+                if (scanf("%d", &id) == 1) {
+                    Document *doc = get_document_by_id(collection, id);
+                    if (doc != NULL) {
+                        printf("\n--- Document %d: %s ---\n", doc->doc_id, doc->filename);
+                        printf("%s\n", doc->text);
+                        printf("----------------------------\n");
+                    } else {
+                        printf("Document with ID %d not found.\n", id);
+                    }
+                } else {
+                    printf("Invalid ID input.\n");
+                    while(getchar() != '\n'); // 清理垃圾输入
+                }
+                break;
+            }
             case 6:
                 printf("Not implemented yet.\n");
                 break;
@@ -59,7 +82,7 @@ int main() {
                 return 0; 
             default:
                 printf("Invalid choice, try again.\n");
-        } // <---- 这个用来关 switch
-    } // <---- 这个用来关 while
+        } 
+    } 
     return 0; 
-} // <---- 这个用来关 main
+} 
