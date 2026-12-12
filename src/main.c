@@ -32,7 +32,7 @@ int main() {
             while (getchar() != '\n'); 
             continue;
         }
-
+ 
         if (choice != 1 && choice != 7 && collection == NULL) {
             printf("Error: Please load the document collection first (Option 1).\n");
             continue; 
