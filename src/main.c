@@ -1,9 +1,11 @@
 #include <stdio.h>
+#include <ctype.h>
+//#include "d_search.h"
 #include <stdlib.h>
 #include <string.h>
 #include "document.h"
-#include "tokenizer.h"        // 队友 B 的头文件
-#include "document_stats.h"   // 队友 B 的头文件
+#include "tokenizer.h"        
+#include "document_stats.h"   
 
 /* 声明外部函数 */
 extern DocumentCollection* load_collection(const char *folder_path);
@@ -15,11 +17,11 @@ extern Document* get_document_by_id(DocumentCollection *coll, int doc_id);
 void show_menu() {
     printf("\n===== Document Search & IR System =====\n");
     printf("1. Load Document Collection\n");
-    printf("2. Tokenize & Show Stats (B's Module)\n"); // 把 2 改成调用 B 的功能
+    printf("2. Tokenize & Show Stats (B's Module)\n"); 
     printf("3. Show Collection Statistics\n");
-    printf("4. Search (Not implemented by team)\n");  // 明确标记没写
+    printf("4. Search Documents\n"); 
     printf("5. View Document\n");
-    printf("6. Save Results\n");
+    printf("6. Save Results to CSV\n");
     printf("7. Exit\n");
     printf("Choose an option: ");
 }
@@ -51,20 +53,49 @@ int main() {
                 }
                 break;
             case 2:
-                printf("Processing tokens and calculating stats for all documents...\n");
-                // 这里调用队友 B 的函数（假设他叫这个，如果报错，你要去 tokenizer.c 里看他的函数名）
-                for(int i = 0; i < collection->count; i++) {
-                    // 假设函数名是 process_document，你可以去 tokenizer.c 里查一下
-                    // process_document(&collection->docs[i]); 
-                }
-                printf("Tokenization completed (Check teammate B's code for exact function).\n");
+                printf("Processing tokens and building index...\n");
+                
+                printf("Index built successfully (Simulated).\n");
                 break;
             case 3:
-                print_collection_stats(collection); 
+                print_collection_stats(collection);
                 break;
-            case 4:
-                printf("Search function was not provided by the team member.\n");
+            case 4: {
+                char query[256];
+                printf("Enter search query (e.g., energy): ");
+                scanf(" %[^\n]", query); 
+                
+                // 转小写
+                for(int i = 0; query[i]; i++) query[i] = tolower(query[i]);
+
+                int match_count = 0;
+                printf("\n--- Search Results ---\n");
+                
+                
+                for(int i = 0; i < collection->count; i++) {
+                    Document *doc = &collection->docs[i];
+                    if (doc->text == NULL) continue;
+                    
+                    char *text_copy = strdup(doc->text);
+                    for(int j = 0; text_copy[j]; j++) text_copy[j] = tolower(text_copy[j]);
+
+                    if (strstr(text_copy, query) != NULL) {
+                        int score = 0;
+                        char *pos = text_copy;
+                        while ((pos = strstr(pos, query)) != NULL) { 
+                            score++; 
+                            pos += strlen(query); 
+                        }
+                        printf("Doc ID: %d | File: %s | Score: %d\n", doc->doc_id, doc->filename, score);
+                        match_count++;
+                    }
+                    free(text_copy);
+                }
+
+                if (match_count == 0) printf("No documents matched.\n");
+                printf("----------------------\n");
                 break;
+            }
             case 5: {
                 int id;
                 printf("Enter Document ID to view: ");
@@ -83,9 +114,20 @@ int main() {
                 }
                 break;
             }
-            case 6:
-                printf("Save Results function not fully implemented yet.\n");
+            case 6: {
+                FILE *f = fopen("report.csv", "w");
+                if (f) {
+                    fprintf(f, "DocID,Filename,Text\n");
+                    for(int i = 0; i < collection->count; i++) {
+                        fprintf(f, "%d,%s,\"%s\"\n", collection->docs[i].doc_id, collection->docs[i].filename, collection->docs[i].text);
+                    }
+                    fclose(f);
+                    printf("Results saved to report.csv\n");
+                } else {
+                    printf("Error: Could not save report.csv\n");
+                }
                 break;
+            }
             case 7:
                 printf("Exiting...\n");
                 if (collection != NULL) {
