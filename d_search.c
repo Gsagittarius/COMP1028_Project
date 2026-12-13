@@ -3,6 +3,7 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <string.h>
+
 void d_free_search_results(DSearchResults *results)
 {
     if (results == NULL) {
@@ -268,10 +269,10 @@ static int normalize_and_deduplicate(DQuery *query)
 
 DStatus d_search_run(const char *raw_query,
                      size_t top_n,
-                     DTokenizerFn tokenizer,// 将原始查询字符串分词为规范化术语的函数指针
-                     void *tokenizer_context,//在search.h中有说
-                     DIndexLookupFn lookup,
-                     void *index_context,//索引查找要用的上下文
+                     DTokenizerFn tokenizer,// 把查询串切成规范术语的回调
+                     void *tokenizer_context,// 上面这个回调要用的上下文
+                     DIndexLookupFn lookup,// 术语 -> posting 链的回调
+                     void *index_context,// 上面这个回调要用的上下文
                      DSearchResults *results)
 {
     DQuery query;
@@ -284,6 +285,7 @@ DStatus d_search_run(const char *raw_query,
 
     results->items = NULL;// 初始化results的items为NULL，表示还没有分配内存
     results->count = 0;
+    results->capacity = 0;// 容量也要一起清掉，否则旧容量会让后面误以为已有缓冲可用
 
     if (raw_query == NULL || tokenizer == NULL || lookup == NULL) {
         return D_STATUS_INVALID_ARGUMENT;
@@ -292,10 +294,11 @@ DStatus d_search_run(const char *raw_query,
     memset(&query, 0, sizeof(query));
     memset(&map, 0, sizeof(map));// 初始化query和map结构体为0，确保所有成员变量都被初始化
 
-    if (!tokenizer(tokenizer_context, raw_query, &query)) // 调用tokenizer函数将原始查询字符串分词为规范化术语，如果返回0，则表示分词失败
+    if (!tokenizer(tokenizer_context, raw_query, &query)) // 分词失败直接返回错误
     {
         return D_STATUS_TOKENIZER_ERROR;
     }
+    if (query.count == 0) // 分词成功但一个有效术语都没取到，同样按分词失败处理
     {
         return D_STATUS_TOKENIZER_ERROR;
     }
@@ -304,7 +307,7 @@ DStatus d_search_run(const char *raw_query,
         return D_STATUS_LIMIT_EXCEEDED;
     }
 
-    for (term_index = 0; term_index < query.count; term_index++) //拿到每个规范化术语，调用lookup函数查找索引，返回一个指向DPosting链表的指针，然后遍历链表，将每个文档的term_frequency累加到DSearchResults中
+    for (term_index = 0; term_index < query.count; term_index++) // 每个术语取出它的 posting 链，把各文档的词频累加进去
     {
         const DPosting *posting = lookup(index_context,
                                          query.terms[term_index]);
@@ -315,11 +318,11 @@ DStatus d_search_run(const char *raw_query,
                              results,
                              posting->document_id,
                              posting->term_frequency))// 将posting中的document_id和term_frequency添加到map和results中，如果返回0，则表示内存分配失败
-        {
+            {
                 free(map.slots);
                 d_free_search_results(results);
                 return D_STATUS_MEMORY_ERROR;
-        }
+            }
             posting = posting->next;
         }
     }
