@@ -1,0 +1,90 @@
+=== E benchmark driver ===
+Data folder : ..\COMP1028_dataset_E\data
+Stopwords   : stopwords.txt
+CSV output  : results\benchmark_results.csv
+Loaded: doc_001.txt (ID: 1)
+Loaded: doc_002.txt (ID: 2)
+Loaded: doc_003.txt (ID: 3)
+Loaded: doc_004.txt (ID: 4)
+Loaded: doc_005.txt (ID: 5)
+Loaded: doc_006.txt (ID: 6)
+Loaded: doc_007.txt (ID: 7)
+Loaded: doc_008.txt (ID: 8)
+Loaded: doc_009.txt (ID: 9)
+Loaded: doc_010.txt (ID: 10)
+Loaded: doc_011.txt (ID: 11)
+Loaded: doc_012.txt (ID: 12)
+Loaded: doc_013.txt (ID: 13)
+Loaded: doc_014.txt (ID: 14)
+Loaded: doc_015.txt (ID: 15)
+Loaded: doc_016.txt (ID: 16)
+Loaded: doc_017.txt (ID: 17)
+Loaded: doc_018.txt (ID: 18)
+Loaded: doc_019.txt (ID: 19)
+Loaded: doc_020.txt (ID: 20)
+Loaded: doc_021.txt (ID: 21)
+Loaded: doc_022.txt (ID: 22)
+Loaded: doc_023.txt (ID: 23)
+Loaded: doc_024.txt (ID: 24)
+Loaded: doc_025.txt (ID: 25)
+Loaded: doc_026.txt (ID: 26)
+Loaded: doc_027.txt (ID: 27)
+Loaded: doc_028.txt (ID: 28)
+Loaded: doc_029.txt (ID: 29)
+Loaded: doc_030.txt (ID: 30)
+Loaded: doc_031.txt (ID: 31)
+Loaded: doc_032.txt (ID: 32)
+Loaded: doc_033.txt (ID: 33)
+Loaded: doc_034.txt (ID: 34)
+Loaded: doc_035.txt (ID: 35)
+Loaded: doc_036.txt (ID: 36)
+Loaded: doc_037.txt (ID: 37)
+Loaded: doc_038.txt (ID: 38)
+Loaded: doc_039.txt (ID: 39)
+Loaded: doc_040.txt (ID: 40)
+Loaded: doc_041.txt (ID: 41)
+Loaded: doc_042.txt (ID: 42)
+Loaded: doc_043.txt (ID: 43)
+Loaded: doc_044.txt (ID: 44)
+Loaded: doc_045.txt (ID: 45)
+Loaded: doc_046.txt (ID: 46)
+Loaded: doc_047.txt (ID: 47)
+Loaded: doc_048.txt (ID: 48)
+Loaded: doc_049.txt (ID: 49)
+Loaded: doc_050.txt (ID: 50)
+Loaded: doc_051.txt (ID: 51)
+Loaded: doc_052.txt (ID: 52)
+Loaded 52 documents.
+Loaded 100 stopwords.
+Corpus terms (stopword-filtered): 111874
+Building inverted index...
+Index built in 6675.00 ms: 15560 terms, 38641 postings.
+
+=== Benchmark: linear scan vs inverted index ===
+Documents: 52, indexed terms: 15560, postings: 38641
+Index build time (measured in this run): 6675.00 ms
+Queries: 14 (5 common + up to 5 rare + up to 5 multi-term)
+Measuring (baseline repeats=3, index repeats=100)...
+
+Method             Avg (ms)     P95 (ms)     Max (ms) Throughput (q/s)
+Linear scan         23.3095      29.6667      29.6667             42.9
+Index search         0.0164       0.0400       0.0400          60869.6
+Speed-up (average): 1418.84x
+Estimated index memory: 802.0 KB
+
+Per-query timings (ms):
+ID   Query                    Type           Linear        Index
+1    one                      common        26.6667       0.0100
+2    more                     common        26.0000       0.0000
+3    new                      common        26.6667       0.0100
+4    two                      common        22.6667       0.0100
+5    where                    common        24.0000       0.0000
+6    zzzoh                    rare          21.6667       0.0400
+7    zymos                    rare          22.3333       0.0400
+8    zwww                     rare          25.3333       0.0400
+9    zw                       rare          29.6667       0.0300
+10   zvlg0                    rare          19.3333       0.0300
+11   one more                 multi         16.6667       0.0000
+12   more new                 multi         18.6667       0.0000
+13   new two                  multi         22.0000       0.0100
+14   two where                multi         24.6667       0.0100

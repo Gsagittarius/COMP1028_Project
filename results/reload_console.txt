@@ -1,0 +1,187 @@
+COMP1028 Document Search & IR System
+Stopwords and documents are read relative to the current directory.
+
+===== Document Search & IR System =====
+ 1. Load Document Collection
+ 2. Build Inverted Index
+ 3. Show Collection / Index Statistics
+ 4. Search
+ 5. View Document
+ 6. Save Last Search Results (report.csv)
+ 7. Save Index (index.txt)
+ 8. Load Index (index.txt)
+ 9. Run Benchmark (linear scan vs index)
+10. Run Evaluation (Precision@K / Recall@K / MRR)
+ 0. Exit
+Choose an option: Loading documents from 'data' folder...
+Loaded: doc01.txt (ID: 1)
+Loaded: doc02.txt (ID: 2)
+Loaded: doc03.txt (ID: 3)
+Loaded: doc_001.txt (ID: 4)
+Loaded: doc_002.txt (ID: 5)
+Loaded: doc_003.txt (ID: 6)
+Loaded: doc_004.txt (ID: 7)
+Loaded: doc_005.txt (ID: 8)
+Loaded: doc_006.txt (ID: 9)
+Loaded: doc_007.txt (ID: 10)
+Loaded: doc_008.txt (ID: 11)
+Loaded: doc_009.txt (ID: 12)
+Loaded: doc_010.txt (ID: 13)
+Loaded: doc_011.txt (ID: 14)
+Loaded: doc_012.txt (ID: 15)
+Loaded: doc_013.txt (ID: 16)
+Loaded: doc_014.txt (ID: 17)
+Loaded: doc_015.txt (ID: 18)
+Loaded: doc_016.txt (ID: 19)
+Loaded: doc_017.txt (ID: 20)
+Loaded: doc_018.txt (ID: 21)
+Loaded: doc_019.txt (ID: 22)
+Loaded: doc_020.txt (ID: 23)
+Loaded: doc_021.txt (ID: 24)
+Loaded: doc_022.txt (ID: 25)
+Loaded: doc_023.txt (ID: 26)
+Loaded: doc_024.txt (ID: 27)
+Loaded: doc_025.txt (ID: 28)
+Loaded: doc_026.txt (ID: 29)
+Loaded: doc_027.txt (ID: 30)
+Loaded: doc_028.txt (ID: 31)
+Loaded: doc_029.txt (ID: 32)
+Loaded: doc_030.txt (ID: 33)
+Loaded: doc_031.txt (ID: 34)
+Loaded: doc_032.txt (ID: 35)
+Loaded: doc_033.txt (ID: 36)
+Loaded: doc_034.txt (ID: 37)
+Loaded: doc_035.txt (ID: 38)
+Loaded: doc_036.txt (ID: 39)
+Loaded: doc_037.txt (ID: 40)
+Loaded: doc_038.txt (ID: 41)
+Loaded: doc_039.txt (ID: 42)
+Loaded: doc_040.txt (ID: 43)
+Loaded: doc_041.txt (ID: 44)
+Loaded: doc_042.txt (ID: 45)
+Loaded: doc_043.txt (ID: 46)
+Loaded: doc_044.txt (ID: 47)
+Loaded: doc_045.txt (ID: 48)
+Loaded: doc_046.txt (ID: 49)
+Loaded: doc_047.txt (ID: 50)
+Loaded: doc_048.txt (ID: 51)
+Loaded: doc_049.txt (ID: 52)
+Loaded: doc_050.txt (ID: 53)
+Loaded: doc_051.txt (ID: 54)
+Loaded: doc_052.txt (ID: 55)
+Loaded 100 stopwords from stopwords.txt.
+
+--- Collection Statistics ---
+Documents:                    55
+Total indexed terms:          82421
+Average terms per document:   1498.56
+------------------------------
+Next step: option 2 builds the inverted index.
+
+===== Document Search & IR System =====
+ 1. Load Document Collection
+ 2. Build Inverted Index
+ 3. Show Collection / Index Statistics
+ 4. Search
+ 5. View Document
+ 6. Save Last Search Results (report.csv)
+ 7. Save Index (index.txt)
+ 8. Load Index (index.txt)
+ 9. Run Benchmark (linear scan vs index)
+10. Run Evaluation (Precision@K / Recall@K / MRR)
+ 0. Exit
+Choose an option: Loading documents from 'data' folder...
+Loaded: doc01.txt (ID: 1)
+Loaded: doc02.txt (ID: 2)
+Loaded: doc03.txt (ID: 3)
+Loaded: doc_001.txt (ID: 4)
+Loaded: doc_002.txt (ID: 5)
+Loaded: doc_003.txt (ID: 6)
+Loaded: doc_004.txt (ID: 7)
+Loaded: doc_005.txt (ID: 8)
+Loaded: doc_006.txt (ID: 9)
+Loaded: doc_007.txt (ID: 10)
+Loaded: doc_008.txt (ID: 11)
+Loaded: doc_009.txt (ID: 12)
+Loaded: doc_010.txt (ID: 13)
+Loaded: doc_011.txt (ID: 14)
+Loaded: doc_012.txt (ID: 15)
+Loaded: doc_013.txt (ID: 16)
+Loaded: doc_014.txt (ID: 17)
+Loaded: doc_015.txt (ID: 18)
+Loaded: doc_016.txt (ID: 19)
+Loaded: doc_017.txt (ID: 20)
+Loaded: doc_018.txt (ID: 21)
+Loaded: doc_019.txt (ID: 22)
+Loaded: doc_020.txt (ID: 23)
+Loaded: doc_021.txt (ID: 24)
+Loaded: doc_022.txt (ID: 25)
+Loaded: doc_023.txt (ID: 26)
+Loaded: doc_024.txt (ID: 27)
+Loaded: doc_025.txt (ID: 28)
+Loaded: doc_026.txt (ID: 29)
+Loaded: doc_027.txt (ID: 30)
+Loaded: doc_028.txt (ID: 31)
+Loaded: doc_029.txt (ID: 32)
+Loaded: doc_030.txt (ID: 33)
+Loaded: doc_031.txt (ID: 34)
+Loaded: doc_032.txt (ID: 35)
+Loaded: doc_033.txt (ID: 36)
+Loaded: doc_034.txt (ID: 37)
+Loaded: doc_035.txt (ID: 38)
+Loaded: doc_036.txt (ID: 39)
+Loaded: doc_037.txt (ID: 40)
+Loaded: doc_038.txt (ID: 41)
+Loaded: doc_039.txt (ID: 42)
+Loaded: doc_040.txt (ID: 43)
+Loaded: doc_041.txt (ID: 44)
+Loaded: doc_042.txt (ID: 45)
+Loaded: doc_043.txt (ID: 46)
+Loaded: doc_044.txt (ID: 47)
+Loaded: doc_045.txt (ID: 48)
+Loaded: doc_046.txt (ID: 49)
+Loaded: doc_047.txt (ID: 50)
+Loaded: doc_048.txt (ID: 51)
+Loaded: doc_049.txt (ID: 52)
+Loaded: doc_050.txt (ID: 53)
+Loaded: doc_051.txt (ID: 54)
+Loaded: doc_052.txt (ID: 55)
+Loaded 100 stopwords from stopwords.txt.
+
+--- Collection Statistics ---
+Documents:                    55
+Total indexed terms:          82421
+Average terms per document:   1498.56
+------------------------------
+Next step: option 2 builds the inverted index.
+
+===== Document Search & IR System =====
+ 1. Load Document Collection
+ 2. Build Inverted Index
+ 3. Show Collection / Index Statistics
+ 4. Search
+ 5. View Document
+ 6. Save Last Search Results (report.csv)
+ 7. Save Index (index.txt)
+ 8. Load Index (index.txt)
+ 9. Run Benchmark (linear scan vs index)
+10. Run Evaluation (Precision@K / Recall@K / MRR)
+ 0. Exit
+Choose an option: Enter Document ID to view: 
+--- Document 1: doc01.txt ---
+Renewable energy is good
+--- indexed terms: 3, unique terms: 3 ---
+
+===== Document Search & IR System =====
+ 1. Load Document Collection
+ 2. Build Inverted Index
+ 3. Show Collection / Index Statistics
+ 4. Search
+ 5. View Document
+ 6. Save Last Search Results (report.csv)
+ 7. Save Index (index.txt)
+ 8. Load Index (index.txt)
+ 9. Run Benchmark (linear scan vs index)
+10. Run Evaluation (Precision@K / Recall@K / MRR)
+ 0. Exit
+Choose an option: Exiting...
