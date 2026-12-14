@@ -212,16 +212,17 @@ E07, E10.
 
 ## Git commits and PR
 
-The commit history on `feature/e-dataset-benchmark-evaluation` is the evidence;
-use `git log --oneline --stat` to list it.  The intended split is:
+Three commits on `feature/e-dataset-benchmark-evaluation`:
 
-1. `feat(dataset): add 52-document 20 Newsgroups subset (111,874 words)`
-2. `feat(benchmark): add linear-scan vs inverted-index benchmark harness`
-3. `feat(evaluation): add Cranfield P@K/R@K/MRR evaluation`
-4. `test: add query-category and edge-case test plan`
-5. `docs: add E report sections, evidence log and AI usage log`
+| Commit | Message |
+|---|---|
+| `c335099` | `fix(integration): connect menu to bridge/index and harden loader` |
+| `8f0d8e8` | `feat(dataset): add 52-document 20 Newsgroups corpus (111,874 words)` |
+| `cf79ae1` | `feat(evaluation): add benchmark, Cranfield evaluation, tests and evidence` |
 
 - Repository: `https://github.com/Gsagittarius/COMP1028_Project`
 - Branch: `feature/e-dataset-benchmark-evaluation`
-- PR: open against the branch that contains A's merged integration (not the old
-  `main` snapshot), request review from A, do not self-merge.
+- Pull request: `https://github.com/Gsagittarius/COMP1028_Project/pull/1`
+  (base `D`, reviewer `@Gsagittarius`)
+- `main` was not chosen as the base because it still contains the simulated
+  menu; branch `D` contains D's `bridge.c` and is the latest integration branch.
