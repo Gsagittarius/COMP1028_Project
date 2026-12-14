@@ -1,0 +1,264 @@
+Commercial Space News #22
+
+COMMERCIAL SPACE NEWS/SPACE TECHNOLOGY INVESTOR NUMBER 22
+
+   This is number twenty-two in an irregular series on commercial 
+space activities.  The commentaries included are my thoughts on 
+these developments.  
+
+   Sigh... as usual, I've gotten behind in getting this column 
+written.  I can only plead the exigency of the current dynamics in 
+the space biz.  This column is put together at lunch hour and after 
+the house quiets down at night, so data can quickly build up if 
+there's a lot of other stuff going on.  I've complied a lot of 
+information and happenings since the last column, so I'm going to 
+have to work to keep this one down to a readable length.  Have fun! 
+
+CONTENTS:
+1- US COMMERCIAL SPACE SALES FLATTEN IN 1993
+2- DELTA WINS TWO KEY LAUNCH CONTRACTS
+3- COMMERCIAL REMOTE SENSING VENTURE GETS DOC "GO-AHEAD"
+4- INVESTMENT FIRM CALLS GD'S SPACE BIZ "STILL A GOOD INVESTMENT" 
+5- ARIANE PREDICTS DIP IN LAUNCH DEMAND
+6- NTSB INVESTIGATES PEGASUS LAUNCH OVER ABORTED ABORT
+7- ANOTHER PEGASUS COMPETITOR IS ANNOUNCED
+8- GEORGIA LAUNCH SITE DROPPED FROM PLANNING
+9- SPAIN'S CAPRICORNIA LAUNCHER STILL PROCEEDING
+10- PACASTRO SIGNS LAUNCH RESERVATION WITH SWEDISH SPACE CORP
+11- CHINA AND TAIWAN JOINT SATELLITE VENTURE REPORTED
+12- SOUTH KOREA ANNOUNCES NATIONAL MOVE INTO SPACE TECHNOLOGIES
+13- SPACE TECHNOLOGY INDEXES THROUGH MARCH
+FINAL NOTES
+  
+ARTICLES
+--------------------------------------------------------------------
+1- US COMMERCIAL SPACE SALES FLATTEN IN 1993
+   The US Department of Commerce projects US commercial space sales 
+will remain flat in 1993, with current data showing only a 2 percent 
+growth over 1992.  As published in "US Industrial Outlook 1993" 
+(which was released in January), revenues from the 1993 US space 
+business are currently projected to be about $4,890 M. 
+   In contrast to previous years when US commercial space sales had 
+shown double digits growth rates, this year's projected results are 
+driven by the US satellite manufacturing industry, where sales are 
+projected to drop from 12 satellites worth $1,300 M in 1992 to 7 
+satellites worth $ 670 M in 1993.  The US Industrial Outlook also 
+projects U.S. commercial launchers faces flat demand in coming year, 
+and while predicting that 1993 revenues will increase 10 percent to 
+$450 M, future sales will be "adversely affected by the downward 
+revision in Department of Defense launch plans."                           
+   Offsetting flat launch revenues and satellite deliveries, 
+revenues for fixed and mobile satellite services are projected to 
+increase to $1,900 M, primarily driven by increased revenues from 
+broadcast and cable TV networks.  Similarly, remote sensing products 
+and sales are projected to increase to $250 M in 1993 (up 15%). 
+
+ US COMMERCIAL SPACE REVENUES     1989  1990   1991 1992(r) 1993(e)
+ Commercial satellites             900 1,000  1,100  1,300     670
+ Satellite services                750   800  1,200  1,500   1,900
+   Fixed                          (700) (735)(1,115)(1,275) (1,520)
+   Mobile                          (50) ( 65)(   85)(  225) (  380)
+ Satellite ground equip            790   860  1,350  1,400   1,560
+   Mobile equipment                (40)  (85)  (280)  (352)    ???
+ Commercial launches               150   570    380    450     450
+ Remote sensing data and services  125   155    190    215     250
+ Private microgravity research lab  --    --     --     --      60
+                                 ===== =====  ======  =====   =====
+   TOTAL ANNUAL REVENUES         2,715 3,385   4,220  4,815   4,890
+        (r) = revised data for 1992   (e) = estimated data for 1993
+   [Commentary: This is the first look at how the US commercial 
+space industry is expected to do in 1993.  In general, not a bad 
+report -- with most of the bad news concentrated in the satellite 
+manufacturing area.  There, changes of only a few satellites worth 
+$100 M or so apiece can substantially influence the annual 
+projection.  If we look forward over several years, this market 
+sector should retain strong sales as US firms have been very 
+successful in regaining international market share in the satellite 
+business. 
+   Furthermore, sales of satellite ground equipment should go up in 
+the next revision of this data, expected to be released about mid-
+year.  Data on mobile satellite ground equipment sales (including 
+such items as GPS receivers and portable satellite terminals) 
+appears to be missing from the January data set.  DoC usually 
+publishes a listing of  "Space Business Indicators" in mid-year, and 
+the next revision of commercial space revenues should be released 
+then.  I expect the revised revenues should easily top $5,000 M, if 
+the mobile satellite ground equipment are added back into the 
+numbers, and the year should show about a 10% overall market growth. 
+   Looking beyond this year's data, future markets look quite 
+promising.  The DoC projects satellite service revenues could top 
+$3,000 M by 1995 if new mobile satellite services and direct 
+broadcasting are implemented as planned, and that mobile satellite 
+station sales are expected to continue to growth at 15-20 % per year 
+through the mid 1990's.  My numbers are somewhat more pessimistic 
+for near-term market growth, but I agree the trend should be for 
+substantial growth in US commercial space sales over at least the 
+next 5-10 years.  (My pessimism is due to more conservative 
+assumptions on market capture and growth in LEO communications and 
+satellite direct broadcasting services.  I don't believe all of the 
+current players in the yet-to-be-born LEO communications satellite 
+market and in the yet-to-be-proven direct broadcasting market will 
+be financial successes, nor that sales growth will be as explosive 
+as currently projected.) 
+   It should also be noted this year's DoC data is the first 
+release to show revenues from privately funded microgravity research 
+facilities.  The $60 M shown in the Janurary data is primarily for 
+the Spacehab module, planned for launch in April on the Space 
+Shuttle, but also hidden in these numbers are the projected first 
+sales from the COMET orbital launch and recovery experiment module.] 
+
+2- DELTA WINS TWO KEY LAUNCH CONTRACTS
+   McDonnell Douglas Corporation, which builds and markets the Delta 
+launch vehicle has won two important launch contracts.  Motorola 
+Inc. announced in mid February that it had selected the Delta to 
+launch most of the satellites in the 66-satellite Iridium LEO 
+communications constellation, and in mid April, McDonnell Douglas 
+was awarded the USAF Medium Launch Vehicle III contract. 
+   The launch services contract with Motorola for the Iridium 
+constellation launch is for at launch of least 45 Iridium 
+satellites.  Another 21 satellites have been contracted to be 
+launched by Khrunichev Enterprise in Russian on 3 Proton vehicle 
+launches.  These 45 satellites planned for the Delta will be 
+launched 5 at a time,  providing for at least 9 launches.  
+Additional satellites in the Iridium constellation, such as a 
+planned on-orbit spares, may also be launched on Delta.  Although 
+details of the launch services contract were reported to be 
+negotiation, and not yet final. 
+   The USAF MLV contract also went to MDC, bidding a variant of 
+their Delta II launcher.  This contract is only initially worth $7.5 
+million, but establishes a set of launch options for up to 36 
+launches, encompassing launches from 1996 through 2002.  These 
+launches will deploy the next generation of the USAF's Global 
+Positioning System Block IIR navigation satellites, plus other 
+programs.  First option for to meet the USAF launch options is 
+expected to be exercised this year, after which the USAF is expected 
+to request launches of up to 6 Deltas per year for at least 6 years.  
+Under this contract the USAF can also request "launch on demand" 
+services from MDC for the 1996-2002 time period, with a launch to 
+occur within 40 days of the request. 
+    [Commentary:  If these two contracts are fulfilled, they should 
+provide an excellent business base for MDC's Delta launch program 
+through the turn of the century.  Combined, these two contracts have 
+a potential for about 45 launches, worth about $2,200 M to MDC, and 
+sustaining a core business base of $300-400 M/year.  Other contracts 
+for international and commercial payloads, as well as for NASA 
+Medium ELV-class payloads, will add to this business base -- keeping 
+MDC as a viable commerical launch company. 
+    However, it should be noted there are risk elements in these 
+contracts.  Motorola's Iridium LEO communications constellation has 
+not yet received a US Federal Communications Commission license for 
+operation in the U.S., nor has Motorola lined up all the financing 
+and financial partners for the Iridium venture.  Without these 
+approvals or financial backing there will be no Iridium launches.  
+But, hopefully, these uncertainties will be settled this year. 
+   Similarly, the USAF MLV III program has been the target of 
+several Congressional actions which have slowed the production of 
+the GPS Block IIR satellites and deleted the funding for the MLV III 
+program in favor of the USAF NLS/"Spacelifter" program.  At this 
+time, while it appears the MLV III contract will be executed, future 
+funding for the MLV III and other USAF commercial launch contracts 
+is being reconsidered as part of national space launch strategy 
+reviews.  Some opinions expressed from within the Administration and 
+Congress propose cancellation of all "ELV upgrade" programs 
+(including the MLV programs) in favor of the proposed "Spacelifter" 
+program.  Such opinions may have some weight in this year's budget 
+deliberations, particularly as DoD funds will be more difficult to 
+find in the shrinking US Defense budget.] 
+ 
+3- COMMERCIAL REMOTE SENSING VENTURE GETS DOC "GO-AHEAD"
+   The first commercial license to operate a remote sensing 
+satellite was approved in early February by the US Department of 
+Commerce's Office of Space Commerce.  A license was granted to 
+WorldView Imaging Corporation of Oakland, California to build and 
+operate a pair of LEO imaging satellites to provide multi-spectral 
+images of the Earth. 
+   [Commentary:  There has been little data released on this venture 
+by WorldView and the DoC, other than the announcement of the 
+operating and construction license.  This was reported to be at the 
+request of WorldView.  Most industry speculation identifies this new 
+venture as a "Star Wars" spinoff, using SDI-type technology to 
+provide digital Earth sensing data, and heavily integrated into 
+digital GIS databases for remote sensing/GIS users.  Most probable 
+customers for this service include exploration geologists, 
+agricultural planners, and urban planners.  
+   It is noteworthy this is the first commercial venture under the 
+1992 Land Remote Sensing Policy Act.  The Act, as passed last 
+November, provides that remote sensing data gathered from private remote 
+sensing craft may be sold to users at differing prices.  Prior to 
+this act, remote sensing data from all satellites had to be sold to 
+all users at the same prices, and private remote sensing ventures 
+would have had to sell at the government-set Landsat data prices. 
+   There are rumors of several other potential commercial remote 
+sensing ventures working their way through the system at different 
+stages of development.  I think the large Landsat and SPOT satellite 
+systems will provide the majority of the satellite remote sensing 
+data market for the next decade or so.  In contrast to these large, 
+government-sponsored remote sensing systems, smaller market ventures 
+such as WorldView and others can exploit market niches and use 
+innovative technology, and I believe, can find profitability on the 
+margin.  I predict there may be some very interesting ventures 
+appearing in the next year or so.] 
+                 
+4- INVESTMENT FIRM CALLS GD'S SPACE BIZ "STILL A GOOD INVESTMENT" 
+   Wall Street investment house Morgan Stanley thinks General 
+Dynamic's Space Systems Division could still be a moneymaker, 
+despite having failed in the last 3 Atlas launches.  In a recent 
+analyst's report Morgan Stanley said "We are more than ever 
+convinced that if the company can return the Atlas to its historical 
+95%-plus success rate, this will become a highly profitable, cash-
+generating unit."  Based upon discussions with GD's corporate 
+management, Morgan Stanley projects that if the Atlas problems are 
+cleared up the unit could see $70 M in earnings per year by 1995 and 
+$100 M per year by 2000.  This is based upon GD's projection of 
+capturing about 10 Atlas launches per year on the world market. 
+   [Commentary:  Three failures in a row of their launch system has 
+hurt General Dynamic's Space Systems Division.  Since GD has 
+restructured to only keep a very few profitable core businesses, 
+many market pundits have been speculating GD's space business might 
+be next to be sold.  The Morgan Stanley report indicates GD's Space 
+Systems Division has some potential as a moneymaker, despite current 
+problems -- if they can get their act together.  Sales are projected 
+to be about $560 M in 1993, which will probably generate a loss of 
+about $25 M.  If GD can capture their projected share of the space 
+launch market, and if they have managed to clean up the reliability 
+of their Atlas launchers, then they could generate healthy profits 
+from those sales.  But until they demonstrate the Atlas Centaur 
+program is back on track, this division will continue to show 
+substantial losses. 
+   In response to the sell-off rumors, in my opinion, this operation 
+is not a really good candidate for takeover and quick profitability.  
+To do such a takeover, the current set corporate and divisional 
+management would be replaced with another set from outside the firm.  
+In GD SSD's case, to get the division back on track, the management 
+team will have to concentrate hard on the technical problems with 
+the Atlas Centaur, as well as in selling Atlas services.  This would 
+indicate only another firm with experience in rocket launch 
+operations could find such talent in-house, and be able to convince 
+customers to buy their launch services.  Optimally, the firm would 
+have substantial liquid rocket experience, and experience in 
+marketing space technology internationally as well.  Candidates for 
+this might be TRW, Rockwell, Lockheed, and Martin, and possibly 
+McDonnell Douglas and Boeing.  But most of those firms have cash 
+flow problems (MDC), have had a substantial business contraction 
+(Boeing and MDC), are involved with other launch firms (Lockheed), 
+or have taken on substantial debt (Martin).  And coming up with the 
+$700-1500 M purchase price for the division is a big chunk of 
+change for any company.] 
+ 
+5 - ARIANE PREDICTS DIP IN LAUNCH DEMAND
+   Arianespace, the operator of the Ariane launch system, is 
+projecting a dip in launch demand in the late 1990's.  In early 
+February, Arianespace released their annual market survey, which 
+detailed their projection of the space transportation market for the 
+next decade. 
+   Over short run, Arianespace expects to retain their dominant 
+position and sustain a majority share of the launch market.  Of 54 
+international and commercial launches planned through 1995, Ariane 
+holds contracts for 31, General Dynamics' Atlas vehicle holds 14 
+contracts, McDonnell Douglas' Delta holds 7, and Great Wall's Long 
+March vehicle holds 2 launch contracts. 
+   Three-quarters of future launch contracts for which Ariane can 
+compete are projected to come from communications satellites with 
+the remaining 25% split between weather, Earth observation, and 
+scientific satellites.  Most of the future telecommunications demand 
+growth is predicted to come from the Asia/Pacific

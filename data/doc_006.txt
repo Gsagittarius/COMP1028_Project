@@ -1,0 +1,170 @@
+Re: More Cool BMP files??
+
+|Hi, everybody:
+ |    I guess my subject has said it all.  It is getting boring
+ |looking at those same old bmp files that came with Windows.  So,
+ |I am wondering if there is any body has some beautiful bmp file
+ |I can share.  Or maybe somebody can tell me some ftp site for
+ |some bmp files, like some scenery files, some animals files,
+ |etc....  I used to have some, unfortunately i delete them all.
+ |
+ |Anyway could me give me some help, please???
+ |
+
+	In response to a "different" kinda wallpaper, here's what I
+use.  I think the original gif/whatever was called "not_real".  The 
+artist name and logo is in the lower right corner.  You will need VGA
+I think, and I have this sized for 800x600 256 color screens.  Use
+this in your Windows directory and do not tile it.  Hope you enjoy.
+
+BEGIN ----------------------- CUT HERE ---------------
+begin 666 ntreal.bmp
+M0DTV5P<      #8$   H    ( ,  %@"   !  @                     
+M            $    ! @@P![( @ "!A> #!_F   #CD ,56# #D.  !=>_D 
+M4PA: &4H@P"L,1  $U); &N+L0 ($!@ +4WA !,J.0 B/%H 9TJ3 $KKZP 0
+M,;, TD4I /ZGB0!)#UH (0A.  "6E@ I !@ 4B!I " !  !BBZX #!E1 )BV
+M_@"3*1  4FJ) %D8"  )$$H   @( $%5:@ X6XL .@@Y  X9'P  Q<T ^65&
+M !@RQ0 ($%( @[/G '*:QP!*,6D %SI' %L0:@!V4:P *TK2 #$(.0 0*9, 
+M8CV+ &(@>P#',1@ )DUJ ",07@ [BZ\ 8H.C ,GH_P!2$%( 1A!2 "  $ !*
+M$$H .A!* $1?XP Q05( :A@( %I\F@!!,6( I"D0 $$I6@ !"20 4@]B "DY
+M2  (('@ 2A ( "F+BP#_T[4 01]2 'NHUP!:(', (C[+ #E1;  M"   :SF4
+M ! QO0"HQOX $"FD (,@$  6(#$ &    #%ND #^@V8 5'*4 "T ( !Y7K0 
+M2F:# #E*8 #G4#( '2]! !@( 0!)8GH <4^D %PQ>P!%U]< 2@A1 %H(8@"'
+MI?X )UIU #D82@!!(%H &#&M $'%Q0 6"B4 !%!0 &V+_  C$3P 8!AS %\Z
+M@P#,.1H O3$1 "<^8@!9*7, /6^A %!N[  (#Q  :I*]  @8;@ :%W$ 4!TF
+M #D000 I,4( (  ( -Y++0 8,<T &" H &LPBP Q2EL .;JZ $$0"0!*.7, 
+M)#B; 'QFO0"/5DT .UV4 $$(2@ P 2H C2 0 ',8" !:3HD <4&< %$-)  Y
+M5^@ .7^G (N^]@!YI<L 6'*< +K7_@"5R/L ;4J< ! @C0!!670 61AJ %(0
+M6@ 0*9P 6B%J (2NW !):XP 6GRE &,Q@P Y&5( TTTT )PI$  \58, +4YV
+M *PI$  F:7@ ;EJD "- U@ A.;0 ,4%: $,I8P#302  _KR= !TO3 !@*7L 
+M#ATI #2@I0  "#$  *RT #(<< #_Z\T *0 0 &(8"  9*3$ *S]N !HSO0 A
+M+#D -!!> %(88@!2_OX _G16 &*#K0!6/7L /ERD %)SBP!0;_D B[OL /^6
+M=P!:$&( $0\8  D00 !)&%P M#$0 &I3G !J090 :Y2T 'B7_0 0*:P ZUT^
+M $H@80 Y"R@ 53)S '.:O0 A3&$ 4BEJ "P04@ Z5M, &#G. '1<K  N'4L 
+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
+M*2DI

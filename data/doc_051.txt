@@ -1,0 +1,307 @@
+Electronic Journal of the ASA (EJASA) - April 1993
+
+THE ELECTRONIC JOURNAL OF
+                  THE ASTRONOMICAL SOCIETY OF THE ATLANTIC
+
+                       Volume 4, Number 9 - April 1993
+
+                         ###########################
+
+                              TABLE OF CONTENTS
+
+                         ###########################
+
+          * ASA Membership and Article Submission Information
+
+          * The Soviets and Venus, Part 3 - Larry Klaes
+
+                         ###########################
+
+                         ASA MEMBERSHIP INFORMATION
+
+        The Electronic Journal of the Astronomical Society of the Atlantic
+    (EJASA) is published monthly by the Astronomical Society of the
+    Atlantic, Incorporated.  The ASA is a non-profit organization dedicated
+    to the advancement of amateur and professional astronomy and space
+    exploration, as well as the social and educational needs of its members.
+
+        ASA membership application is open to all with an interest in
+    astronomy and space exploration.  Members receive the Journal of the
+    ASA (hardcopy sent through United States Mail - Not a duplicate of this
+    Electronic Journal) and the Astronomical League's REFLECTOR magazine.
+    Members may also purchase discount subscriptions to ASTRONOMY and
+    SKY & TELESCOPE magazines.
+
+        For information on membership, you may contact the Society at any
+    of the following addresses:
+
+        Astronomical Society of the Atlantic (ASA)
+        c/o Center for High Angular Resolution Astronomy (CHARA)
+        Georgia State University (GSU)
+        Atlanta, Georgia  30303
+        U.S.A.
+
+        asa@chara.gsu.edu
+
+        ASA BBS: (404) 321-5904, 300/1200/2400 Baud
+
+        or telephone the Society Recording at (404) 264-0451 to leave your
+    address and/or receive the latest Society news.
+
+        ASA Officers and Council -
+
+        President - Eric Greene
+        Vice President - Jeff Elledge
+        Secretary - Ingrid Siegert-Tanghe
+        Treasurer - Mike Burkhead
+        Directors - Becky Long, Tano Scigliano, Bob Vickers
+        Council - Bill Bagnuolo, Michele Bagnuolo, Don Barry, Bill Black, 
+                  Mike Burkhead, Jeff Elledge, Frank Guyton, Larry Klaes, 
+                  Ken Poshedly, Jim Rouse, Tano Scigliano, John Stauter, 
+                  Wess Stuckey, Harry Taylor, Gary Thompson, Cindy Weaver, 
+                  Bob Vickers
+
+                             ARTICLE SUBMISSIONS
+
+        Article submissions to the EJASA on astronomy and space exploration
+    are most welcome.  Please send your on-line articles in ASCII format to
+    Larry Klaes, EJASA Editor, at the following net addresses or the above
+    Society addresses:
+
+        klaes@verga.enet.dec.com
+        or - ...!decwrl!verga.enet.dec.com!klaes
+        or - klaes%verga.dec@decwrl.enet.dec.com
+        or - klaes%verga.enet.dec.com@uunet.uu.net
+
+        You may also use the above addresses for EJASA back issue requests,
+    letters to the editor, and ASA membership information.
+
+        When sending your article submissions, please be certain to include
+    either a network or regular mail address where you can be reached, a
+    telephone number, and a brief biographical sketch.
+
+        Back issues of the EJASA are also available from the ASA anonymous 
+    FTP site at chara.gsu.edu (131.96.5.29).  Directory: /pub/ejasa
+
+                                DISCLAIMER
+
+        Submissions are welcome for consideration.  Articles submitted,
+    unless otherwise stated, become the property of the Astronomical
+    Society of the Atlantic, Incorporated.  Though the articles will not
+    be used for profit, they are subject to editing, abridgment, and other
+    changes.  Copying or reprinting of the EJASA, in part or in whole, is
+    encouraged, provided clear attribution is made to the Astronomical
+    Society of the Atlantic, the Electronic Journal, and the author(s).
+    Opinions expressed in the EJASA are those of the authors' and not
+    necessarily those of the ASA.  This Journal is Copyright (c) 1993
+    by the Astronomical Society of the Atlantic, Incorporated.
+
+                             THE SOVIETS AND VENUS
+                                     PART 3
+
+                       Copyright (c) 1993 by Larry Klaes
+
+	The author gives permission to any group or individual wishing
+	to distribute this article, so long as proper credit is given,
+        the author is notified, and the article is reproduced in its 
+        entirety.
+
+        To the North Pole!
+
+        On June 2 and 7, 1983, two of the Soviet Union's mighty PROTON 
+    rockets lifted off from the Tyuratam Space Center in the Kazakhstan 
+    Republic.  Aboard those boosters were a new breed of VENERA probe 
+    for the planet Venus. 
+
+        Designated VENERA 15 and 16, the probes were meant not for landing
+    yet more spherical craft on the Venerean surface but to radar map the
+    planet in detail from orbit.  To accomplish this task, the basic
+    VENERA design was modified in numerous areas.  The central bus core
+    was made one meter (39.37 inches) longer to carry the two tons of
+    propellant required for braking into orbit, double the fuel carried by
+    the VENERA 9 and 10 orbiters eight years earlier.  Extra solar panels
+    were added on to give the vehicles more power for handling the large
+    amounts of data which would be created by the radar imaging.  The
+    dish-shaped communications antennae were also made one meter larger 
+    to properly transmit this information to Earth. 
+
+        Atop the buses, where landers were usually placed, were installed
+    the 1.4 by 6-meter (4.62 by 19.8-foot), 300-kilogram (660-pound)
+    POLYUS V side-looking radar antennae.  The radar system, possibly a
+    terrain-imaging version of the nuclear-powered satellites used by 
+    the Soviets for Earth ocean surveillance, would be able to map Venus'
+    surface at a resolution of one to two kilometers (0.62 to 1.2 miles). 
+
+        The Soviet probes' imaging parameters were a vast improvement over
+    the United States PIONEER VENUS Orbiter, which could reveal objects 
+    no smaller than 75 kilometers (45 miles) in diameter.  And while the
+    VENERAs' resolution was comparable to that of similar observations 
+    made by the 300-meter (1,000-foot) Arecibo radio telescope on the 
+    island of Puerto Rico, the orbiters would be examining the northern
+    pole of Venus.  This region was unobtainable by either Arecibo or 
+    PIONEER VENUS and appeared to contain a number of potentially 
+    interesting geological features worthy of investigation.
+
+        On October 10, 1983, after an interplanetary journey of 330 
+    million kilometers (198 million miles) and two mid-course corrections, 
+    VENERA 15 fired its braking rockets over Venus to place itself in a 
+    polar orbit 1,000 by 65,000 kilometers (600 by 39,000 miles) around 
+    the planet, completing one revolution every twenty-four hours.  VENERA 
+    16 followed suit four days later.  The twin probes thus became Venus' 
+    first polar-circling spacecraft.
+
+        Radar operations began on October 16 for VENERA 15 and October 20 
+    for VENERA 16.  For up to sixteen minutes every orbit over the north
+    pole, the probes would make a radar sweep of the surface 150 kilometers 
+    (ninety miles) wide and nine thousand kilometers (5,400 miles) long.  
+    The craft would then head out to the highest part of their orbits over 
+    the south pole to recharge their batteries and transmit the data back 
+    to two large Soviet antennae on Earth.  Each strip of information took 
+    eight hours to process by computer.  By the end of their main missions 
+    in July of 1984, the VENERAs had mapped 115 million square kilometers 
+    (46 million square miles), thirty percent of the entire planet.
+
+        VENERA 15 and 16 revealed that Venus has a surface geology more
+    complex than shown by PIONEER VENUS in the late 1970s.  Numerous hills, 
+    mountains, ridges, valleys, and plains spread across the landscape, 
+    many of them apparently formed by lava from erupting volcanoes in the 
+    last one billion years.  In planetary terms this makes the Venerean 
+    surface rather young.  Hundreds of craters were detected as well, the 
+    largest of which had to have been created by meteorites (planetoids 
+    would be a better term here) at least fourteen kilometers (8.4 miles) 
+    across, due to Venus' very dense atmosphere.
+
+        There were some disagreements between U.S. and Soviet scientists
+    on the origins of certain surface features.  For example, the probes' 
+    owners declared that the 96-kilometer (57.6-mile) wide crater at the 
+    summit of 10,800-meter (35,640-foot) high Maxwell Montes, the tallest 
+    mountain on the planet, was the result of a meteorite impact.  American 
+    scientists, on the other hand, felt the crater was proof that Maxwell 
+    was a huge volcano sitting on the northern "continent" of Ishtar Terra.  
+
+        In any event, the U.S. decided to wait on making verdicts about
+    Venus until the arrival of their own radar probe, scheduled for later
+    in the decade.  Originally named the Venus Orbiting Imaging Radar
+    (VOIR), its initial design was scaled back and the craft was redesig-
+    nated the Venus Radar Mapper (VRM).  Eventually the machine would be 
+    called MAGELLAN, after the Portuguese navigator Ferdinand Magellan 
+    (circa 1480-1521).  This vehicle would map the entire planet in even 
+    finer detail than the VENERAs.  For the time, however, the Soviet 
+    probes maintained that distinction.
+
+        Radar imaging was not the only ability of the VENERAs.  Bolted
+    next to the POLYUS V radar antenna were the Omega altimeter and the 
+    Fourier infrared spectrometer, the latter for measuring the world's
+    temperatures.  The majority of the areas covered registered about
+    five hundred degrees Celsius (932 degrees Fahrenheit), but a few
+    locations were two hundred degrees hotter, possibly indicating 
+    current volcanic activity.  The probes also found that the clouds 
+    over the poles were five to eight kilometers (three to 4.8 miles) 
+    lower than at the equator.  In contrast, the polar air above sixty 
+    kilometers (thirty-six miles) altitude was five to twenty degrees 
+    warmer than the equatorial atmosphere at similar heights.
+
+        When the main mapping mission ended in July of 1984, there were 
+    plans for at least one of the VENERAs to radar image the surface at 
+    more southernly latitudes.  Unfortunately this idea did not come to 
+    pass, as the orbiters may not have possessed enough attitude-control
+    gas to perform the operation.  
+
+        VENERA 15 and 16 ceased transmission in March of 1985, leaving 
+    the Soviet Institute of Radiotechnology and Electronics with six 
+    hundred kilometers (360 miles) of radar data tape to sort into an 
+    atlas of twenty-seven maps of the northern hemisphere of Venus.
+
+        Venus by Balloon
+
+        For years the thick atmosphere of Venus had been a tempting 
+    target to scientists who wished to explore the planet's mantle of 
+    air with balloon-borne instruments.  Professor Jacques Blamont of 
+    the French space agency Centre National d'Etudes Spatiales (CNES)
+    had proposed such an idea as far back as 1967, only to have a joint 
+    French-Soviet balloon mission canceled in 1982.  Nevertheless, 
+    late in the year 1984, such dreams would eventually come true.
+
+        When two PROTON rockets were sent skyward on December 15 and 21, 
+    the Soviet Union provided Western observers with the first clear, full 
+    views of the booster which had been launching every Soviet Venus probe 
+    since 1975.  This was but one of many firsts for the complex mission.
+
+        The unmanned probes launched into space that December were named
+    VEGA 1 and 2, a contraction of the words VENERA and GALLEI - Gallei
+    being the Russian word for Halley.  Not only did the spacecraft 
+    have more than one mission to perform, they also had more than one 
+    celestial objective to explore, namely the comet Halley.  
+
+        This famous periodic traveler was making its latest return to 
+    the inner regions of the solar system since its last visit in 1910.
+    Since it was widely believed that comets are the icy remains from
+    the formation of the solar system five billion years ago, scientists 
+    around the world gave high priority to exploring one of the few such 
+    bodies which actually come close to Earth.  
+
+        Most comets linger in the cold and dark outer fringes of the solar 
+    system.  Some, like Halley, are perturbed by various forces and fall 
+    in towards the Sun, where they circle for millennia spewing out ice 
+    and debris for millions of kilometers from the warmth of each solar 
+    encounter.
+
+        The Soviet Union, along with the European Space Agency (ESA) and
+    Japan's Institute of Space and Astronautical Science (ISAS), did not
+    wish to miss out on this first opportunity in human history to make a
+    close examination of Halley.  The ESA would be using the cylindrical
+    GIOTTO probe to make a dangerously close photographic flyby of the 
+    comet, while Japan's first deep space craft - SAKIGAKE (Pioneer) and 
+    SUISEI (Comet) - would view Halley from a much safer distance. 
+
+        Scientists in the United States also desired to study the comet
+    from the vantage of a space probe, at one time envisioning a vessel
+    powered by solar sails or ion engines.  However, government budget
+    cuts to NASA canceled the American efforts.  The U.S. would have to
+    make do primarily with Earth-based observations and the sharing of 
+    data from other nations, though an instrument named the Dust Counter 
+    and Mass Analyzer (DUCMA), designed by Chicago University Professor 
+    John Simpson, was added on the Soviet mission in May of 1984.
+
+        The Soviets' answer to Halley were the VEGAs.  Instead of building
+    an entirely new craft for the mission, the Soviets decided to modify
+    their VENERA bus design to encounter the comet while performing an 
+    advanced Venus mission along the way.  As VEGA 1 and 2 reached Venus,
+    the buses would drop off one lander/balloon each and use the mass of 
+    the shrouded planet to swing them towards comet Halley, much as the 
+    U.S. probe MARINER 10 used Venus to flyby Mercury eleven years earlier. 
+    The Soviet craft would then head on to Halley, helping to pinpoint the 
+    location of the comet's erupting nucleus for the GIOTTO probe to dive 
+    in only 605 kilometers (363 miles) away in March of 1986.
+
+        As planned, the two VEGAs arrived at Venus in June of 1985.  VEGA
+    1 released its payload first on the ninth day of the month, the lander
+    making a two-day descent towards the planet.  The craft touched the
+    upper atmosphere on the morning of June 11.  Sixty-one kilometers
+    (36.6 miles) above the Venerean surface a small container was released
+    by the lander, which produced a parachute at 55 kilometers (33 miles)
+    altitude.  Thus the first balloon probe ever to explore Venus had
+    successfully arrived. 
+
+        One kilometer after the opening of the parachute, helium gas was
+    pumped into the Teflon-coated plastic balloon, inflating it to a
+    diameter of 3.54 meters (11.68 feet).  Dangling on a tether thirteen
+    meters (42.9 feet) below was the instrument package, properly known as
+    an aerostat.  The top part of the 6.9-kilogram (15.18-pound) aerostat
+    consisted of a cone which served as an antenna and tether attachment
+    point to the balloon.  Beneath it was the transmitter, electronics,
+    and instruments.  Connected at the bottom was a nephelometer for
+    measuring cloud particles.  The aerostat was painted with a special
+    white finish to keep at bay the corroding mist of sulfuric acid which
+    permeated the planet's atmosphere. 
+
+        The VEGA 1 balloon was dropped into the night side of Venus just
+    north of the equator.  Scientists were concerned that the gas bag 
+    would burst in the heat of daylight, so they placed it in the darkened 
+    hemisphere to give the craft as much time as possible to return data.  
+    This action necessitated that the landers come down in the dark as 
+    well, effectively removing the camera systems used on previous missions.  
+    The author wonders, though, if they could have used floodlights similar 
+    to the ones attached to VENERA 9 and 10 in 1975, when Soviet scientists 
+    had thought the planet's surface was enshrouded in a perpetual twilight 
+    due to the permanently thick

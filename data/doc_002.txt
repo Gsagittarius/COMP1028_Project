@@ -1,0 +1,454 @@
+(27 Apr 93) Computer Graphics Resource Listing : WEEKLY [part 3/3]
+
+Archive-name: graphics/resources-list/part3
+Last-modified: 1993/04/27
+
+Computer Graphics Resource Listing : WEEKLY POSTING [ PART 3/3 ]
+===================================================
+Last Change : 27 April 1993
+
+11. Scene generators/geographical data/Maps/Data files
+======================================================
+
+DEMs (Digital Elevation Models)
+-------------------------------
+  DEMs (Digital Elevation Models) as well as other cartographic data
+  [huge] is available from spectrum.xerox.com [192.70.225.78], /pub/map.
+
+  Contact:
+  Lee Moore -- Webster Research Center, Xerox Corp. --
+  Voice: +1 (716) 422 2496
+  Arpa, Internet:  Moore.Wbst128@Xerox.Com
+[ Check also on ncgia.ucsb.edu (128.111.254.105), /pub/dems -- nfotis ]
+
+  Many of these files are also available on CD-ROM selled by USGS:
+  "1:2,000,000 scale  Digital Line Graph (DLG) Data". Contains datas
+  for all 50 states. Price is about $28, call to or visit in offices
+  in Menlo Park, in Reston, Virginia (800-USA-MAPS).
+
+  The Data User Services Division of the Bureau of the Census also has
+  data on CD-ROM (TSO standard format) that is derived from USGS
+  1:100,000 map data. Call (301) 763-4100 for more info or they have
+  a BBS at (301) 763-1568.
+
+[ From Dr.Dobbs #198 March 1993: ]
+
+      "The U.S. Defense Mapping Agency, in cooperation with their counterpart
+agencies in CANADA, the U.K., and Australia, have released the Digital Chart
+of the World (DCW). This chart consists of over 1.5 gigabytes of reasonable
+quality vector data distributed on four CD-ROMS. .... includes coastlines,
+rivers, roads, railrays, airports,cities, towns, spot elevations, and depths,
+and over 100,000 place names."
+
+It is ISO9660 compatible and only $200.00 available from:
+
+U.S. Geological Survey
+P.O. Box 25286
+Denver Federal Center
+Denver, CO 80225
+
+Digital Distribution Services
+Energy, Mines, and Resources Canada
+615 Booth Street
+Ottawa, ON
+K1A 0E9 Canada
+
+Director General of Military Survey
+(Survey 3)
+Elmwood Avenue
+Feltham, Middlesex
+TW13 7AH United Kingdom
+
+Director of Survey, Australian Army
+Department of Defense
+Campbell Park Offices (CP2-4-24)
+Campbell ACT 2601 Australia
+
+Fractal Landscape Generators
+----------------------------
+
+Public Domain:
+
+  Many people have written fractal landscape generators. for example
+  for the Mac some of these generators were written by
+  pdbourke@ccu1.aukuni.ac.nz (Paul D. Bourke).
+  Many of the programs are available from the FTP sites and mail
+  archive servers. Check with Archie.
+
+Commercial:
+
+  Vista Pro 3.0 for the Amiga from Virtual Reality Labs -- list price
+  is about $100. Their address is:
+	VRL
+	2341 Ganador court
+	San Luis Obispo,
+	CA 93401
+	Telephone or FAX (805) 545-8515
+
+  Scenery Animator (also for the Amiga) is of the same caliber with Vista Pro 2.
+  Check with:
+	Natural Graphics
+	P.O. Box 1963
+	Raklin, CA 95677
+	Phone (916) 624-1436
+
+  Don't forget to ask about companion programs and data disks/tapes.
+
+  Vista Pro 3 has been ported to the PCs.
+
+CIA World Map II
+----------------
+[  NOTE: this database is quite out of date, and not topologically structured.
+  If you need a standard for world cartographic data, wait for the
+  Digital Chart of the World. This 1:1M database has been produced from
+  the Defense Mapping Agency's ONCs and will be available, together with
+  searching and viewing software, on a number of CD-ROMs later this summer. ]
+
+  Check into HANAUMA.STANFORD.EDU and UCSD.EDU (see ftp list above)
+  The CIA database consists of coastlines, rivers and political boundaries
+  in the form of line strokes. Also on hanauma.stanford.edu is a 720x360
+  array of elevation data, containing one ieee floating point number for
+  every half degree longitude and latitude.
+ 
+  A program for decoding the database, mfil, can be found on the machine
+  pi1.arc.umn.edu (137.66.130.11).
+  There's another program, which reads a compressed CIA Data Bank file and
+  builds a PHIGS hierachical structure. It uses a PHIGS extension known as
+  polyline sets for performance, but you can use regular polylines. Ask
+  Joe Stewart <joes@lpi.liant.com>.
+  The raw data at Stanford require the vplot package to be able to view it.
+  (was posted in comp.sources.unix). To be more exact, you'll have to
+  compile just the libvplot routines, not the whole package.
+
+NCAR data
+---------
+  NCAR (National Center for Atmospheric Research) has many types of
+  terrain  data, ranging from elevation datasets at
+  various resolutions, to information about soil types, vegetation, etc.
+  This data is not free -- they charge from $40 to $90 or more, depending
+  on the data volume and media (exabyte tape, 3480 cartridge, 9-track tape,
+  IBM PC floppy, and FTP transfer are all available).  Their data archive
+  is mostly research oriented, not hobbyist oriented.  For more information,
+  email to ilana@ncar.ucar.edu.
+
+UNC data tapes with voxel data
+--------------
+  There are 2 "public domain" tapes with data for the comparison and
+  testing of various volume rendering algorithms (mainly MRI and CT
+  scans). These tapes are distributed by the SoftLab of UNC @ Chapel Hill.
+  (softlab@cs.unc.edu)
+
+  The data sets (volume I and II) are also available via anonymous FTP from
+  omicron.cs.unc.edu [128.109.136.159] in pub/softlab/CHVRTD
+
+NASA
+----
+  Many US agencies such as NASA publish CD-ROMs with many altimetry data
+  from various space missions, eg. Viking for Mars, Magellan for Venus,
+  etc. Especially for NASA, I would suggest to call the following
+  address for more info:
+
+     National Space Science Date Center
+     Goddard Space Flight Center
+     Greenbelt, Maryland 20771
+     Telephone: (301) 286-6695
+     Email address:  request@nssdca.gsfc.nasa.gov
+
+  The data catalog (*not* the data itself) is available online.
+  Internet users can telnet to nssdca.gsfc.nasa.gov (128.183.10.4) and log
+  in as 'NODIS' (no password).
+
+  You can also dial in at (301)-286-9000 (300, 1200, or 2400 baud, 8 bits,
+  no parity, one stop). At the "Enter Number:" prompt, enter MD and
+  carriage return. When the system responds "Call Complete," enter a few
+  more carriage returns to get the "Username:" and log in as 'NODIS' (no
+  password).
+
+  NSSDCA is also an anonymous FTP site, but no comprehensive list of
+  what's there is available at present.
+
+Earth Sciences Data
+-------------------
+
+  There's a listing of anonymous FTP sites for earth science data, including
+  imagery. This listing is called "Earth Sciences Resources on Internet",
+  and you can get it via anonymous FTP from csn.org [128.138.213.21]
+  in the directory COGS under the name "internet.resources.earth.sci"
+
+  Some sites include:
+  aurelie.soest.hawaii.edu [128.171.151.121]: pub/avhrr/images - AVHRR images
+  ames.arc.nasa.gov [128.102.18.3]: pub/SPACE/CDROM  - images from
+        Magellan and Viking missions etc.
+        pub/SPACE/Index contains a listing of files available in the whole
+        archive (the index is about 200K by itself). There's also an
+        e-mail server for the people without Internet access: send a letter
+        to archive-server@ames.arc.nasa.gov (or ames!archive-server). In the
+        subject of your letter (or in the body), use commands like:
+
+        send SPACE Index
+        send SPACE SHUTTLE/ss01.23.91
+
+        (Capitalization is important! Only text files are handled by the
+        email server at present)
+
+  vab02.larc.nasa.gov [128.155.23.47]: pub/gifs/misc/landsat -
+	Landsat photos in GIF and JPEG format
+[ It was shut down - nfotis; anyone has a copy of this archive?? ]
+
+Others
+------
+  Daily values of river discharge, streamflow, and daily weather data is
+  available from EarthInfo, 5541 Central Ave., Boulder CO  80301.  These
+  disks are expensive, around $500, but there are quantity discounts.
+  (303) 938-1788.
+
+  Check vmd.cso.uiuc.edu [128.174.5.98], the wx directory carries
+  data regarding surface analysis, weather radar, and sat view pics in
+  GIF format (updated hourly)
+
+  pioneer.unm.edu [129.24.9.217] is the Space and Planetary Image Facility
+  (located on the University of New Mexico campus) FTP server. It provides
+  Anonymous FTP access to >150 CD-ROMS  with data/images.
+
+  A disk with earthquake data, topography, gravity, geopolitical info
+  is available from NGDC (National Geophysical Data Center), 325 Broadway,
+  Boulder, CO  80303.  (303) 497-6958.
+
+  EOSAT (at least in the US) now sells Landsat MSS data older than two years
+  old for $200 per scene, and they have been talking about a similar deal
+  for Landsat TM data. The MSS data are 4 bands, 80 meter resolution.
+
+  Check out anonymous FTP to ftp.ncsa.uiuc.edu in
+  UNIX/PolyView/alpha-shape for a tool that creates convex hulls
+  alpha-shapes (a generalization of the convex hull) from 3D point sets.
+
+  The GRIPS II (Gov. Raster Image Processing Software) CD-ROM
+  is available from CD-ROM Inc. at 1-800-821-5245 for $49.
+  Code for viewing ADRG (Arc Digitised Raster Graphics) files is
+  available on the GRIPS II CD-ROM. The U.S. Army Engineer 
+  Topographic Labs (Juan Perez) code is also available via FTP
+  ( adrg.zip archive in  spectrum.xerox.com )
+
+NRCC range data
+---------------
+  Rioux M., Cournoyer L. "The NRCC Three-Dimensional Image Data Files",
+  Tech. Report, CNRC 29077, National Research Council Canada,
+  Ottawa, Canada, 1988
+  [ From what I understand, these data are from a laser range finder,
+   and you can a copy for research purposes ]
+
+==========================================================================
+
+12. 3D scanners - Digitized 3D Data
+===================================
+
+a. Cyberware Labs, Monterey, CA, manufactures a 3D color laser digitizer
+  which can be used to model parts of, or a complete, human body.
+  They run a service bureau also, so they can digitize models for you.
+
+  Address:
+    Cyberware Labs, Inc
+    8 Harris Ct, Suite 3D
+    Monterey, CA 93940
+  Phone: (408)373-1441, Fax: (408)373-3582
+
+b. Polhemus makes a 6D input device (actually a couple of models)
+  that senses position (3D) and *orientation* (+3D) based on electromagnetic
+  field interference.  This equipment is also incorporated in the
+  VPL Dataglove.
+  This hardware is also called ISOTRACK, from Keiser Aerospace.
+
+Ascension Technology makes a similar 3D input device.
+There is a company, Applied Sciences(?), that makes a 3D input
+device (position only) based on speed of sound triangulation.
+
+c. A company that specializes in digitizing is Viewpoint. You can ask
+   for Viewpoint's _free_ 100 page catalog full of ready to 
+   ship datasets from categories such as cars, anatomy, aircraft,sports,
+   boats, trains, animals and others. Though these objects are
+   quite expensive, the cataloge is nevertheless of interest for it
+   has pictures of all the available objects in wireframe , polygon mesh.
+
+  Contact:
+
+  Viewpoint,
+  870 West Center,
+  Orem, Utah 84057
+  ph# 801-224-2222
+  fax# 801-224-2272
+  1-800-DATASET
+
+------
+
+  Some addresses for companies that make digitizers:
+
+  Ascension Technology
+  Bird, Flock of Birds, Big Bird: 6d trackers
+  P.O. Box 527,
+  Burlington, VT 05402
+  Phone: (802) 655-7879, Fax: (802) 655-5904
+
+  Polhemus Incorporated
+  Digitizer: 6d trackers
+  P.O. Box 560, Hercules Dr.
+  Colchester, Vt. 05446
+  Tel: (802) 655-3159
+
+  Logitech Inc.
+  Red Baron, ultrasonic 6D mouse
+  6506 Kaiser Dr.
+  Freemont, CA 94555
+  Tel: (415) 795-8500w
+
+  Shooting Star Technology
+  Mechanical Headtracker
+  1921 Holdom Ave.
+  Burnaby, B.C. Canada V5B 3W4
+  Tel: (604) 298-8574
+  Fax: (604) 298-8580
+
+  Spaceball Technologies, Inc.
+  Spaceball: 6d stationary input device
+  600 Suffolk Street
+  Lowell, MA, 01854
+  Tel: (508) 970-0330 
+  Fax: (508) 970-0199
+  Tel in Mountain View: (415) 966-8123 
+
+  Transfinite Systems 
+  Gold Brick: PowerGlove for Macintosh
+  P.O. Box N
+  MIT Branch Post Office
+  Cambridge, MA 02139-0903
+  Tel: (617) 969-9570
+  email: D2002@AppleLink.Apple.com
+
+  VPL Research, Inc.
+  EyePhone: head-mounted display
+  DataGlove: glove/hand input device
+  VPL Research Inc.
+  950 Tower Lane
+  14th Floor
+  Foster City, CA 94404
+  Tel: (415) 312-0200
+  Fax: (415) 312-9356
+
+  SimGraphics Engineering
+  Flying Mouse: 6d input device
+  1137 Huntington Rd. Suite A-1
+  South Pasadena, CA 91030-4563
+  (213) 255-0900
+
+========================================================================
+
+13. Background imagery/textures/datafiles
+=========================================
+
+ First, check in the FTP places that are mentioned in the FAQ or in the FTP
+list above.
+
+24-bit scanning:
+----------------
+  Get a good 24-bit scanner, like Epson's. Suggested is an SCSI port for
+  speed. Eric Haines had a suggestion in RT News, Volume 4, #3 :
+  scan textures for wallpapers and floor coverings, etc. from doll
+  house supplies.
+  So you have a rather cheap way to scan patterns that don't have
+  scaling troubles associated with real materials and scanning area.
+
+Books with textures:
+--------------------
+  Find some houses/books/magazines that carry photographic material.
+  Educorp, 1-619-536-9999, sells CD-ROMS with various imagery - also
+  a wide variety of stock art is available.
+  Stock art from big-name stock art houses, such as Comstock,
+  UNIPHOTO, and Metro Image Base, is available.
+
+  In Italy, there's a company called Belvedere that makes such books
+  for the purpose of clipping their pages for inclusion in your
+  graphics work. Their address is:
+	Edition Belvedere Co. Ltd.,
+	00196 Rome Italy,
+	Piazzale Flaminio, 19
+	Tel. (06) 360-44-88, Fax (06)  360-29-60
+
+Texture Libraries:
+------------------
+a. Mannikin Sceptre Graphics announced TexTiles, a set of 256x256 24-bit
+   textures. Initial shipments in 24-bit IFF (for Amigas), soon in 24-bit
+   TIFF format. Algorithmically built for tiled surfaces. SRP is $40 / volume
+   (each volume = 40 images @ 10 disks). Demo disks for $5 are available.
+
+   Contact:
+   Mannikin Sceptre Graphics
+   1600 Indiana Ave.
+   Winter Park, FL 32789
+   Phone: (407) 384-9484
+   FAX: (407) 647-7242
+
+b. ESSENCE is a library of 65 (sixty-five) new algoritmic textures for Imagine
+   by Impulse, Inc. These textures are FULLY compatible with the floating point
+   versions of Imagine 2.0, Imagine 1.1, and even Turbo Silver.
+   Written by Steve Worley.
+
+   For more info contact:
+   Essence Info
+   Apex Software Publishing
+   405 El Camino Real Suite 121
+   Menlo Park CA 94025 USA
+
+[ What about Texture City ?? ]
+
+==========================================================================
+
+14. Introduction to rendering algorithms
+========================================
+
+a. Ray-Tracing:
+---------------
+
+  I assume you have a general understanding of Computer Graphics. No? Then read
+  some of the books that the FAQ contains. For Ray-Tracing, I would
+  suggest:
+   An Introduction to Ray Tracing, Andrew Glassner (ed.), Academic Press
+     1989, ISBN 0-12-286160-4
+  Note that I have not read the book, but I feel that you can't be wrong
+  using his book. An errata list was posted in comp.graphics by Eric Haines
+  (erich@eye.com)
+
+There's a more concise reference also:
+
+  Roman Kuchkuda , UNC @ Chapel Hill: "An Introduction to Ray Tracing", in
+  "Theoretical Foundations for Computer Graphics and CAD", ed. R.A.E.Earnshaw,
+  NATO AS, Vol. F-40., pp. 1039-1060. Printed by Springer-Verlag, 1988.
+
+It contains code for a small, but fundamentally complete ray-tracer.
+
+b. Z-buffer (depth-buffer)
+--------------------------
+
+A good reference is:
+
+        _Procedural Elements for Computer Graphics_, David F. Rogers,
+        McGraw-Hill, New York, 1985, pages 265-272 and 280-284.
+
+c. Others:
+----------
+???
+[ More info is needed -- nfotis ]
+
+========================================================================
+
+15. Where can I find the geometric data for the:
+================================================
+
+a. Teapot ?
+-----------
+
+"Displays on Display" column of IEEE CG&A Jan '87 has the whole
+story about origin of the Martin Newell's teapot. The article also has
+the bezier patch model and a Pascal program to display the wireframe
+model of the teapot.
+
+IEEE CG&A Sep '87 in Jim Blinn's column "Jim Blinn's Corner" describes
+an another way

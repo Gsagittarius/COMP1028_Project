@@ -1,0 +1,457 @@
+comp.windows.x.intrinsics Frequently Asked Questions (FAQ)
+
+Archive-name: Xt-FAQ
+Version: $Id: FAQ-Xt,v 1.28 93/04/02 12:41:12 ware Exp $
+
+		    The X Toolkit Intrinsics F.A.Q
+			  A monthly posting
+
+This article contains the answers to some Frequently Asked Questions
+(FAQ) from comp.windows.x about the X Toolkit Intrinsics.  To submit
+questions (preferably with an answer) send email to: ware@cis.ohio-state.edu
+
+Many FAQs, including this one, are available on the archive site
+rtfm.mit.edu in the directory pub/usenet/news.answers.  The name
+under which a FAQ is archived appears in the Archive-name 
+line at the top of the article.  This FAQ is archived as Xt-FAQ.
+
+All code fragments are public domain.  
+
+			       Contents
+0.  Xt Glossary
+1.  Software Versions
+2.  Related FAQ's
+3.  Why does my application core dump when I use signals/alarms/cthreads?
+4.  How do I use a different visual than the default?
+5.  Which visual should an application use?
+6.  Why do only Shell widgets have a Visual?
+7.  Which visual, depth and colormap do Shells inherit?
+8.  I've done all the above and I still get a BadMatch error.  Why?
+9.  Why doesn't my widget get destroyed when I call XtDestroyWidget()?
+10. How do I exit but still execute the DestroyCallbacks?
+11. How do I resize a Shell widget?
+12. Why can't XtAppAddInput() handle files?
+13. What good books and magazines are there on Xt?
+14. What Widgets are available?
+15. What alternatives to the Intrinsics are there?
+16. How do I pass a float value to XtSetValues?
+17. How do I write a resource converter?
+18. How do I open multiple displays?
+19. What changed from R3 to R4 to R5?
+20. Where are the resources loaded from?
+21. What order are callbacks executed in?
+22. How do I know if a widget is visible?
+23. How do I reparent a widget in Xt, i.e. XtReparentWidget()?
+24. Why use XtMalloc, XtFree, etc?
+25. How to debug an Xt application?
+26. Why don't XtAddInput(), XtAddTimeout() and XtAddWorkProc() work?
+27. What is and how can I implement drag and drop?
+
+----------------------------------------------------------------------
+0.  Xt Glossary
+----------------------------------------------------------------------
+
+o The Xt Intrinsics implement an object oriented interface to C code
+  to allow useful graphical components to be created.  Included with
+  this are classes that provide the base functionality: Object,
+  RectObj, Core, Composite, Constraint, Shell, OverrideShell, WMShell,
+  etc.  The terms "Xt" and "Intrinsics" are used interchangeably,
+  however, they are used very precisely to mean a specific library of the X
+  window system.  In particular, it does not include the Athena,
+  Motif, OLIT or any other widget set.  Without further widgets the
+  Intrinsics are not especially useful.
+
+o A widget refers to a user interface abstraction created via Xt.  The
+  precise use, is any object that is a subclass of the Core class.  It
+  is used loosely to refer to anything that is a subclass of the
+  Object class although these are more accurately called windowless
+  widgets or gadgets.
+
+o Xlib is the C interface to the X11 protocol.  It is one layer below
+  the Xt Intrinsics.  Typically a widget uses relatively few Xlib
+  functions because Xt provides most such services although an
+  understanding of Xlib helps with problems.
+
+----------------------------------------------------------------------
+1.  Software Versions
+----------------------------------------------------------------------
+
+The following are the latest versions of Xt based software:
+        _____________________________________________________________
+	Software	Version		Released	Next Expected
+        _____________________________________________________________
+	X11R4		patch 18			(none)
+	X11R5		patch 21	12/18/92	??
+	Athena Widgets	(see X11R5)
+	Motif		1.2.1		9/92		??
+	OLIT		??		??		??
+	Xtra		2.5		6/15/92		??
+	Xw		X11R4				(none)
+	Xcu		X11R5				(none)
+	fwf		3.4		1/11/92		4/93
+        _____________________________________________________________
+
+----------------------------------------------------------------------
+2.  Related FAQ's
+----------------------------------------------------------------------
+David B. Lewis (uunet!craft!faq) maintains the FAQ on X.  It
+is posted monthly on comp.windows.x and located on export in contrib/FAQ.
+
+Liam R. E. Quin (lee@sq.sq.com) posts an FAQ list on Open Look to 
+comp.windows.x.  
+
+Jan Newmarch (jan@pandonia.canberra.edu.au) posts an FAQ list on Motif 
+to comp.windows.x.motif.
+
+Peter Ware (ware@cis.ohio-state.edu) posts an FAQ list for
+comp.windows.x.intrinsics; it is on export in contrib/FAQ-Xt.
+
+----------------------------------------------------------------------
+3.  Why does my application core dump when I use signals/alarms/cthreads?
+----------------------------------------------------------------------
+
+In brief, Xlib, Xt and most widget sets have no mutual exclusion for
+critical sections.  Any interrupt handler is likely to leave one of
+the above libraries in an inconsistent state -- such as all the
+appropriate flags not yet set, dangling pointers, in the middle of a
+list traversal, etc.  Note that the ANSI C standard points out that
+behavior of a signal handler is undefined if the signal handler calls
+any function other than signal() itself, so this is not a problem
+specific to Xlib and Xt; the POSIX specification mentions other
+functions which may be called safely but it may not be assumed that
+these functions are called by Xlib or Xt functions.
+
+The only safe way to deal with signals is to set a flag in the
+interrupt handler.  This flag later needs to be checked either by a
+work procedure or a timeout callback.  It is incorrect to add either
+of these in the interrupt handler.  As another note, it is dangerous
+to add a work procedure that never finishes.  This effectively
+preempts any work procedures previously added and so they will never
+be called.  Another option is to open a pipe, tell the event loop
+about the read end using XtAppAddInput() and then the signal handler
+can write a byte to the write end of the pipe for each signal.
+However, this could deadlock your process if the pipe fills up.
+
+Why don't the Intrinsics deal with this problem?  Primarily because it
+is supposed to be a portable layer to any hardware and operating
+system.   Is that a good enough reason -- I don't think so.
+
+        Note: the article in The X Journal 1:4 and the example in O'Reilly
+Volume 6 are in error.
+
+----------------------------------------------------------------------
+4.  How do I use a different visual than the default?
+----------------------------------------------------------------------
+
+This requires a more complicated answer than it should.  A window has
+three things that are visual specific -- the visual, colormap and
+border pixmap.  All widgets have their own Colormap and BorderPixmap
+resource; only shell widgets have Visual resources (another questions
+deals with why shells have a Visual).  The default value of these
+resources is CopyFromParent which does exactly what it says.  In the
+shell widget CopyFromParent gets evalulated as DefaultVisualOfScreen
+and DefaultColormapOfScreen.  When any one of the three resources is
+not properly set, a BadMatch error occurs when the window is
+created.  They are not properly set because each of the values depends
+on the visual being used.  
+
+How to get this to work?  There are two parts to the answer.  The
+first is if you want an application to start with a particular visual
+and the second is if you want a particular shell within an application
+to start with a different visual.  The second is actually easier
+because the basic information you need is available.  The first is a
+little harder because you'll need to initialize much of the toolkit
+yourself in order to determine the needed information.
+
+/*
+ * Some sample code to start up an application using something other
+ * than the default visual.
+ *
+ * To compile:
+ *	cc -g visual.c -o visual -lXaw -lXmu -lXt -lXext -lX11 -lm
+ *
+ * To run:
+ *	./visual -geometry 300x300 -depth 24 -visual StaticColor -fg blue -bg yellow
+ *
+ * you need to move the mouse to get the particular visuals colormap
+ * to install.
+ */
+
+#include <X11/Intrinsic.h>
+#include <X11/StringDefs.h>
+#include <X11/Shell.h>
+
+typedef struct
+{
+	Visual	*visual;
+	int	depth;
+} OptionsRec;
+
+OptionsRec	Options;
+
+XtResource resources[] =
+{
+	{"visual", "Visual", XtRVisual, sizeof (Visual *),
+	XtOffsetOf (OptionsRec, visual), XtRImmediate, NULL},
+	{"depth", "Depth", XtRInt, sizeof (int),
+	XtOffsetOf (OptionsRec, depth), XtRImmediate, NULL},
+};
+
+XrmOptionDescRec Desc[] =
+{
+	{"-visual", "*visual", XrmoptionSepArg, NULL},
+	{"-depth", "*depth", XrmoptionSepArg, NULL}
+};
+
+int
+main (argc, argv)
+	int		argc;
+	char		**argv;
+{
+	XtAppContext	app;		/* the application context */
+	Widget		top;		/* toplevel widget */
+	Display		*dpy;		/* display */
+	char		**xargv;	/* saved argument vector */
+	int		xargc;		/* saved argument count */
+	Colormap	colormap;	/* created colormap */
+	XVisualInfo	vinfo;		/* template for find visual */
+	XVisualInfo	*vinfo_list;	/* returned list of visuals */
+	int		count;		/* number of matchs (only 1?) */
+	Arg		args[10];
+	Cardinal	cnt;
+	char		*name = "test";
+	char		*class = "Test";
+
+	/*
+	 * save the command line arguments
+	 */
+
+	xargc = argc;
+	xargv = (char **) XtMalloc (argc * sizeof (char *));
+	bcopy ((char *) argv, (char *) xargv, argc * sizeof (char *));
+
+	/*
+	 * The following creates a _dummy_ toplevel widget so we can
+	 * retrieve the appropriate visual resource.
+	 */
+	cnt = 0;
+	top = XtAppInitialize (&app, class, Desc, XtNumber (Desc), &argc, argv,
+			       (String *) NULL, args, cnt);
+	dpy = XtDisplay (top);
+	cnt = 0;
+	XtGetApplicationResources (top, &Options, resources,
+				   XtNumber (resources),
+				   args, cnt);
+	cnt = 0;
+	if (Options.visual && Options.visual != DefaultVisualOfScreen (XtScreen (top)))
+	{
+		XtSetArg (args[cnt], XtNvisual, Options.visual); ++cnt;
+		/*
+		 * Now we create an appropriate colormap.  We could
+		 * use a default colormap based on the class of the
+		 * visual; we could examine some property on the
+		 * rootwindow to find the right colormap; we could
+		 * do all sorts of things...
+		 */
+		colormap = XCreateColormap (dpy,
+					    RootWindowOfScreen (XtScreen (top)),
+					    Options.visual,
+					    AllocNone);
+		XtSetArg (args[cnt], XtNcolormap, colormap); ++cnt;
+
+		/*
+		 * Now find some information about the visual.
+		 */
+		vinfo.visualid = XVisualIDFromVisual (Options.visual);
+		vinfo_list = XGetVisualInfo (dpy, VisualIDMask, &vinfo, &count);
+		if (vinfo_list && count > 0)
+		{
+			XtSetArg (args[cnt], XtNdepth, vinfo_list[0].depth);
+			++cnt;
+			XFree ((XPointer) vinfo_list);
+		}
+	}
+	XtDestroyWidget (top);
+
+	/*
+	 * Now create the real toplevel widget.
+	 */
+	XtSetArg (args[cnt], XtNargv, xargv); ++cnt;
+	XtSetArg (args[cnt], XtNargc, xargc); ++cnt;
+	top = XtAppCreateShell ((char *) NULL, class,
+				applicationShellWidgetClass,
+				dpy, args, cnt);
+
+	/*
+	 * Display the application and loop handling all events.
+	 */
+	XtRealizeWidget (top);
+	XtAppMainLoop (app);
+	return (0);
+}
+
+----------------------------------------------------------------------
+5.  Which visual should an application use?
+----------------------------------------------------------------------
+
+This is a point that can be argued about but one opinion is there is
+no way for an application to know the appropriate visual -- it has to
+be specified by the user.  If you disagree with this then your
+application probably falls into the category of always using the
+default visual or it is hardware specific and expects some particular
+visual such as 24bit TrueColor with an OverlayPlane extension (or some
+such).
+
+Why?  No application runs in isolation.  Depending on the way a server
+allocates resources I may not always want your application to run in
+TrueColor mode if it is going to mess up my other applications.  I may
+be very upset if it chooses to run in GreyScale instead of PsuedoColor
+or just monochrome.
+
+As an example, on a low end color Sun server there are many different
+possible visuals: monochrome, 256 entry colormap, static gray, static
+color, and a 3/3/2 TrueColor.  The SGI Iris's offer all the above 
+plus 12 bit TrueColor, 24 bit TrueColor, an Overlay Plane.
+
+----------------------------------------------------------------------
+6.  Why do only Shell widgets have a Visual?
+----------------------------------------------------------------------
+
+This is strictly by convention.  It makes it possible for an arbitrary
+widget to know that the visual it uses can be found by looking for the
+shell widget that is its ancestor and obtaining the visual of that
+shell.
+
+A widget can have its own visual resource.  If it does, it must have
+its own realize method to use the visual when it calls
+XCreateWindow().  You should also make this a resource that can be
+obtained with XtGetValues() so other widgets can find it.  A
+reasonable value is probably XtNvisual.
+
+----------------------------------------------------------------------
+7.  Which visual, depth and colormap do Shells inherit?
+----------------------------------------------------------------------
+
+The default value for these resources are set to CopyFromParent.  This
+is interpreted as the DefaultColormapOfScreen(), DefaultDepthOfScreen()
+and the default visual of the screen if the widget has no parent -- i.e.
+it is an applicationShellWidgetClass and the root of your widget tree.
+
+If the parent of the widget is not null, then the shell copies
+colormap and depth from its parent and uses CopyFromParent as the
+visual.
+
+----------------------------------------------------------------------
+8.  I've done all the above and I still get a BadMatch error.  Why?
+----------------------------------------------------------------------
+
+Some resource converters improperly cache references.  This was
+especially true of X11R3 and earlier versions of Motif.
+
+----------------------------------------------------------------------
+9.  Why doesn't my widget get destroyed when I call XtDestroyWidget()?
+----------------------------------------------------------------------
+
+See section 2.8 of the Xt specification.
+
+It eventually does get destroyed, just not immediately.  The
+Intrinsics destroy a widget in a two-phase process.  First it and all
+of its children have a flag set that indicate it is being destroyed.
+It is then put on a list of widgets to be destroyed.  This way any
+pending X events or further references to that widget can be cleaned
+up before the memory is actually freed.  The second phase is then
+performed after all callbacks, event handlers, and actions have
+completed, before checking for the next X event.  At this point the
+list is traversed and each widget's memory is actually free()'d, among
+other things.
+
+As some further caveats/trivia, the widgets may be destroyed if the
+Intrinsics determine that they have no further references to the
+widgets on the list.  If so, then the phase 2 destruction occurs
+immediately.  Also, if nested event loops are used, widgets placed on
+the destroy list before entering the inner event loop are not
+destroyed until returning to the outer event loop.
+
+----------------------------------------------------------------------
+10. How do I exit but still execute the DestroyCallbacks?
+----------------------------------------------------------------------
+
+The problem is if a simple and entirely reasonable approach to exiting
+an application is used, such as calling exit() directly, then a widget
+may not have a chance to clean up any external state -- such as open
+sockets, temporary files, allocated X resources, etc.  (this code for
+simplicity reasons assumes only a single toplevel widget):
+
+	Widget
+	ToplevelGet (gw)
+		Widget		gw;		/* widget to find toplevel */
+	{
+		Widget		top;
+
+		for (top = gw; XtParent (top); top = XtParent (top))
+			/* empty */;
+		return (top);
+	}
+
+	void
+	ExitCallback (gw, closure, call_data)
+		Widget		gw;		/* widget */
+		XtPointer	closure;	/* data the app specified */
+		XtPointer	call_data;	/* widget specific data */
+	{
+		Widget		toplevel;
+
+		toplevel = ToplevelGet (gw);
+		XtUnmapWidget (toplevel);	/* make it disappear quickly */
+		XtDestroyWidget (toplevel);
+		exit (0);
+	}
+
+One can see that the above code exit's immediately after destroying
+the toplevel widget.  The trouble is the phase 2 destruction may never
+occur.  
+
+This works for most widgets and most applications but will not work
+for those widgets that have any external state.  You might think that
+since it works now it will always work but remember that part of the
+reason an object oriented approach is used is so one can be ignorant
+of the implementation details for each widget.  Which means that the
+widget may change and someday require that some external state is
+cleaned up by the Destroy callbacks.
+
+One alternative is to modify ExitCallback() to set a global flag and
+then test for that flag in a private event loop.  However, private
+event loops are frowned upon because it tends to encourage sloppy, and
+difficult to maintain practices.
+
+Try the following code instead.
+
+	#include <X11/Intrinsic.h>
+
+	extern Widget ToplevelGet (
+	#if NeedFunctionPrototypes
+		Widget		gw
+	#endif
+	);
+
+	extern Boolean ExitWorkProc (
+	#if NeedFunctionPrototypes
+		XtPointer	closure
+	#endif
+	);
+
+	extern void ExitCallback (
+	#if NeedFunctionPrototypes
+		Widget		gw,
+		XtPointer	closure,
+		XtPointer	call_data
+	#endif
+	);
+
+	Widget
+	ToplevelGet (gw)
+	Widget		gw;		/* widget to find toplevel */
+	{
+		Widget		top;
+
+		for (top = gw; XtParent (top

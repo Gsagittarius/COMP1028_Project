@@ -1,0 +1,413 @@
+Privacy & Anonymity on the Internet FAQ (3 of 3)
+
+Archive-name: net-privacy/part3
+Last-modified: 1993/3/3
+Version: 2.1
+
+NOTES on ANONYMITY on the INTERNET
+==================================
+
+Compiled by L. Detweiler <ld231782@longs.lance.colostate.edu>.
+
+<8.1> What are some known anonymous remailing and posting sites?
+<8.2> What are the responsibilities associated with anonymity?
+<8.3> How do I `kill' anonymous postings?
+<8.4> What is the history behind anonymous posting servers?
+<8.5> What is the value of anonymity?
+<8.6> Should anonymous posting to all groups be allowed?
+<8.7> What should system operators do with anonymous postings?
+<8.8> What is going on with anon.penet.fi maintained by J. Helsingius?
+
+* * *
+
+_____
+<8.1> What are some known anonymous remailing and posting sites?
+
+  Currently the most stable of anonymous remailing and posting sites
+  is anon.penet.fi operated by julf@penet.fi for several months, who
+  has system adminstrator privileges and owns the equipment. 
+  Including anonymized mail, Usenet posting, and return addresses 
+  (no encryption).  Send mail to help@penet.fi for information.
+ 
+  Hal Finney has contributed an instruction manual for the cypherpunk
+  remailers on the ftp site soda.berkeley.edu (128.32.149.19):
+  pub/cypherpunks/hal's.instructions. See also scripts.tar.Z (UNIX
+  scripts to aid remailer use) and anonmail.arj (MSDOS batch files to
+  aid remailer use).
+
+  ebrandt@jarthur.claremont.edu
+  -----------------------------
+    Anonymized mail.  Request information from above address.
+    
+  elee7h5@rosebud.ee.uh.edu
+  -------------------------
+    Experimental anonymous remailer run Karl Barrus
+    <elee9sf@Menudo.UH.EDU>, with encryption to the server.  Request
+    information from that address.
+    
+  hal@alumni.caltech.edu
+  ----------------------
+    Experimental remailer with encryption to server and return
+    addresses.  Request information from above address.
+
+  hh@soda.berkeley.edu
+  hh@cicada.berkeley.edu
+  hh@pmantis.berkeley.edu
+  ----------------------
+    Experimental remailer.  Include header `Request-Remailing-To'.
+
+  nowhere@bsu-cs.bsu.edu 
+  ----------------------
+    Experimental remailer allowing one level of chaining.  Run by
+    Chael Hall.  Request information from above address.
+
+  phantom@mead.u.washington.edu 
+  -----------------------------
+    Experimental remailer with encryption to server.  `finger' site
+    address for information.
+
+  Notes
+  =====
+  
+  - Cypherpunk remailers tend to be unstable because they are often
+    running without site administrator knowledge. Liability issues
+    are wholly unresolved.
+  
+  - So far, all encryption is based on public-key cryptography and PGP
+    software (see the question on cryptography). 
+
+  - Encryption aspects (message text, destination address, replies)
+    vary between sites.
+
+  - Multiple chaining, alias unlinking, and address encryption are
+    mostly untested, problematic, or unsupported at this time.
+
+_____
+<8.2> What are the responsibilities associated with anonymity?
+
+  
+  Users
+  -----
+
+  - Use anonymity only if you have to. Frivolous uses weaken the
+    seriousness and usefulness of the capability for others.
+  - Do not use anonymity to provoke, harass, or threaten others.
+  - Do not hide behind anonymity to evade established conventions on
+    Usenet,  such as posting binary pictures to regular newsgroups.
+  - If posting large files, be attentive to bandwidth considerations.
+    Remember, simply sending the posting to the service increases
+    network traffic.
+  - Avoid posting anonymously to the regular hierarchy of Usenet; this
+    is the mostly likely place to alienate readers. The `alt'
+    hierarchy is preferred.
+  - Give as much information as possible in the posting (i.e.
+    references, etc.) Remember that content is the only means for
+    readers to judge the truth of the message, and that any
+    inaccuracies will tend to discredit the entire message and even
+    future ones under the same handle.
+  - Be careful not to include information that will reveal your
+    identity or enable someone to deduce it.  Test the system by
+    sending anonymized mail to yourself.
+  - Be aware of the policies of the anonymous site and respect them. 
+    Be prepared to forfeit your anonymity if you abuse the privilege.
+  - Be considerate and respectful of other's objections to anonymity.
+  - ``Hit-and-run'' anonymity should be used with utmost reservation.
+    Use services that provide anonymous return addresses instead.
+  - Be courteous to the system operator, who may have invested large
+    amounts of time, be personally risking his account, or dedicating
+    his hardware, all for your convenience.
+
+  Operators
+  ---------
+
+  - Document thoroughly acceptable and unacceptable uses in an
+    introductory file that is sent to new users.  Have a coherent and
+    consistent policy and stick to it. State clearly what logging and
+    monitoring is occurring. Describe your background, interest, and
+    security measures. Will the general approach be totalitarian or
+    lassaiz-faire?
+  - Formulate a plan for problematic ethical situations and anticipate
+    potentially intense moral quandaries and dilemmas. What if a user
+    is blackmailing someone through your service? What if a user
+    posts suicidal messages through your service? Remember, your
+    users trust you to protect them.
+  - In the site introductory note, give clear examples  of situations
+    where you will take action and what these actions will be (e.g.
+    warn the user, limit anonymity to email or posting only, revoke
+    the account, 'out' the user, contact local administrator, etc.)
+  - Describe exactly the limitations of the software and hardware.
+    Address the bandwidth limitations of your site. Report candidly
+    and thoroughly all bugs that have  occurred.  Work closely with
+    users to isolate and fix bugs. Address all bugs noted below under
+    ``(in)stability of anonymity''.
+  - Document the stability of the site---how long has it been running?
+    What compromises have occured? Why are you running it? What is
+    your commitment to it?
+  - Include a disclaimer in outgoing mail and messages.  Include an
+    address for complaints, ideally appended to every outgoing item. 
+    Consult a lawyer about your liability.
+  - Be committed to the long-term stability of the site. Be prepared
+    to deal with complaints and `hate mail' addressed to you.  If you
+    do not own the hardware the system runs on or are not the system
+    adminstrator, consult those who do and are.
+  - Be considerate of providing anonymity to various groups.  If
+    possible, query group readers.
+  - Keep a uniformity and simplicity of style in outgoing message
+    format that can be screened effectively by kill files.  Ensure
+    the key text `Anon' is  somewhere in every header.
+  - Take precautions to ensure the security of the server from
+    physical and  network-based attacks and infiltrations.
+
+  Readers
+  -------
+  
+  - Do not complain, attack, or discredit a poster for the sole reason
+    that he is posting anonymously, make blanket condemnations that
+    equate anonymity with cowardice and criminality, or assail
+    anonymous traffic in general for mostly neutral reasons (e.g. its
+    volume is heavy or increasing).
+  - React to the anonymous information unemotionally.  Abusive posters
+    will be encouraged further if they get irrationally irate
+    responses.  Sometimes the most effective response is silence.
+  - Notify operators if very severe abuses occur, such as piracy,
+    harassment, extortion, etc.
+  - Do not complain about postings being inappropriate because they
+    offend you personally.
+  - Use kill files to screen anonymous postings if you object to the
+    idea of anonymity itself.
+  - Avoid the temptation to proclaim that all anonymous postings
+    should be barred from particular groups because no `possible' or
+    `conceivable' need exists.
+
+  References
+  ----------
+  
+  See e.g. ftp.eff.org:/pub/academic/anonymity:
+
+_____
+<8.3> How do I `kill' anonymous postings?
+
+  James Thomas Green <jgreen@zeus.calpoly.edu>:
+
+  
+  Note that anonymous server operators have the capability to mask
+  anonymous postings under which the above method will not work; so
+  far this practice is not widespread, but it may become more common
+  as a countermeasure to widespread anonymous filtering.
+  
+_____
+<8.4> What is the history behind anonymous posting servers?
+
+  Originally anonymous posting services were introduced for
+  individual, particularly volatile newsgroups, where anonymity is
+  almost the preferred method of communication, such as talk.abortion
+  and alt.sex.bondage.  One of the first was one by Dave Mack
+  started in ~1988 for alt.sex.bondage. Another early one was
+  wizvax.methuen.ma.us run by Stephanie Gilgut (Gilgut Enterprises)
+  but was disbanded due to  lack of funds.  The system provided
+  anonymous return addresses. n7kbt.rain.com (John Opalko) took up
+  the functions of this server, including reinstating the anonymous
+  alias file. The group ``alt.personals has been chewing through
+  servers like there's no tomorrow.''
+  
+  Spurred by the disappearance of `wizvax' and interested in
+  researching the idea, Karl Kleinpaste
+  <Karl_Kleinpaste@godiva.nectar.cs.cmu.edu> developed his own system
+  from scratch in six hours. By this time the idea of extending the
+  server to new, more `mainstream'  groups was starting to emerge,
+  and he explored the possibility partly at the specific request  by
+  multiple users for anonymity in other groups. ``The intended
+  advantage of my system was specifically to allow multiple group
+  support, with a single anon identifier across all.  This was
+  arguably the single biggest deficiency of previous anon systems.'' 
+  K. Kleinpaste posted a message on rec.nude asking users whether an
+  anonymous service would be welcome there, and judged a consensus
+  against it. 
+
+  K. Kleinpaste introduced what he calls a ``fire extinguisher'' to
+  `squelch' or `plonk' abusive users in response to complaints, and
+  used this in three cases. Nevertheless, after a few months of
+  intense traffic he was eventually overwhelmed by the abuses of his
+  server. ``Even as restricted as it was, my system was subjected to
+  abuses to the point where it was ordered dismantled by the
+  facilities staff here. Such abuses started right after it was
+  created.''
+
+  In ~Nov 1992, Johan Helsingius (julf@penet.FI) set up the most
+  controversial anonymous site to date. anon.penet.fi is based on
+  scripts and C code written by K. Kleinpaste and supports anonymized
+  mail, posting, and return addresses. He initially wanted to confine
+  the service to Scandinavian users but expanded it to worldwide
+  accessability in response to 'lots' of international requests.
+  
+  J. Helsingius policy of allowing anonymous posting to every Usenet
+  newsgroup has been met with strong and serious ideological
+  opposition (e.g. by news adminstrators in news.admin.policy).
+  Because of the relative newness and recent emergence of the medium,
+  abuses by anonymous posters  tend to have higher visibility than
+  ``routine'' abuses. His total commitment to preservation of
+  anonymity is also controversial.
+
+  For example, in a highly controversial and publicized case in ~Feb
+  1993,  an anonymous user posted a supposed transcript of desperate
+  crew dialogue during the Challenger shuttle disaster via
+  anon.penet.fi to sci.astro. Despite that the transcript had been
+  posted in the same place up to a year earlier (then
+  non-anonymously) and actually originated not with the poster but a
+  New York news tabloid, subsequent responses consisted largely of
+  vociferous outrage at the poster's use of anonymity, reverberating
+  through many newsgroups. 
+  
+  The original poster, using the same anonymous handle, later conceded
+  that the story ``seemed likely to have been fabricated,''
+  suggesting the plausible possibility that the original intent was
+  not to provoke outrage but gauge reactions on the authenticity of
+  the story (albeit crudely), free of personal risk from perceived
+  association with the item.  The ensuing commotion generated queries
+  for the original article by late-entering readers. The anonymous
+  user later posted deliberately offensive comments at his
+  detractors.
+
+  Despite piercingly irate and outraged complaints, and even the vocal
+  opposition and verbal abuse of K. Kleinpaste and eminent news
+  operators, J. Helsingius has largely avoided use of the ``fire
+  extingisher'' and the ``group bouncer'' mechanisms that limit the
+  scope of the service. As of ~March 1993 the anon.penet.fi site is
+  best described as `inundated': it has registered over 13,000 users
+  in its initial three months of operation, forwards ~3000 messages a
+  day, and approximately 5% of all Usenet postings are anonymized
+  through the site. The immense popularity is probably largely due
+  to the capability for `global' anonymity which has allowed users to
+  find creative uses in diverse areas not previously envisioned.
+
+  Johan Helsingius has been subject to extraordinary pressure to
+  dismantle his server in ~Feb 1993. At one point K. Kleinpaste
+  threatened publicly to organize a sort of vigilante group of irate
+  news operators to  send out revocation commands on all messages
+  originating from the site.  J. Helsingius has also alluded to
+  threats of flooding the  server.  The server has crashed several
+  times, at least once due to a saturation `mailbombing' through it
+  by an anonymous user.  Mr. Helsingius reports spending up to 5
+  hours per day  answering email requests alone associated with the
+  service's administration. In response to the serious threats he
+  disabled global group access temporarily for one week and
+  encouraged his users to defend the service publicly.
+  
+  Based on fast-moving dialogue and creative suggestions by
+  ``cypherpunks,'' J. Helsingius has identified many security
+  weaknesses and valuable new features for the service, and is
+  currently in the process of code development and testing. He is
+  planning on upgrading the IBM compatible 386 machine to a 486 soon
+  to handle the voluminous load and is  considering integrating a new
+  system with very sophisticated functionality, including multiple
+  email aliases, alias allocation control, public-key encryption,
+  etc.
+
+  A very sophisticated anonymous posting system was set up in Dec.
+  1992 by D. Clunie <dclunie@pax.tpa.com.au> that used cryptography
+  in both directions (to/from) the server for the highest degree of
+  confidentiality seen so far.  However, it was running on a public
+  access account, and he had to shut it down after only several
+  weeks, upon receiving requests and conditions apparently ultimately
+  originating from NSF representatives. D. Clunie has released the
+  software to the public domain.
+
+  Recently the idea of a newsgroup devoted to `whistleblowing' on
+  government abuses has received wide and focused attention, and
+  group formation is currently underway.  In the basic scenario the
+  group would allow people to post pseudonymously using remailers,
+  and even establish reputations based on their authentifiable
+  digital signatures. The traffic may eventually reach reporters in
+  the mainstream news media.  deltorto@aol.com has volunteered to
+  attack multiple aspects of this project, including distributing
+  easy-to-read documentation on posting, anonymization, and
+  encryption.
+
+  See also sections on ``views on anonymous posting'' below and ``what
+  is going on with anon.penet.fi?'' in this document.
+  
+  (Thanks to Carl Kleinpaste
+  <Karl_Kleinpaste@godiva.nectar.cs.cmu.edu>, David Clunie
+  <dclunie@pax.tpa.com.au> and Johan Helsingius <julf@penet.fi> for
+  contributions here.)
+
+_____
+<8.5> What is the value of anonymity?
+
+  KONDARED@PURCCVM.BITNET:
+    
+
+  morgan@engr.uky.edu (Wes Morgan):
+
+  dclunie@pax.tpa.com.au (David Clunie)
+   
+
+  From: doug@cc.ysu.edu (Doug Sewell)
+  
+
+  brad@clarinet.com (Brad Templeton):
+  
+
+  From: mandel@netcom.com (Tom Mandel)
+  
+  
+  n8729@anon.penet.fi (Hank Pankey)
+  
+
+  From: 00acearl@leo.bsuvc.bsu.edu
+  
+
+  xtkmg@trentu.ca (Kate Gregory):
+  
+
+  hoey@zogwarg.etl.army.mil (Dan Hoey):
+  
+
+  Karl Barrus <elee9sf@Menudo.UH.EDU>
+   
+
+  red@redpoll.neoucom.edu (Richard E. Depew):
+
+  From: C96@vm.urz.uni-heidelberg.de (Alexander EICHENER)
+
+  dave@elxr.jpl.nasa.gov (Dave Hayes):
+
+  
+  From: terry@geovision.gvc.com (Terry McGonigal)
+  
+
+  Karl_Kleinpaste@cs.cmu.edu (Karl Kleinpaste):
+
+  dave@elxr.jpl.nasa.gov (Dave Hayes):
+  
+
+_____
+<8.6> Should anonymous posting to all groups be allowed?
+
+  morgan@engr.uky.edu (Wes Morgan):
+  
+
+  twpierce@unix.amherst.edu (Tim Pierce):
+  
+  
+  hartman@ulogic.UUCP (Richard M. Hartman) writes:
+  
+
+  ogil@quads.uchicago.edu (Brian W. Ogilvie):
+
+  From: tarl@sw.stratus.com (Tarl Neustaedter)
+  
+
+  From: jbuck@forney.berkeley.edu (Joe Buck)
+
+ 
+  jik@mit.edu (J. Kamens):
+  
+
+  From: twpierce@unix.amherst.edu (Tim Pierce)
+  
+
+  From: lhp@daimi.aau.dk (Lasse Hiller|e Petersen)
+  
+
+  David A. Clunie (dclunie@pax.tpa

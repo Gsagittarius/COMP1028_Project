@@ -1,0 +1,256 @@
+comp.windows.x Frequently Asked Questions (FAQ) 1/5
+
+Archive-name: x-faq/part1
+Last-modified: 1993/04/04
+
+This article and several following contain the answers to some Frequently Asked 
+Questions (FAQ) often seen in comp.windows.x. It is posted to help reduce 
+volume in this newsgroup and to provide hard-to-find information of general 
+interest.
+
+		Please redistribute this article!
+
+This article includes answers to the following questions, which are loosely
+grouped into categories. Questions marked with a + indicate questions new to 
+this issue; those with significant changes of content since the last issue are 
+marked by !:
+
+  0)  TOPIC: BASIC INFORMATION SOURCES AND DEFINITIONS
+  1)! What books and articles on X are good for beginners?
+  2)! What courses on X and various X toolkits are available?
+  3)! What conferences on X are coming up?
+  4)  What X-related public mailing lists are available?
+  5)  How can I meet other X developers? 
+  6)  What related FAQs are available?
+  7)  How do I ask a net-question so as to maximize helpful responses?
+  8)  What publications discussing X are available?
+  9)  What are these common abbreviations/acronyms?
+ 10)  What is the ICCCM? (How do I write X-friendly applications?)
+ 11)  What is the X Consortium, and how do I join?
+ 12)  Just what are OPEN LOOK and Motif?
+ 13)  Just what is OpenWindows?
+ 14)  Just what is DECWindows?
+ 15)  What is PEX?
+ 16)  What is "low-bandwidth X" (LBX)? XRemote? PPP? SLIP? CSLIP?
+ 17)  TOPIC: USING X IN DAY-TO-DAY LIFE
+ 18)! What are all these different window managers?
+ 19)  Why does my X session exit when I kill my window manager (sic)?
+ 20)  Can I save the state of my X session, like toolplaces does?
+ 21)  How do I use another window manager with DEC's session manager?
+ 22)  How do I change the keyboard auto-repeat rate?
+ 23)  How do I remap the keys on my keyboard to produce a string?
+ 24)! How do I make a screendump or print my application?
+ 25)  How do I make a color PostScript screendump of the X display?
+ 26)  How do I make a screendump including the X cursor?
+ 27)  How do I convert/view Mac/TIFF/GIF/Sun/PICT/img/FAX images in X?
+ 28)  How can I change the titlebar of my xterm window?
+ 29)  Where can I find the xterm control sequences?
+ 30)- Why does the R3 xterm, et al, fail against the R4 server?
+ 31)  How can I use characters above ASCII 127 in xterm ?
+ 32)  Why are my xterm menus so small?
+ 33)  How can I print the current selection?
+ 34)  How does Xt use environment variables in loading resources?
+ 35)  How to I have the R4 xdm put a picture behind the log-in window?
+ 36)  Why isn't my PATH set when xdm runs my .xsession file?
+ 37)  How do I keep my $DISPLAY when I rlogin to another machine?
+ 38)  How can I design my own font?
+ 39)  Why does adding a font to the server not work (sic)?
+ 40)  How do I convert a ".snf" font back to ".bdf" font?
+ 41)  What is a general method of getting a font in usable format?
+ 42)  How do I use DECwindows fonts on my non-DECwindows server?
+ 43)  How do I add ".bdf" fonts to my DECwindows server?
+ 44)! How can I set backgroundPixmap in a defaults file? (What is XPM?)
+ 45)  Why can't I override translations? Only the first item works.
+ 46)  How can I have xclock or oclock show different timezones?
+ 47)  I have xmh, but it doesn't work. Where can I get MH?
+ 48)  Why am I suddenly unable to connect to my Sun X server?
+ 49)  Why don't the R5 PEX demos work on my mono screen?
+ 50)! How do I get my Sun Type-[45] keyboard fully supported by Xsun?
+ 51)  How do I report bugs in X?
+ 52)  Why do I get "Warning: Widget class version mismatch"?
+ 53)  Where can I find a dictionary server for xwebster?
+ 54)  TOPIC: OBTAINING X AND RELATED SOFTWARE AND HARDWARE
+ 55)  Is X public-domain software?
+ 56)  How compatible are X11R3, R4, and R5? What changes are there?
+ 57)! Where can I get X11R5 (source and/or binaries)?
+ 58)! Where can I get patches to X11R5?
+ 59)  What is the xstuff mail-archive?
+ 60)! Where can I get X11R4 (source and binaries)?
+ 61)  Where can I get OSF/Motif?
+ 62)  Does Motif work with X11R4? X11R5?
+ 63)  Where can I get toolkits implementing OPEN LOOK?
+ 64)! Where can I get other X sources? (including R5 modifications)
+ 65)! Where can I get interesting widgets?
+ 66)  Where can I get a good file-selector widget?
+ 67)  What widget is appropriate to use as a drawing canvas?
+ 68)  What is the current state of the world in X terminals?
+ 69)  Where can I get an X server with a touchscreen or lightpen?
+ 70)  Where can I get an X server on a PC (DOS or Unix)?
+ 71)  Where can I get an X server on a Macintosh running MacOS?
+ 72)  Where can I get X for the Amiga?
+ 73)  Where can I get a fast X server for a workstation?
+ 74)! Where can I get a server for my high-end Sun graphics board?
+ 75)  Where can I get an "X terminal" server for my low-end Sun 3/50?
+ 76)  What terminal emulators other than xterm are available?
+ 77)! Where can I get an X-based editor or word-processor?
+ 78)  Where can I get an X-based mailer?
+ 79)! Where can I get an X-based paint/draw program?
+ 80)! Where can I get an X-based plotting program?
+ 81)  Where can I get an X-based spreadsheet?
+ 82)  Where can I get X-based project-management software?
+ 83)  Where can I get an X-based PostScript previewer?
+ 84)  Where can I get an X-based GKS package?
+ 85)  Where can I get an X-based PEX package?
+ 86)  Where can I get an X-based TeX or DVI previewer?
+ 87)  Where can I get an X-based troff previewer?
+ 88)! Where can I get a WYSIWYG interface builder?
+ 89)  Where can I find X tools callable from shell scripts?
+ 90)  Where can I get an X-based debugger?
+ 91)! How can I "tee" an X program identically to several displays?
+ 92)  TOPIC: BUILDING THE X DISTRIBUTION [topic needs updating to R5]
+ 93)  What's a good source of information on configuring the X build?
+ 94)  Why doesn't my Sun with a cg6 work with R5?
+ 95)  Why doesn't my Sun with SunOS 4.1 know about _dlsym, etc.?
+ 96)  What is this strange problem building X clients on SunOS 4.1.2?
+ 97)  Why can't gcc compile X11R4 on my SPARC?
+ 98)  What are these I/O errors running X built with gcc?
+ 99)  What are these problems compiling X11R4 on the older Sun3?
+100)  What are these problems compiling the X server on SunOS 4.1.1?
+101)  What are these problems using R4 shared libraries on SunOS 4?
+102)  Can OLIT programs run with R5 Xt? (_XtQString undefined)
+103)  How do I get around the SunOS 4.1 security hole?
+104)  How do I get around the frame-buffer security hole?
+105)  TOPIC: BUILDING X PROGRAMS 
+106)  What is Imake?
+107)  Where can I get imake?
+108)  I have a program with an Imakefile but no Makefile. What to do?
+109)  Why can't I link to the Xlib shape routines?
+110)  What are these problems with "_XtInherit not found" on the Sun?
+111)  Why can't I compile my R3 Xaw contrib programs under the new X?
+112)  TOPIC: PROGRAMMING PROBLEMS AND PUZZLES
+113)  Why doesn't my program get the keystrokes I select for (sic)?
+114)  How do I figure out what window manager is running?
+115)  Is there a skeleton X program available?
+116)  Why does XtGetValues not work for me (sic)?
+117)  Why don't XtConfigureWidget/XtResizeWidget/XtMoveWidget work?
+118)  Why isn't there an XtReparentWidget call like XReparentWindow?
+119)  I'm writing a widget and can't use a float as a resource value.
+120)  Is this a memory leak in the X11R4 XtDestroyWidget()?!
+121)  Are callbacks guaranteed to be called in the order registered?
+122)  Why doesn't XtDestroyWidget() actually destroy the widget?
+123)  How do I query the user synchronously using Xt?
+124)  How do I determine the name of an existing widget?
+125)  Why do I get a BadDrawable error drawing to XtWindow(widget)?
+126)  Why do I get a BadMatch error when calling XGetImage?
+127)  How can my application tell if it is being run under X?
+128)  How do I make a "busy cursor" while my application is computing?
+129)  How do I fork without hanging my parent X program?
+130)  Can I make Xt or Xlib calls from a signal handler?
+131)  What are these "Xlib sequence lost" errors?
+132)  How can my Xt program handle socket, pipe, or file input?
+133)  How do I simulate a button press/release event for a widget?
+134)  Why doesn't anything appear when I run this simple program?
+135)  What is the difference between a Screen and a screen?
+136)  Can I use C++ with X11? Motif? XView?
+137)  Where can I obtain alternate language bindings to X?
+138)  Can XGetWindowAttributes get a window's background pixel/pixmap?
+139)  How do I create a transparent window?
+140)  Why doesn't GXxor produce mathematically-correct color values?
+141)  Why does every color I allocate show up as black?
+142)  Why can't my program get a standard colormap?
+143)  Why does the pixmap I copy to the screen show up as garbage? 
+144)  How do I check whether a window ID is valid?
+145)  Can I have two applications draw to the same window?
+146)  Why can't my program work with tvtwm or swm?
+147)  How do I keep a window from being resized by the user?
+148)  How do I keep a window in the foreground at all times?
+149)  How do I make text and bitmaps blink in X?
+150)+ How do I get a double-click in Xlib?
+151)! How do I render rotated text?
+152)  What is the X Registry? (How do I reserve names?)
+
+If you have suggestions or corrections for any of these answers or any 
+additional information, please send them directly to uunet!craft!faq;
+the information will be included in the next revision (or possibly the one 
+after that; thanks for the many suggestions which haven't been incorporated 
+yet). 
+
+This version of the FAQ is in the process of having R3 information replaced
+by R5 information.
+
+This posting is intended to be distributed at approximately the beginning of 
+each month. New versions are archived on export.lcs.mit.edu and are also 
+available from mail-server@pit-manager.mit.edu and archive-server@nic.switch.ch
+(send "help").
+
+The information contained herein has been gathered from a variety of sources. 
+In many cases attribution has been lost; if you would like to claim 
+responsibility for a particular item, please let me know. 
+
+Conventions used below: telephone numbers tend to be Bell-system unless 
+otherwise noted; prices on items are not included; email addresses are those
+that work from the US.
+
+X Window System is a trademark of the Massachusetts Institute of Technology. 
+Other trademarks are the property of their respective owners.
+
+(Note: a script by George Ferguson (ferguson@cs.rochester.edu) to pretty-print
+this faq is available from ugle.unit.no:/pub/X11/contrib/xfaq2texinfo.)
+
+----------------------------------------------------------------------
+Subject:   0)  TOPIC: BASIC INFORMATION SOURCES AND DEFINITIONS
+----------------------------------------------------------------------
+Subject:   1)! What books and articles on X are good for beginners?
+
+	Ken Lee of SynOptics (klee@synoptics.com) regularly posts to 
+comp.windows.x and ba.windows.x a bibliography containing cites of all known 
+reference books and how-to manuals and also cites of selected technical 
+articles on X and X programming; it is ftp-able as 
+	export.lcs.mit.edu:/contrib/Xbibliography and 
+	gatekeeper.dec.com:/pub/X11/contrib/Xbibliography
+
+Here is an unordered set of the reference books and tutorials most useful for
+beginners; most appear on that list [comments are gathered from a variety of 
+places and are unattributable]:
+
+Asente, Paul J., and Swick, Ralph R., "X Window System Toolkit, The Complete
+Programmer's Guide and Specification", Digital Press, 1990.  The bible on Xt. A
+treasury of information, excellent and invaluable.  Distributed by Digital 
+Press, ISBN 1-55558-051-3, order number EY-E757E-DP; and by Prentice-Hall, 
+ISBN 0-13-972191-6. Also available through DEC Direct at 1-800-DIGITAL. 
+[The examples are on export.lcs.mit.edu in contrib/ and on gatekeeper.dec.com 
+(16.1.0.2) in pub/X11/contrib as asente-swick.examples.tar.Z.  They were also 
+posted to comp.sources.x as xt-examples/part0[1-5].]
+
+Jones, Oliver, Introduction to the X Window System, Prentice-Hall, 1988, 1989.
+ISBN 0-13-499997-5. An excellent introduction to programming with Xlib.  
+Written with the programmer in mind, this book includes many practical tips 
+that are not found anywhere else. This book is not as broad as the O'Reilly 
+Xlib tutorial, but Jones is an experienced X programmer and this shows in the 
+quality and depth of the material in the book. Originally written for X11R1, 
+recent printings have included corrections and additions and current material.
+ 
+Young, Doug. "The X Window System: Applications and Programming with Xt (Motif 
+Version)," Prentice Hall, 1989 (ISBN 0-13-497074-8). The excellent tutorial 
+"X Window System Programming and Applications with Xt," (ISBN 0-13-972167-3) 
+updated for Motif. [The examples are available on export; the ones from the 
+Motif version are in ~ftp/contrib/young.motif.tar.Z.]
+
+Young, Doug and John Pew, "The X Window System: Programming and Applications 
+with Xt, OPEN LOOK Edition" (ISBN 0-13-982992-X). The tutorial rewritten for 
+OLIT, with new examples and drag/drop information. [Examples are on export in
+youg.olit.tar.Z and in you OpenWindows 3 distribution in 
+$OPENWINHOME/share/src/olit/olitbook.]
+
+Heller, Dan. "Motif Programmers Manual". The 6th Volume in the O'Reilly series
+covers Motif application programming; it's full of good examples. With Motif
+reference pages. (ISBN 0-9937175-70-6.)  [The examples are available on uunet
+in comp.sources.x and nutshell archives.] [A Motif 1.2 will be out soon.]
+ 
+Scheifler, Robert, and James Gettys, with Jim Flowers and David Rosenthal, "X 
+Window System: The Complete Reference to Xlib, X Protocol, ICCCM, XLFD, X 
+Version 11, Release 5, Third Edition," Digital Press, 1992. "The Bible" in its 
+latest revision, an enhanced version of X documentation by the authors of the 
+Xlib documentation. This is the most complete published description of the X 
+programming interface and X protocol. It is the primary reference work and is 
+not introductory tutorial documentation; additional tutorial works

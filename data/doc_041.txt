@@ -1,0 +1,510 @@
+Privacy & Anonymity on the Internet FAQ (2 of 3)
+
+Archive-name: net-privacy/part2
+Last-modified: 1993/3/3
+Version: 2.1
+
+IDENTITY, PRIVACY, and ANONYMITY on the INTERNET
+================================================
+
+(c) 1993 L. Detweiler.  Not for commercial use except by permission
+from author, otherwise may be freely copied.  Not to be altered. 
+Please credit if quoted.
+
+SUMMARY
+=======
+
+Email and account privacy, anonymity, file encryption,  academic 
+computer policies, relevant legislation and references, EFF, and 
+other privacy and rights issues associated with use of the Internet
+and global networks in general.
+
+(Search for <#.#> for exact section. Search for '_' (underline) for
+next section.)
+
+PART 2
+====== (this file)
+
+Resources
+---------
+
+<4.1> What UNIX programs are related to privacy?
+<4.2> How can I learn about or use cryptography?
+<4.3> What is the cypherpunks mailing list?
+<4.4> What are some privacy-related newsgroups?  FAQs?
+<4.5> What is internet Privacy Enhanced Mail (PEM)?
+<4.6> What are other Request For Comments (RFCs) related to privacy?
+<4.7> How can I run an anonymous remailer?
+<4.8> What are references on privacy in email?
+<4.9> What are some email, Usenet, and internet use policies?
+<4.10> What is the MIT ``CROSSLINK'' anonymous message TV program?
+
+Miscellaneous
+-------------
+
+<5.1> What is ``digital cash''?
+<5.2> What is a ``hacker'' or ``cracker''?
+<5.3> What is a ``cypherpunk''?
+<5.4> What is `steganography' and anonymous pools?
+<5.5> What is `security through obscurity'?
+<5.6> What are `identity daemons'?
+<5.7> What standards are needed to guard electronic privacy?
+
+Issues
+------
+
+<6.1> What is the Electronic Frontier Foundation (EFF)?
+<6.2> Who are Computer Professionals for Social Responsibility (CPSR)?
+<6.3> What was `Operation Sun Devil' and the Steve Jackson Game case?
+<6.4> What is Integrated Services Digital Network (ISDN)?
+<6.5> What is the National Research and Education Network (NREN)?
+<6.6> What is the FBI's proposed Digital Telephony Act?
+<6.7> What other U.S. legislation is related to privacy on networks?
+<6.8> What are references on rights in cyberspace?
+<6.9> What is the Computers and Academic Freedom (CAF) archive?
+
+Footnotes
+---------
+
+<7.1> What is the background behind the Internet?
+<7.2> How is Internet `anarchy' like the English language?
+<7.3> Most Wanted list
+<7.4> Change history
+
+* * *
+
+RESOURCES
+=========
+
+_____
+<4.1> What UNIX programs are related to privacy?
+
+  For more information, type `man [cmd]' or `apropos [keyword]' at the
+  UNIX shell prompt.
+
+    passwd - change password
+    finger - obtain information about a remote user
+    chfn   - change information about yourself obtainable by remote
+             users (sometimes `passwd -f')
+    chmod  - change the rights associated with a file or directory
+    umask  - (shell) change the default (on creation) file access
+             rights
+    ls     - list the rights associated with files and directories
+    xhost  - allow or disable access control of particular users to an
+             Xwindow server
+    last   - list the latest user logins on the system and their
+             originations
+    who    - list other users, login/idle times, originations
+    w      - list other users and what they are running
+    xhost  - access control list for X Window client use
+    xauth  - control X Window server authentication
+    
+    .signature  - file in the home directory appended to USENET posts
+    .forward    - file used to forward email to other accounts
+    .Xauthority - file used for X Window server authentication keys
+    $SIGNATURE  - variable used for name in email and USENET postings
+
+  The 'tcpdump' packet-tracing program is loosely based on SMI's
+  "etherfind" although none of the etherfind code remains.  It was
+  originally written by Van Jacobson, Lawrence Berkeley Laboratory,
+  as part of an ongoing research project to investigate and improve
+  tcp and internet gateway performance.  A current version is
+  available via anonymous ftp from host ftp.ee.lbl.gov (currently at
+  address 128.3.254.68) file tcpdump.tar.Z (a compressed Unix tar
+  file). This program is subject to  the 'standard' Berkeley network
+  software copyright.
+
+_____
+<4.2> How can I learn about or use cryptography?
+
+  A general introduction to mostly theoretical cryptographic issues,
+  especially those frequently discussed in sci.crypt, is available
+  in FAQ form:
+
+  NIST (U.S. National Institute for Standards and Technology)
+  publishes an introductory paper on cryptography, special
+  publication 800-2 ``Public-Key Cryptograhy'' by James Nechvatal
+  (April 1991).  Available via anonymous FTP from
+  csrc.ncsl.nist.gov (129.6.54.11), file pub/nistpubs/800-2.txt. 
+  Also via available anonymous FTP from wimsey.bc.ca as crypt.txt.Z
+  in the crypto directory.  Covers technical mathematical aspects
+  of encryption such as number theory.
+
+  More general information can be found in a FAQ by Paul Fahn of RSA
+  Labortories via anonymous FTP from rsa.com in /pub/faq.ps.Z.  See
+  the `readme' file for information on the `tex' version.  Also
+  available as hardcopy for $20 from   RSA Laboratories, 100 Marine
+  Parkway, Redwood City, CA  94065.  Send questions to
+  faq-editor@rsa.com.
+
+  Phil Zimmerman's PGP (Pretty Good Privacy) public-domain package
+  for public key encryption is available at numerous sites, and is
+  in widespread use over the internet for general UNIX-based file
+  encryption (including email).  Consult the archie FTP database. 
+  Also see the newsgroup alt.security.pgp.  Mailing list requests
+  to info-pgp-request@lucpul.it.luc.edu.
+
+  From the RIPEM FAQ by Marc VanHeyningen
+  <mvanheyn@whale.cs.indiana.edu> on news.answers:
+
+  Note: cryptography is generally not well integrated into email yet
+  and some system proficiency is required by users to utilize it.
+
+_____
+<4.3> What is the cypherpunks mailing list?
+
+  Eric Hughes <hughes@toad.com> runs the `cypherpunk' mailing list
+  dedicated to ``discussion about technological defenses for privacy
+  in the digital domain.''  Send email to
+  cypherpunks-request@toad.com to be added or subtracted from the
+  list. From the charter:
+
+_____
+<4.4> What are some privacy-related newsgroups?  FAQs?
+  
+  Newsgroups
+  ==========
+
+  alt.comp.acad-freedom.news
+  alt.comp.acad-freedom.talk 
+  --------------------------
+    Moderated and unmoderated issues related to academic freedom and
+    privacy at universities. Documented examples of violated
+    privacy in e.g. email.  Documented examples of `censorship' as
+    in e.g. limiting USENET groups local availability.
+
+  alt.cyberpunks
+  --------------
+    Virtual reality, (science) fiction by William Gibson and Bruce 
+    Sterling, cyberpunk in the mainstream.
+ 
+  alt.hackers
+  -----------
+    USENET Network News Transfer Protocol (NNTP) posting mechanisms, 
+    Simple Mail Transfer Protocol (SMTP), `obligatory hack' reports.
+
+  alt.privacy
+  -----------
+    General privacy issues involving taxpaying, licensing, social
+    security numbers, etc.
+  
+  alt.security 
+  comp.security.misc
+  ------------------
+    Computer related security issues.  FAQ in news.answers below.
+  
+  alt.security.pgp
+  alt.security.ripem
+  ----------------
+    Dedicated to discussing public domain cryptographic software
+    packages: PGP, or ``Pretty Good Privacy'' Software developed by
+    Phil Zimmerman for public key encryption, and RIPEM by Mark
+    Riordan for public key and DES encryption.
+  
+  comp.society.privacy
+  --------------------
+    Privacy issues associated with computer technologies.  Examples:
+    caller identification, social security numbers, credit
+    applications, mailing lists, etc.  Moderated.
+    
+  comp.eff.news
+  comp.eff.talk
+  -------------
+    Moderated and unmoderated groups associated with the Electronic
+    Frontier Foundation started by Mitch Kapor for protecting civil
+    and constitutional rights in the electronic realm.
+  
+  news.admin
+  news.admin.policy
+  -----------------
+    Concerns of news administrators.  NNTP standards and mechanisms.
+    
+  news.lists
+  ----------
+    USENET traffic distributions.  Most frequent posters, most
+    voluminous groups, most active sites, etc.
+  
+  sci.crypt
+  ---------
+    Considers scientific and social issues of cryptography. 
+    Examples: legitimate use of PGP, public-key patents, DES,
+    cryptographic security, cypher breaking, etc.
+  
+
+  FAQs
+  ====
+
+  FAQs or ``Frequently-Asked Questions'' are available in the
+  newsgroups *.answers or via anonymous FTP to pit-manager.mit.edu
+  [18.172.1.27] (also rtfm.mit.edu)  from the directory
+  /pub/usenet/news.answers/[x] where [x] is the archive name. This
+  FAQ is archived in the file `net-privacy'.   Others are:
+
+  network-info/part1  
+  ------------------
+    Sources of information about the Internet and how to connect to
+    it, through the NSF or commercial vendors.
+  
+  alt-security-faq
+  ----------------
+    Computer related security issues arising in alt.security and
+    comp.security.misc, mostly UNIX related.
+  
+  ssn-privacy 
+  -----------
+    Privacy issues associated with the use of the U.S. Social
+    Security number (SSN).
+  
+  pdial
+  -----
+    Public dialup internet accounts list.
+  
+  college-email/part1
+  -------------------
+    How to find email addresses for undergraduate and graduate
+    students, faculty and staff at various colleges and
+    universities.
+  
+  ripem/faq
+  ---------
+    Information on RIPEM, a program for public key mail encryption
+    officially sanctioned by Public Key Partners Inc., the company
+    that owns patents on public key cryptography.
+  
+  unix-faq/faq/part1
+  ------------------
+    Frequently-asked questions about UNIX, including information on
+    `finger' and terminal spying.
+
+  distributions/*
+  ---------------
+     Known geographic, university, and network distributions.
+
+_____
+<4.5> What is internet Privacy Enhanced Mail (PEM)?
+
+  Internet drafts on Privacy Enhanced Mail (PEM) describe a standard
+  under revision for six years delineating the official protocols for
+  email encryption.  The standard has only recently stabilized and
+  implementations are being developed.
+
+  - RFC-1421: ``Privacy Enhancement for Internet Electronic Mail: 
+    Part I: Message Encryption and Authentication Procedures.'' J.
+    Linn <104-8456@mcimail.com>
+
+  - RFC-1422: ``Privacy Enhancement for Internet Electronic Mail: Part
+    II: Certificate-Based Key Management'' S. Kent <Kent@BBN.com>
+
+  - RFC-1424: ``Privacy Enhancement for Internet Electronic Mail: 
+    Part IV: Key Certification and Related Services'' B. Kaliski
+    <burt@rsa.com>
+
+  - RFC-1423: ``Privacy Enhancement for Internet Electronic Mail: Part
+    III: Algorithms, Modes, and Identifiers'' D. Balenson
+    <belenson@tis.com>
+
+  Send email to pem-info@tis.com for more information.  See ``RFCs 
+  related to privacy'' for information on how to obtain RFCs.
+  
+_____
+<4.6> What are other Requests For Comments (RFCs) related to privacy?
+
+  RFC-822:  SMTP, Simple Mail Transfer Protocol
+  RFC-977:  NNTP, Network News Transfer Protocol
+  RFC-1036: Standard for interchange of network news messages
+  RFC-1208: Glossary of Networking Terms
+  RFC-1207: Answers to ``experienced Internet user'' questions
+  RFC-1206: Answers to ``new Internet user'' questions
+  RFC-1355: Privacy issues in Network Information center databases
+
+  
+  RFC-1177 is ``FYI: Answers to commonly asked ``new internet user'' 
+  questions, and includes: basic terminology on the Internet (TCP/IP,
+  SMTP, FTP), internet  organizations such as IAB (Internet
+  Activities Board) and IETF  (Internet Enbgineering Task Force), and
+  a glossary of terms.  Also from ftp.eff.org:
+  /pub/internet-info/internet.q.
+
+  
+_____
+<4.7> How can I run an anonymous remailer?
+
+  Cypherpunk remailer source is at soda.berkeley.edu in the
+  /pub/cypherpunks directory.  It's written in PERL, and is
+  relatively easy to install (no administrative rights are required).
+  Karl Barrus  <elee9sf@menudo.uh.edu> has more information and
+  modifications. Also, most remailer operators mentioned above are
+  amenable to discussing features, problems, and helping new sites
+  become operational. Address all points in the section
+  ``responsibities of anonymous use'' in this document prior to
+  advertising your service.  You should be committed to the long-term
+  stability of the site and avoid running one surreptitiously.
+
+_____
+<4.8> What are references on privacy in email?
+
+  Brown, Bob. ``EMA Urges Users to Adopt Policy on E-mail Privacy.''  
+  Network World (Oct 29, 1990), 7.44: 2.
+  
+  Bairstow, Jeffrey. ``Who Reads your Electronic Mail?'' Electronic
+  Business  (June 11, 1990) 16 (11): 92.
+
+  ``Electronic Envelopes - the uncertainty of keeping e-mail private''
+  Scientific American, February 1993.
+
+  ftp.eff.org
+  ===========
+
+  /pub/eff/papers/email_privacy
+  ---
+    Article on the rights of email privacy. by Ruel T. Hernandez.
+
+  /pub/academic/law/privacy.email
+  ---
+    ``Computer Electronic Mail and Privacy'', an edited version of a
+    law school seminar paper by Ruel T. Hernadez.
+
+  /pub/eff/papers/email-privacy-biblio-2
+  ---
+    Compilation of bibliography on E-Mail and its privacy issues (part
+    2 of the work).  Compiled by Stacy B. Veeder (12/91).
+
+  /pub/eff/papers/email-privacy-research
+  ---
+    The author at Digital Research tried to formalize their employee
+    privacy policy on E-Mail.  The casesightings are divided into two
+    groups: US Constitutional law, and California law.
+
+  /pub/eff/papers/company-email
+  ---
+    Formulating a Company Policy on Access to and Disclosure of
+    Electronic Mail on Company Computer Systems by David R. Johnson
+    and John Podesta for the Electronic Mail Assocation
+
+  /pub/cud/alcor
+  ---
+    Information on Alcor Co., an e-mail privacy suit.
+
+  /pub/academic/law/privacy.email
+  ---
+    Email privacy search at Berkeley.
+
+_____
+<4.9> What are some email, Usenet, and internet use policies?
+
+  The Computer Policy and Critiques Archive is a collection of the
+  computer policies of many schools and networks, run by the
+  Computers and Academic Freedom group on the Electronic Frontier
+  Foundation FTP site. The collection also includes critiques of some
+  of the policies.
+
+  ftp.eff.org
+  ===========
+  
+  /pub/cud/networks
+  ---
+    Acceptable Use Policies for various networks, including CompuServe
+    (file `compuserve'), NSFNET (file `nsfnet') with information on
+    research and commercial uses. See /pub/cud/networks/index.
+
+  /pub/cud/networks/email
+  ---
+    Policies from various sysadmins about how they handle the issue of
+    email privacy,  control, and abuse, compiled by T. Hooper 
+    <hooper_ta@cc.curtin.edu.au>.
+  
+  /pub/cud/schools/
+  ---
+    Computer use policies of a number of schools. See schools/Index
+    for a full list and description.
+
+  
+  Commentary
+  ==========
+
+  /pub/academic/faq/policy.best
+  ---
+    Opinions on the best academic computer policies.
+
+  /pub/academic/faq/email.policies
+  ---
+    Do any universities treat email and computer files as private?
+
+  /pub/academic/faq/netnews.writing
+  ---
+    Policies on what users write on Usenet.
+
+  /pub/academic/faq/netnews.reading
+  ---
+    Policies on what users read on Usenet: should my university remove
+    (or restrict) Netnews newsgroups because some people find them
+    offensive?
+
+  /pub/academic/faq/policy
+  ---
+    What guidance is there for creating or evaluating a university's
+    academic computer policy?
+
+______
+<4.10> What is the MIT ``CROSSLINK'' anonymous message TV program?
+
+  Messages can be posted to the service via email.  For more
+  information send email to crosslink@athena.mit.edu.
+
+MISCELLANEOUS
+=============
+
+_____
+<5.1> What is ``digital cash''?
+
+  With digital encryption and authentication technologies, the
+  possibility of a widespread digital cash system may someday be
+  realized.  A system utilizing codes sent between users and banks
+  (similar to today's checking system except entirely digital) may
+  be one approach.  The issues of cryptography, privacy, and
+  anonymity are closely associated with transfer of cash in an
+  economy.  See the article in Scientific American by David Chaum
+  (~Dec.1992).
+
+  An experimental digital bank is run by Karl Barrus
+  <elee9sf@Menudo.UH.EDU> based on suggestions by Hal Finney on the
+  cypherpunks mailing list.  To use the server send mail to
+  elee7h5@rosebud.ee.uh.edu message with the following text:
+
+    ::
+    command: help
+    
+    user@host
+
+  where `user@host' is your email address.
+ 
+  
+_____
+<5.2> What is a ``hacker'' or ``cracker''?
+
+  These terms arouse strong feelings by many on their meaning,
+  especially on the internet.  In the general news media in the past
+  a person who uses computers and networks to malicious ends (such as
+  breaking into systems) has been referred to as a hacker, but most
+  internet users prefer the term ``cracker'' for this.  Instead, a
+  ``hacker'' is perceived as a benign but intensely ambitious,
+  curious, and driven computer user who explores obscure areas of a
+  system, for example---something of a proud electronic pioneer and
+  patriot.  This is the sense intended in this document.  See also
+  the ``Hacker's Dictionary'' and the FAQ `alt-security-faq'.
+ 
+ 
+_____
+<5.3> What is a ``cypherpunk''?
+
+  From the charter of the cypherpunk mailing list:
+
+  See information on the cypherpunk mailing list below.
+
+  See also the CryptoAnarchist Manifesto and the Cryptography Glossary
+  in soda.berkeley.edu:/pub/cypherpunks.
+
+_____
+<5.4> What is `steganography' and anonymous pools?
+
+  Closely associated with

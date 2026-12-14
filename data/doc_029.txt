@@ -1,0 +1,315 @@
+FAQ - What is the DoD?
+
+This is a periodic posting intended to answer the Frequently Asked
+Question: What is the DoD? It is posted the first of each month, with
+an expiration time of over a month. Thus, unless your site's news
+software is ill-mannered, this posting should always be available.
+This WitDoDFAQ is crossposted to all four rec.motorcycles groups in an
+attempt to catch most new users, and followups are directed to
+rec.motorcycles.
+
+Last changed 9-Feb-93 to add a message from the KotL, and a bit of
+Halon.
+
+			VERSION 1.1
+
+This collection was originally assembled by Lissa Shoun, from the
+original postings. With Lissa's permission, I have usurped the title of
+KotWitDoDFAQ. Any corrections, additions, bribes, etc. should be aimed at
+blgardne@javelin.sim.es.com.
+
+------------------------------------------------------------------------
+
+Contents:
+How do I get a DoD number?	by Blaine Gardner	DoD #46
+DoD "Road Rider" article	by Bruce Tanner		DoD #161
+What is the DoD?		by John Sloan		DoD #11
+The DoD Logo			by Chuck Rogers		DoD #3
+The DoD  (this started it all)	by The Denizen of Doom	DoD #1
+The DoD Anthem			by Jonathan Quist	DoD #94
+Why you have to be killed	by Blaine Gardner	DoD #46
+The rec.moto.photo.archive	courtesy of Bruce Tanner DoD #161
+Patches? What patches?		by Blaine Gardner	DoD #46
+Letter from the AMA museum      by Jim Rogers, Director DoD #395
+The DoD Rules			by consensus
+Other rec.moto resources	by various Keepers	DoD #misc
+The rec.moto.reviews.archive	courtesy of Loki Jorgenson DoD #1210
+Updated stats & rides info	by Ed Green (DoD #111) and others
+
+------------------------------------------------------------------------
+			How do I get a DoD number?
+
+If the most Frequently Asked Question in rec.motorcycles is "What is the
+DoD?", then the second most Frequently Asked Question must be "How do I
+get a DoD number?" That is as simple as asking the Keeper of the List
+(KotL, accept no substitue Keepers) for a number. If you're feeling
+creative, and your favorite number hasn't been taken already, you can
+make a request, subject to KotL approval. (Warning, non-numeric, non-
+base-10 number requests are likely to earn a flame from the KotL. Not
+that you won't get it, but you _will_ pay for it.)
+
+Oh, and just one little, tiny suggestion. Ask the KotL in e-mail. You'll
+just be playing the lightning rod for flames if you post to the whole
+net, and you'll look like a clueless newbie too.
+
+By now you're probably asking "So who's the KotL already?". Well, as
+John Sloan notes below, that's about the only real "secret" left around
+here, but a few (un)subtle hints can be divulged. First, it is not myself,
+nor anyone mentioned by name in this posting (maybe :-), though John was
+the original KotL. Second, in keeping with the true spirit of Unix, the
+KotL's first name is only two letters long, and can be spelled entirely
+with hexadecimal characters. (2.5, the KotL shares his name with a line-
+oriented text utility.) Third, he has occasionally been seen posting
+messages bestowing new DoD numbers (mostly to boneheads with "weenie
+mailers"). Fourth, there is reason to suspect the KotL of being a
+Dead-Head.
+
+***************** Newsflash: A message from the KotL ******************
+
+Once you have surmounted this intellectual pinnacle and electronically
+groveled to the KotL, please keep in mind that the KotL does indeed
+work for a living, and occasionally must pacify its boss by getting
+something done.  Your request may languish in mailer queue for (gasp!)
+days, perhaps even (horrors!) a week or two.  During such times of
+economic activity on the part of the KotL's employers, sending yet
+another copy of your request will not speed processing of the queue (it
+just makes it longer, verification of this phenominon is left as an
+excersize for the reader).  If you suspect mailer problems, at least
+annotate subsequent requests with an indication that a former request
+was submitted, lest you be assigned multiple numbers (what, you think
+the KotL *memorizes* the list?!?).
+
+***********************************************************************
+
+One more thing, the KotL says that its telepathic powers aren't what
+they used to be. So provide some information for the list, will ya?
+The typical DoD List entry contains number, name, state/country, &
+e-mail address. For example:
+
+0111:Ed Green:CA:ed.green@East.Sun.COM
+
+(PS: While John mentions below that net access and a bike are the only
+requirements for DoD membership, that's not strictly true these days, as
+there are a number of Denizens who lack one or both.)
+
+Blaine (Dances With Bikers) Gardner   blgardne@javelin.sim.es.com
+
+------------------------------------------------------------------------
+
+            "Denizens of Doom", by Bruce Tanner (DoD 0161)
+
+      [Road Rider, August 1991, reprinted with Bruce's permission]
+
+There is a group of motorcyclists that gets together and does all the normal 
+things that a bunch of bikers do.  They discuss motorcycles and  
+motorcycling, beverages, cleaning fluids, baklavah, balaclava, caltrops,  
+helmets, anti-fog shields, spine protectors, aerodynamics, three-angle valve
+seats, bird hits, deer whistles, good restaurants, racing philosophy, 
+traffic laws, tickets, corrosion control, personalities, puns, double 
+entendres, culture, absence of culture, first rides and friendship.  They 
+argue with each other and plan rides together.
+
+The difference between this group and your local motorcycle club is that, 
+although they get together just about everyday, most have never seen each 
+other face to face.  The members of this group live all over the known world 
+and communicate with each other electronically via computer.
+
+The computers range from laptops to multi-million dollar computer centers;  
+the people range from college and university students to high-tech industry 
+professionals to public-access electronic bulletin-board users.  Currently, 
+rec.motorcycles (pronounced "wreck-dot-motorcycles," it's the file name for 
+the group's primary on-line "meeting place") carries about 2250 articles per 
+month;  it is read by an estimated 29,000 people.  Most of the frequent 
+posters belong to a motorcycle club, the Denizens of Doom, usually referred 
+to as the DoD.
+
+The DoD started when motorcyclist John R. Nickerson wrote a couple of 
+parodies designed to poke fun at motorcycle stereotypes.  Fellow computer 
+enthusiast Bruce Robinson posted these articles under the pen name, "Denizen 
+of Doom."  A while later Chuck Rogers signed off as DoD nr. 0003 Keeper of 
+the Flame.  Bruce was then designated DoD nr. 0002, retroactively and, of 
+course, Nickerson, the originator of the parodies, was given DoD nr. 0001.
+
+The idea of a motorcycle club with no organization, no meetings and no rules 
+appealed to many, so John Sloan -- DoD nr. 0011 -- became Keeper of the 
+List, issuing DoD numbers to anyone who wanted one.  To date there have been 
+almost 400 memberships issued to people all over the United States and 
+Canada, as well as Australia, New Zealand, the United Kingdom, France, 
+Germany, Norway and Finland.
+
+Keeper of the List Sloan eventually designed a club patch.  The initial run 
+of 300 patches sold out immediately.  The profits from this went to the 
+American Motorcycle Heritage Foundation.  Another AMHF fund raiser -- 
+selling Denizens of Doom pins to members -- was started by Arnie Skurow a 
+few months later.  Again, the project was successful and the profits were 
+donated to the foundation.  So far, the Denizens have contributed over $1500 
+to the AMA museum.  A plaque in the name of the Denizens of Doom now hangs 
+in the Motorcycle Heritage Museum.
+
+As often as possible, the DoD'ers crawl out from behind their CRTs and go 
+riding together.  It turns out that the two largest concentrations of 
+DoD'ers are centered near Denver/Boulder, Colorado, and in California's 
+"Silicon Valley."  Consequently, two major events are the annual Assault on 
+Rollins Pass in Colorado, and the Northern versus Southern California 
+"Joust."
+
+The Ride-and-Feed is a bike trip over Rollins Pass, followed by a big 
+barbecue dinner.  The concept for the Joust is to have riders from Northern 
+California ride south; riders from Southern California to ride north, 
+meeting at a predesignated site somewhere in the middle.  An additional plan 
+for 1991 is to hold an official Denizens of Doom homecoming in conjunction 
+with the AMA heritage homecoming in Columbus, Ohio, in July.
+
+Though it's a safe bet the the Denizens of Doom and their collective 
+communications hub, rec.motorcycles, will not replace the more traditional 
+motorcycle organizations, for those who prowl the electronic pathways in 
+search of two-wheeled camaraderie, it's a great way for kindred spirits to 
+get together.  Long may they flame.
+
+"Live to Flame -- Flame to Live"	[centerbar]
+
+This official motto of the Denizens of Doom refers to the ease with which 
+you can gratuitously insult someone electronically, when you would not do 
+anything like that face to face.  These insults are known as "flames";  
+issuing them is called "flaming."  Flames often start when a member 
+disagrees with something another member has posted over the network.  A 
+typical, sophisticated, intelligent form of calm, reasoned rebuttal would be 
+something like:  "What an incredibly stupid statement, you Spandex-clad 
+poseur!"  This will guarantee that five other people will reply in defense 
+of the original poster, describing just what they think of you, your riding 
+ability and your cat.
+
+------------------------------------------------------------------------
+
+          _The Denizens of Doom: The Saga Unfolds_
+
+                  by John Sloan  DoD #0011
+
+Periodically the question "What is DoD?" is raised. This is one of
+those questions in the same class as "Why is the sky blue?", "If there
+is a God, why is there so much suffering in the world?" and "Why do
+women inevitably tell you that you're such a nice guy just before they
+dump you?", the kinds of questions steeped in mysticism, tradition,
+and philosophy, questions that have inspired research and discussion
+by philosophers in locker rooms, motorcycle service bays, and in the
+halls of academe for generations. 
+
+A long, long time ago (in computer time, where anything over a few
+minutes is an eternity and the halting problem really is a problem) on
+a computer far, far away on the net (topologically speaking; two
+machines in the same room in Atlanta might route mail to one another
+via a system in Chicago), a chap who wished to remain anonymous (but
+who was eventually assigned the DoD membership #1) wrote a satire of
+the various personalities and flame wars of rec.motorcycles, and
+signed it "The Denizen of Doom". Not wishing to identify himself, he
+asked that stalwart individual who would in the fullness of time
+become DoD #2 to post it for him. DoD #2, not really giving a whit
+about what other people thought and generally being a right thinking
+individual, did so.  Flaming and other amusements followed. 
+
+He who would become the holder of DoD membership #3 thought this was
+the funniest thing he'd seen in a while (being the sort that is pretty
+easily amused), so he claimed membership in the Denizens of Doom
+Motorcycle Club, and started signing his postings with his membership
+number. 
+
+Perhaps readers of rec.motorcycles were struck with the vision of a
+motorcycle club with no dues, no rules, no restrictions as to brand or
+make or model or national origin of motorcycle, a club organized
+electronically.  It may well be that readers were yearning to become a
+part of something that would provide them with a greater identity, a
+gestalt personality, something in which the whole was greater than the
+sum of its parts.  It could also be that we're all computer nerds who
+wear black socks and sneakers and pocket protectors, who just happen
+to also love taking risks on machines with awesome power to weight
+ratios, social outcasts who saw a clique that would finally be open
+minded enough to accept us as members. 
+
+In a clear case of self fulfilling prophesy, The Denizens of Doom
+Motorcycle Club was born. A club in which the majority of members have
+never met one another face to face (and perhaps like it that way), yet
+feel that they know one another pretty well (or well enough given some
+of the electronic personalities in the newsgroup). A club organized
+and run (in the loosest sense of the word) by volunteers through the
+network via electronic news and mail, with a membership/mailing list
+(often used to organize group rides amongst members who live in the
+same region), a motto, a logo, a series of photo albums circulating
+around the country (organized by DoD #9), club patches (organized by
+#11), and even an MTV-style music video (produced by #47 and
+distributed on VHS by #18)! 
+
+Where will it end? Who knows? Will the DoD start sanctioning races,
+placing limits on the memory and clock rate of the on-board engine
+management computers? Will the DoD organize poker runs where each
+participant collects a hand of hardware and software reference cards?
+Will the DoD have a rally in which the attendees demand a terminal
+room and at least a 386-sized UNIX system? Only time will tell. 
+
+The DoD has no dues, no rules, and no requirements other than net
+access and a love for motorcycles. To become a member, one need only
+ask (although we will admit that who you must ask is one of the few
+really good club secrets). New members will receive via email a
+membership number and the latest copy of the membership list, which
+includes name, state, and email address. 
+
+The Denizens of Doom Motorcycle Club will live forever (or at least
+until next year when we may decided to change the name). 
+
+                  Live to Flame - Flame to Live
+
+------------------------------------------------------------------------
+
+     The DoD daemon as seen on the patches, pins, etc. by
+
+	Chuck Rogers,  car377@druhi.att.com,  DoD #0003
+ 
+
+                :-(           DoD            )-: 
+               :-(  x    __         __    x   )-:      
+              :-(  x    / /         \ \    x   )-:     
+             :-(  x    / / -\-----/- \ \    x   )-:    
+            :-(  L     | \/  \   /  \/ |     F   )-:   
+            :-(  I     | /    \ /    \ |     L   )-:   
+            :-(  V     \/ __   /   __ \/     A   )-:   
+            :-(  E     / /  \     /  \ \     M   )-:   
+            :-(        | |   \   /   | |     E   )-:   
+            :-(  T     | | . | _ | . | |         )-:   
+            :-(  O     | \___// \\___/ |     T   )-:   
+            :-(         \     \_/     /      O   )-:   
+            :-(  F       \___     ___/           )-:   
+            :-(  L        \ \     / /        L   )-:   
+            :-(  A         \ vvvvv /         I   )-:   
+            :-(  M         | (   ) |         V   )-:   
+            :-(  E         | ^^^^^ |         E   )-:   
+             :-(  x        \_______/        x   )-:    
+              :-(  x                       x   )-:     
+               :-(  x   rec.motorcycles   x   )-:
+                :-(          USENET          )-:
+
+------------------------------------------------------------------------
+
+                      The DoD
+
+              by the Denizen of Doom    DoD #1
+ 
+Welcome one and all to the flamingest, most wonderfullest newsgroup of
+all time: wreck.mudder-disciples or is it reak.mudder-disciples? The
+Names have been changes to protect the Guilty (riders) and Innocent
+(the bikes) alike. If you think you recognize a contorted version of
+your name, you don't. It's just your guilt complex working against
+you. Read 'em and weep. 
+
+We tune in on a conversation between some of our heros. Terrible
+Barbarian is extolling the virtues of his Hopalonga Puff-a-cane to
+Reverend Muck Mudgers and Stompin Fueling-Injection: 
+
+Terrible: This Hopalonga is the greatest... Beats BMWs dead!! 
+
+Muck: I don't mean to preach, Terrible, but lighten up on the BMW
+     crowd eh?  I mean like I like riding my Yuka-yuka Fudgeo-Jammer
+     11 but what the heck.  
+
+Stompin: No way, the BMW is it, complete, that's all man.
+
+Terrible: Nahhhh, you're sounding like Heritick Ratatnack! Hey, at
+     least he

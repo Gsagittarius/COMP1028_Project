@@ -1,0 +1,636 @@
+Re: Looking for X windows on a PC (long list of known servers)
+
+Here's a listing that I came accross a while ago.  This question seems to 
+come up often enough that I figured this would be of interest.  Note that 
+the server "X Appeal" for DOS is available in demo form on the internet via 
+anonymous ftp.  This is one way of quickly checking out the feasability of 
+using your system as an X server.  Enjoy!
+
+- Pete
+
+------------------------------- Begin Enclosure ----------------------------
+From: mccoy@gothamcity.jsc.nasa.gov (Daniel J. McCoy)
+Newsgroups: comp.windows.x,news.answers
+Subject: X Servers for DOS, Microsoft Windows, OS/2, Macs, Amigas, Atari
+Reply-To: mccoy@gothamcity.jsc.nasa.gov (Daniel J. McCoy)
+Organization: I-NET Inc.
+Summary: This is a guide or list of X servers that can be used on nonUNIX [sic] networked machines to display X clients running on UNIX machines.
+
+Archive-name: XServers-NonUNIX
+Last-modified: 1993/04/01
+Version: 12.0
+
+================================================================================
+     X Servers for DOS, Microsoft Windows, OS/2, Macs, Amigas, Atari
+================================================================================
+                      April 1, 1993 - Volume 12.0
+================================================================================
+AUTHOR:         Daniel J. McCoy
+                I-NET Inc.
+                Software Technology Branch
+                Information Systems Directorate
+                NASA/Johnson Space Center
+
+POST MAIL:      NASA Mail Code PT4
+                NASA/Johnson Space Center
+                Houston, Texas 77058
+
+E-MAIL:         mccoy@gothamcity.jsc.nasa.gov
+================================================================================
+This is a monthly guide of X servers that can be used on non-UNIX
+networked machines to display X clients running on UNIX machines.  I
+use the name UNIX loosely here.  I know others can run X.
+
+The sources for this information come from many places:  the FAQ for
+comp.windows.x, blurbs and info packets from the vendors, user manuals
+for the products themselves, conversations with sales representatives,
+personal experience, comp.windows.x articles, etc.
+
+Please forward any corrections or updates to the above address.
+
+This file is also available by anonymous ftp at:
+        export.lcs.mit.edu[18.24.0.12] in /contrib/XServers-NonUNIX.txt.Z
+        ftp.uwp.edu[131.210.1.4] in /pub/misc/XServers-NonUNIX.txt
+        msdos.archive.umich.edu[141.211.164.153] in
+                msdos/info/XServers-NonUNIX.txt and msdos/info/xnonunix.zip
+
+X Servers for DOS:
+        DESQview/X
+        IBM X/Windows
+        Micro X-DOS
+        Micro X-lite
+        PC DECWindows Motif V3.0
+        PC X-Windows
+        PC Xsight
+        PC-XView
+        SAGE 1280 Adapter and X Windows Display Server
+        TeemTalk-X
+        Vista-eXceed
+        X Appeal
+        Xinet X-Station
+        Xnth
+        XoftWare for DOS
+        XoftWare for TIGA/DOS
+
+X Servers Microsoft Windows:
+        DESQview/X
+        eXcursion for Windows
+        eXodus for MS Windows
+        HCL-eXceed/W
+        MicroX
+        MultiView/X
+        PC-XView
+        Vista-eXceed
+        X-One
+        X11/AT
+        XoftWare
+        XVision
+
+X Servers OS/2:
+        IBM X-Windows for OS/2
+
+X Servers Macintosh:
+        eXodus
+        MacX
+
+X Servers Amiga:
+        UNKNOWN
+        X Window System Version 11 Release for the Amiga Computer
+
+X Servers Atari:
+        X/TOS/window/server and X/TOS/window/server/color
+==X-Servers==X-Servers==X-Servers==X-Servers==X-Servers==X-Servers==X-Servers===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+DESQview/X
+==========
+Vendor:
+        Melinda
+        Quarterdeck Office Systems, Inc.
+        150 Pico Boulevard
+        Santa Monica, CA 90405
+        TEL: (310)392-9851
+        FAX: (310)399-3802
+Price:
+        $275
+Latest Version:
+        1.0
+CPU:
+        386SX or higher (286 version available)
+Memory:
+        4 Mbytes
+Operating System:
+        DOS 3.0 or higher
+        DR DOS 6 or higher
+Mouse:
+        optional - MS compatible pointing device
+Graphics:
+        EGA, VGA, Super VGA, 8514/A, or 256 color DGIS
+Ethernet Card:
+
+Network Software:
+
+Disk Space:
+        40 Mbyte hard drive
+Features:
+        incorporates X into the DESQview multi-tasking DOS environment
+        adds a graphical 3D look and feel to DESQview
+        gives users a choice of window managers (look and feels)
+        provides a growth path from character mode DOS to industry standard
+                graphical user interfaces
+        runs most regular DOS applications
+        runs DOS Extended applications up to 4Gbytes
+        can display DOS applications within graphical windows
+        multitasks DOS applications and X Clients either locally or remotely
+        provides a simple port of applications from other X systems to
+                DESQview/X and vice versa
+        gives developers a choice of application appearances, based on toolkit
+                chosen
+        supports toolkits that provide features required by developers such as
+                push buttons, scrollbars, pop up dialogue boxes, etc.
+        Adobe Type Manager for scalable fonts and scalable DOS windows
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+IBM X/Windows
+=============
+Vendor:
+        IBM
+        part #5765-025
+Price:
+
+Latest Version:
+        2.1
+CPU:
+
+Memory:
+
+Operating System:
+        DOS
+Mouse:
+
+Graphics:
+
+Ethernet Card:
+
+Network Software:
+
+Disk Space:
+
+Features:
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+Micro X-DOS
+===========
+Vendor:
+        StarNet Communications Corporation
+        3073 Lawrence Expressway
+        Santa Clara, CA 95051
+        TEL: (408)739-0881
+        FAX: (408)739-0936
+        micro-x@starnet.com
+Prices:
+        $345.00 1 unit
+        $225.00 ea. 5 pack (greater discount for larger quantities)
+        upgrades at 25% of original price
+        educational discount of 10%
+Latest Version:
+        1.6.1
+CPU:
+        386, 486
+Memory:
+        2 Mbytes
+Operating System:
+        DOS 3.1 or higher
+Mouse:
+        2 or 3 button mouse with MS compatible driver
+Graphics:
+        Ahead(V5000)
+        ATI(18800)
+        Everex(VP VGA)
+        Genoa(6400)
+        Paradise(900C00/11/30)
+        STB(EM-16)
+        Trident(8800CS)
+        Tseng Labs(ET-3000-4000)
+        Video7(HT208 V7VGA)
+        Western Digital(900C00/11/30)
+        ZyMOS(Poach51)
+        VESA
+        and others
+Ethernet Card:
+        3Com/3C501/503/505/523
+        3Com EtherLink/MC
+        Cabletron 1-2-3000
+        Micom-Interlan NI5010-5210
+        Western Digital WD80003E
+        Novell NE-1000/2000
+        National Semiconductor
+        boards that have their own packet driver from manufacturer
+Network Software Included:
+        StarNet TCP/IP (integrated)
+        NCSA Telnet, ftp, lpr, etc.
+        Packet Drivers (Clarkson/Crynwr)
+Network Software Supported:
+        Beame & Whiteside - BW-TCP
+        FTP Software - PC/TCP
+        Sun - PC-NFS
+Disk Space:
+        3 Mbytes (9 Mbytes for all fonts)
+        5-1/4 1.2 Mbyte or 3-1/2 1.44 Mbyte needed
+Features:
+        X11R4
+        Intelligent installation program
+        TCP/IP built-in
+        Support Motif, OPEN LOOK, and DEC
+        Supports Clarkson (Crynwr) packet drivers
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+Micro X-lite
+============
+Vendor:
+        StarNet Communications Corporation
+        3073 Lawrence Expressway
+        Santa Clara, CA 95051
+        TEL: (408)739-0881
+        FAX: (408)739-0936
+        micro-x@starnet.com
+Prices:
+        $75.00
+Latest Version:
+        1.5.3
+CPU:
+        286, 386, 486
+Memory:
+        640 Kbytes
+Operating System:
+        DOS 3.1 or higher
+Mouse:
+        2 or 3 button mouse with MS compatible driver
+Graphics:
+        Ahead(V5000)
+        ATI(18800)
+        Everex(VP VGA)
+        Genoa(6400)
+        Paradise(900C00/11/30)
+        STB(EM-16)
+        Trident(8800CS)
+        Tseng Labs(ET-3000-4000)
+        Video7(HT208 V7VGA)
+        Western Digital(900C00/11/30)
+        ZyMOS(Poach51)
+        VESA 
+        and others
+Ethernet Card:
+        3Com/3C501/503/505/523
+        3Com EtherLink/MC
+        Cabletron 1-2-3000
+        Micom-Interlan NI5010-5210
+        Western Digital WD80003E
+        Novell NE-1000/2000
+        National Semiconductor
+        boards that have their own packet driver from manufacturer
+Network Software Included:
+        StarNet TCP/IP (integrated)
+        NCSA Telnet, ftp, lpr, ...
+        Packet Drivers (Clarkson/Crynwr)
+Network Software Supported:
+        Beame & Whiteside - BW-TCP
+        FTP Software - PC/TCP
+        Sun - PC-NFS
+Disk Space:
+        2 Mbytes
+        5-1/4 1.2 Mbyte or 3-1/2 1.44 Mbyte needed
+Features:
+        X11R4
+        Intelligent installation program
+        TCP/IP built-in
+        8 clients on screen at time
+	Fixed font oriented (variable fonts available)
+        Support Motif, OPEN LOOK, and DEC
+        Supports Clarkson (Crynwr) packet drivers
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+PC DECWindows Motif V3.0
+========================
+Vendor:
+        Dennis Giokas
+        PC DECWindows Development
+        Digital Equipment Corporation
+        30 Porter Rd.
+        Littleton, MA 01460
+Price:
+
+Latest Version:
+        V3.0
+CPU:
+        286, 386
+Memory:
+        up to 15 Mbytes
+Operating System:
+        MS-DOS
+Mouse:
+        any pointing device with MS Mouse V6.0 or later interface
+Graphics:
+        EGA (16 color and mono)
+        MCGA
+        VGA (16 color and mono)
+        enhanced VGA (800x600 16 color and mono)
+        8514/A (1024x768 16/256 color)
+        pseudo color visual
+Ethernet Card:
+
+Network Software:
+        TCP/IP and DECnet
+Disk Space:
+
+Features:
+        X11 Release 4 server
+        integrated virtual memory manager
+        standard IBM-compatible keyboards and Digital's LK250
+        Session manager client integrated into the server
+        suspend session feature to run DOS commands
+        Font Compiler for Adobe Bitmap Distribution files
+        KEYSYM compiler to customize the keyboard for default KEYCODE to KEYSYM
+                mappings; over 70 pre-defined keyboard mapping files
+        Configuration utility to define hardware environment and user
+                preferences
+        supports DECnet and TCP/IP.  Available from DEC.
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+PC-XView
+========
+Vendor:
+        Network Computing Devices Inc.
+        PC-Xdivision
+        9590 SW Gemini Drive
+        Beaverton, OR  97005
+        TEL: (800)800-9599, (503)641-2200
+        FAX: (503)643-8642
+
+        There are also 15 NCD technical and sales offices around the United
+                States and other international offices
+Price:
+        PC-Xview for DOS      $445.00 for 1  $1780.00 for 5
+        Annual Maintenance    $150.00 for 1   $450.00 for 5
+        Update                $125.00 for 1   $375.00 for 5
+Latest Version:
+        PC-Xview for DOS     Version 4.0
+CPU:
+        286, 386 (386 recommended)
+Memory:
+        1 Mbyte (2 Mbytes recommended)
+Operating System:
+        DOS 3.2 or higher
+Mouse:
+
+Graphics:
+        CGA, EGA, VGA, SVGA, XGA, TIGA
+        8514/A Video Standard supported with extended memory
+        Japanese Graphics Mode
+        high resolution graphics boards:  Compac, Dell, HP, NEC,
+                Spectragraphics Squeegee, and over 50 other DGIS-based
+Ethernet Card:
+        over 35 Ethernet communications boards supported
+Network Software Needed:
+        TCP/IP
+        DECnet
+Disk Space:
+        5 Mbytes (7 Mbytes recommended)
+Features:
+        UNIX application support for traditional applications and
+                window managers such as Motif and OPEN LOOK
+        off-loads the graphics processing of UNIX hosts
+        hot-key to DOS
+        access to local peripherals and DOS utilities
+        easy and well-documented installation procedures
+        pop-up control panel
+        Motif compliant Local Window Manager
+        ability to run in Windows PIF window
+        hot-key between X and DOS (no longer have to exit) a TSR
+        DPMI compatibility
+        enhanced protocol tracing
+        Support XRemote protocol
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+PC X-Windows
+============
+Vendor:
+        Intelligent Decisions Inc.
+        536 Weddell Dr. Suite 2C
+        Sunnyvale, CA 94089
+        TEL: (408)734-3730
+        FAX: (408)734-3634
+Price:
+        $295
+Latest Version:
+
+CPU:
+        286, 386, 486
+Memory:
+        1 Mbyte (more recommended for hi-res or lots of pixmaps)
+Operating System:
+        DOS 3.1 of higher
+Mouse:
+        MS compatible mouse
+Graphics:
+        VGA, some SVGA
+Ethernet Card:
+
+Network Software:
+        FTP Software's PC/TCP
+        Wollongong's WIN/TCP
+Disk Space:
+        4 Mbytes on hard disk
+Features:
+        Port of MIT X11R4 server
+        Shape extension
+        MIT-MAGIC-COOKIE
+        XDMCP
+        font compiler
+        fonts supplied
+        Motif, Open Look, DECWindows (VMS and Ultrix) demonstrated to work with
+                this server at InterOp last year.
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+PC Xsight
+=========
+Vendor:
+        PC XSight
+        Locus Computing Corporation
+        9800 La Cienega Blvd.
+        Inglewood, CA 90301
+        TEL: (800)955-6287
+        CA: (213)670-6500
+        UK: +44 296 89911
+Price:
+
+Latest Version:
+
+CPU:
+        8088, 8086, 286, 386
+Memory:
+        640 Kbytes base memory with 512 Kbytes available
+        896 Kbytes extended memory
+Operating System:
+        MS/PC DOS 3.1 or later
+Mouse:
+        2 or 3 button mouse and driver (3 button mouse recommend)
+Graphics:
+        EGA, VGA, Hercules, or AT&T 6300
+Ethernet Card:
+        Excelan EXOS 205 or 205T
+        3COM 3C501
+        Western Digital WD8003E
+        Micom NI5210
+        Acer Multitech 5220
+Network Software:
+
+Disk Space:
+        5-1/4-inch high-density or 3-1/2-inch diskette drive
+        1 Mbyte
+Features:
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+SAGE 1280 Adapter and X Windows Display Server
+==============================================
+Vendor:
+        Sigma Designs, Inc.
+        46501 Landing Parkway
+        Fremont, CA 94538
+        TEL: (415)770-0100
+        FAX: (415)770-0110
+        TELEX: 17124
+Price:
+
+Latest Version:
+
+CPU:
+        286, 386, 486
+Memory:
+
+Operating System:
+        DOS 3.0 or higher or UNIX System V/386
+Mouse:
+
+Graphics:
+        high end multiscanning or fixed frequency 64 kHz monitors
+Ethernet Card:
+
+Network Software:
+
+Disk Space:
+
+Features:
+        menu-driven installation and configuration program
+        1280x1024 resolution
+        TIGA-340, 8514/A AI Emulation
+        CGA, MDA, Hercules, VGA pass-through emulation modes
+        256 colors displayable simultaneously from a palette of 16.7 million
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+TeemTalk-X
+==========
+Vendor:
+        Pericom
+        TEL: +44 (0908) 560022
+Price:
+
+Latest Version:
+
+CPU:
+
+Memory:
+
+Operating System:
+
+Mouse:
+
+Graphics:
+
+Ethernet Card:
+
+Network Software:
+
+Disk Space:
+
+Features:
+        for IBM clones allows toggling between X and DOS
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+Vista-eXceed
+============
+Vendor:
+        Control Data Corporation
+        Vista Distributing Computing
+        9315 Largo Drive West
+        Suite 250
+        Landover, MD 20785
+        TEL: (301)808-4270
+Price:
+        Vista-eXceed
+        Vista-eXceed Plus
+        Vista-eXceed Plus/8514A
+Latest Version:
+
+CPU:
+        286, 386, 486
+Memory:
+        640 Kbytes to 1 Mbyte for DOS server
+        1.64 Mbytes for Vista-eXceed Plus and Vista-eXceed Plus/8514A
+Operating System:
+        MS-DOS or PC-DOS 3.0 or higher
+Mouse:
+        2 or 3 button MS compatible mouse
+Graphics:
+        EGA, VGA, or SVGA
+        color or analog monochrome monitor
+Ethernet Card:
+        any supported by TCP/IP transports listed below
+Network Software:
+        PC/TCP Network Software for DOS by FTP Software Inc.
+        PC-NFS by Sun Microsystems, Inc.
+        WIN/TCP for DOS by The Wallongong Group, Inc.
+        Pathway Access for DOS by The Wallongong Group, Inc.
+        LAN WorkPlace TCP/IP Transport System by Novell/Excelan
+        3+Open TCP by 3COM Corporation
+        HP ARPA Services by Hewlett Packard Corporation
+        Net-One TCP BNS/PC by Ungermann-Bass, Inc.
+        BWNFS or Telnet Package by Beame & Whiteside Software Ltd.
+Disk Space:
+        hard disk
+Features:
+        can may up to 16 Mbytes available for client processing
+        emulates a 3-button mouse with a 2-button mouse
+        full interactive support for X font names and alias' schemes
+        locally modify keyboard mapping
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+
+===DOS===DOS===DOS===DOS===DOS===DOS==DOS===DOS===DOS===DOS===DOS===DOS===DOS===
+X Appeal
+========
+Vendor:
+        Giovanni Novelli
+        Xtreme s.a.s. - Livorno, Italy
+        FAX: +39-586-502310
+        xappeal@xtreme.sublink.org (before 1-1-93)
+        xappeal@xtreme.it          (after  1-1-93)
+Price:
+        $350    with quantity discounts:
+                23% off for 20 copies
+                39% off for 50 copies
+                51% off for 100 copies
+        additional 30% discount for educational institutions
+        demo copies available through anonymous ftp at garbo.uwasa.fi:
+                pc/demo/xap13exe.zip    (README and
