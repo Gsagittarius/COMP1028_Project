@@ -1,0 +1,29 @@
+# Build outputs
+build/
+bin/
+*.exe
+*.o
+*.obj
+*.stackdump
+
+# Generated outputs
+report.csv
+report.txt
+index.txt
+index.bin
+benchmark_results.csv
+evaluation_results.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# External corpora (download/convert, do not commit)
+evaluation/cranfield/
+evaluation/cranfield_ready/docs/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

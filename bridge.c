@@ -25,11 +25,10 @@ static DPosting *pool_alloc(void)
 /* Callback 1: tokenizer_next hands out one word, DQuery wants them all. */
 static int bridge_tokenize(void *context, const char *raw_query, DQuery *query)
 {
+    const Bridge *bridge = (const Bridge *)context;
     char   word[MAX_WORD_LENGTH];
     int    position = 0;
     size_t length;
-
-    (void)context;   /* the position variable carries the state */
 
     if (raw_query == NULL || query == NULL) {
         return 0;
@@ -39,6 +38,10 @@ static int bridge_tokenize(void *context, const char *raw_query, DQuery *query)
 
     while (query->count < D_MAX_QUERY_TERMS &&
            tokenizer_next(raw_query, &position, word, MAX_WORD_LENGTH)) {
+        if (bridge != NULL && bridge->stopwords != NULL &&
+            stopwords_contains(bridge->stopwords, word)) {
+            continue;
+        }
         length = strlen(word);
         if (length >= D_MAX_TERM_LENGTH) {
             length = D_MAX_TERM_LENGTH - 1;
@@ -117,7 +120,7 @@ DStatus bridge_search(Bridge *bridge,
     bridge_pool_used = 0;
 
     return d_search_run(raw_query, top_n,
-                        bridge_tokenize, NULL,
+                        bridge_tokenize, bridge,
                         bridge_lookup, bridge,
                         results);
 }
