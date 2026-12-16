@@ -1,0 +1,317 @@
+Introductory Macintosh frequently asked questions (FAQ)
+
+Archive-name: macintosh/general-faq
+Version: 2.1.3
+Last-modified:  April 16, 1993
+
+Copyright 1993, Elliotte Harold
+
+Changes:
+
+	2.1: Where can I FTP Macintosh software?
+
+		I added the ftp site anl.anl.fr.
+
+    2.5: What is .bin?  .hqx?  .cpt?  .image? .etc.?
+
+    	Disk Doubler will decode Packit archives.  Binhex 5.0
+    	will decode MacBinary files, NOT StuffIt files as the
+    	last version erroneously indicated.
+    	
+    2.7: I added the question 
+     
+    How can I get Binhex, StuffIt etc. from a PC?
+
+    
+
+                          comp.sys.mac.faq
+          Part 1: An Introduction to the Macintosh Newsgroups
+
+I.   Introduction
+      1. How do I use this document?
+      2. What other information is available?
+      3. Which newsgroup should I post to?
+      4. Someone just asked why the System was taking up sixteen 
+      megabytes on their IIcx.  Shouldn't I display my knowledge 
+      to the world by posting the seventeenth response to 
+      their question?
+II.  FTP
+      1. Where can I FTP Macintosh software?
+      2. Can I get shareware by E-mail?
+      3. Where can I find Application X?
+      4. Can someone mail me Application X?
+      5. What is .bin?  .hqx?  .cpt?  .image? .etc.?
+      6. How can I get BinHex?  StuffIt?  etc.?
+      7. How can I get BinHex, StuffIt, etc. from a PC?
+III.  Troubleshooting.  What to do when things go wrong
+      1. Identify the problem.
+      2. Read the READ ME file.
+      3. Check for viruses.
+      4. Reinstall the application and all its support files.
+      5. Reinstall the system software.
+      6. Isolate the problem.
+      7. Contact technical support.
+IV.  Preventive Maintenance
+      1. Trash Unneeded Files
+      2. Reevaluate Your Extensions
+      3. Rebuild the desktop.
+      4. Zap the PRAM and Reset the Clock
+      5. Resize the system heap.
+      6. Reinstall the system software.
+      7. Disk Utilities
+      8. Backing Up 
+      9. Disk Defragmentation
+     10. Reformatting and partitioning your hard disk
+
+Other FAQ lists currently available:
+
+B.    comp.sys.mac.system:
+
+I.   Memory
+      1. Why is my system using so much memory?
+      2. What is Mode 32?  the 32-bit enabler?  Do I need them?
+      3. Cache and Carry (How much memory should I allot to my cache?)
+II.  System Software
+      1. Why does Apple charge for System 7.1?
+      2. What does System 7.1 give me for my $35 that System 7.0 doesn't?
+      3. Where can I get System 7.1?
+      4. How can I use System 6 on a System 7 only Mac? 
+      5. Non-US scripts and systems
+      6. What is System 7 Tuneup?  Do I need it?
+      7. Why do my DA's disappear when I turn on MultiFinder?
+      8. Do I need System 7.0.1?
+      9. How can I get System 7.0.1 on 800K disks?
+III. Hard Disks, Filesharing, and the File System
+      1. Help! My folder disappeared!
+      2. Why can't I throw this folder away?
+      3. Why can't I share my removable drive?
+      4. Why can't I eject this SyQuest cartridge?  CD-ROM?  etc.
+      5. Why can't I rename my hard disk?
+IV.  Miscellaneous:
+      1. What does System Error XXX mean?
+      2. What is a Type 1 error?
+      3. What is A/ROSE?
+      4. Easy Access or One Answer, Many Questions
+
+C.    comp.sys.mac.misc:
+
+I.   Viruses
+      1. Help!  I have a virus!
+      2. Reporting new viruses
+II.  Printing and PostScript
+      1.  How do I make a PostScript file?
+      2.  How do I print a PostScript file?
+      3.  Why won't my PostScript file print on my mainframe's printer?
+      4.  Why are my PostScript files so big?
+      5.  How can I print PostScript on a non-PostScript printer?
+      6.  How do I make my ImageWriter II print in color?
+      7.  Why doesn't PrintMonitor work with the ImageWriter?
+      8.  Why did my document change when I printed it?
+      9.  How can I preview a PostScript file?
+      10. How do I edit a PostScript file?
+III. DOS and the Mac
+      1. How can I move files between a Mac and a PC?
+      2. How can I translate files to a DOS format?
+      3. Should I buy SoftPC or a real PC?
+IV.  Security
+      1. How can I prevent users from changing the contents of a folder?
+      2. How can I password protect my Mac?
+V.   No particular place to go  (Miscellaneous Miscellanea)
+      1. Are there any good books about the Mac?
+      2. How do I take a picture of the screen?
+      3. How do I use a picture for my desktop?
+      4. Can I Replace the "Welcome to Macintosh" box with a picture?
+      5. What is AutoDoubler? SpaceSaver? More Disk Space?  Are they safe?
+      6. How do they compare to TimesTwo, Stacker and eDisk?
+      7. Where did my icons go?
+      8. Where can I find a user group?
+
+      This work is Copyright 1993 by Elliotte M. Harold.  Permission
+  is hereby granted to distribute this unmodified document provided
+  that no fee in excess of normal on-line charges is required for
+  such distribution.  Portions of this document may be extracted and
+  quoted free of charge and without necessity of citation in normal
+  on-line communication provided only that said quotes are not
+  represented as the correspondent's original work.  Permission for
+  quotation of this document in printed material and edited on-line
+  communication  (such as the Info-Mac Digest and TidBITS) is given
+  subject to normal citation procedures (i.e. you have to say where
+  you got it). 
+  
+    Disclaimer:  I do my best to ensure that information contained 
+  in this document is current and accurate, but I can accept no
+  responsibility for actions resulting from information contained
+  herein.  This document is provided as is and with no warranty of 
+  any kind.  Corrections and suggestions should be addressed to
+  erh0362@tesla.njit.edu. 
+  
+    Apple, Macintosh, LaserWriter, ImageWriter, Finder, HyperCard and
+  MultiFinder are registered trademarks and PowerBook is a trademark
+  of Apple Computer, Inc.  Linotronic is a registered trademark of
+  Linotype-Hell AG, Inc.  PostScript is a registered trademark and
+  Illustrator and Photoshop are trademarks of Adobe Systems, Inc. 
+  Microsoft is a registered trademark of Microsoft Corporation. 
+  PageMaker is a registered trademark of Aldus Corp.  AutoDoubler 
+  and DiskDoubler are trademarks of Fifth Generation Systems, Inc. 
+  StuffIt and StuffIt Deluxe are trademarks of Raymond Lau and
+  Aladdin Systems, Inc.  StuffIt SpaceSaver is a trademark of Aladdin
+  Systems, Inc.  More Disk Space is a trademark of Alysis Software
+  Corporation.  TimesTwo is a trademark of Golden Triangle Computers,
+  Inc.  UNIX is a registered trademark of AT&T.  All other tradenames
+  are trademarks of their respective manufacturers.
+  
+      This is the FIRST part of the this FAQ.  The second part is 
+  posted to comp.sys.mac.system and features many questions about
+  system  software.  The third part is posted every two weeks in
+  comp.sys.mac.misc.  Tables of contents for those two pieces are
+  included above. Please familiarize  yourself with all three
+  sections of this document  before posting. 
+  
+         All pieces  are available for anonymous ftp from
+  rtfm.mit.edu (18.172.1.27) in the directory 
+  pub/usenet/news.answers/macintosh.  Except for this introductory
+  FAQ which appears in multiple newsgroups and is stored as
+  general-faq.Z, the name of each file has the format of the last
+  part of the group name followed by "-faq.Z", e.g the FAQ for
+  comp.sys.mac.system is stored as system-faq.Z and the FAQ for
+  comp.sys.mac.misc is stored as misc-faq.Z.  RTFM stores files as 
+  compressed (.Z) BINARY files.  If you leave off the .Z at the end
+  of  the file name when "getting" the file, rtfm will automatically 
+  decompress the file before sending it to you.  You can also have 
+  these files mailed to you by sending an E-mail message to 
+  mail-server@rtfm.mit.edu with the line:  send
+  pub/usenet/news.answers/macintosh/"name"  in the body text where
+  "name" is the name of the file you want as  specified above (e.g.
+  general-faq).  You can also send this server a message with the
+  subject "help" for more detailed instructions.   
+
+    
+
+ ==================== 
+ I HAVE A QUESTION...  (1.0)
+ ====================
+  
+       Congratulations!  You've come to the right place.  Usenet is 
+  a wonderful resource for information ranging from basic questions
+  (How do I lock a floppy disk?) to queries that would make Steve
+  Jobs himself run screaming from the room in terror.  (I used
+  ResEdit to remove resources Init #11, WDEF 34, and nVIR 17 from my
+  system file and used the Hex Editor to add code string #A67B45 as a
+  patch to the SFGetFile routine so the Standard File Dialog Box
+  would be a nice shade of mauve.  Everything worked fine until I
+  installed SuperCDevBlaster, and now when I use the Aldus driver to
+  print from PageMaker 5.0d4 to a Linotronic 6000 my system hangs. 
+  P.S.  I'm running System 6.0.2 on a PowerBook 170.) 
+  
+       Since the Macintosh newsgroups are medium to high volume, we
+  ask that you first peruse this FAQ list including at least the
+  table of contents for the other pieces of it, check any other
+  relevant on-line resources listed below in question 1.2, especially
+  the FAQ lists for the other Macintosh newsgroups, and RTFM (Read
+  the Friendly Manual) before posting your question.  We realize that
+  you are personally incensed that the System is taking up fourteen
+  of your newly-installed twenty megs of RAM, but this question has
+  already made its way around the world three hundred times before,
+  and it's developing tired feet.  Finally, before posting to any
+  newsgroup (Macintosh or otherwise), please familiarize yourself
+  with the basic etiquette of Usenet as described in the newsgroup
+  news.announce.newusers.
+
+ HOW DO I USE THIS DOCUMENT?  WHERE CAN I GET IT?  (1.1) 
+     
+         comp.sys.mac.faq is currently divided into multiple pieces,
+  a general introduction which you're reading now, and specific lists
+  for the newsgroups comp.sys.mac.system and comp.sys.mac.misc.  FAQ
+  lists for comp.sys.mac.wanted, comp.sys.mac.apps and
+  comp.sys.mac.hardware are in development.  When ready each part
+  will be available in its respective newsgroup.  All pieces are
+  available via anonymous ftp from rtfm.mit.edu in the
+  pub/usenet/news.answers/macintosh directory. Except for this
+  document itself which is named general-faq.Z the pieces are named
+  as per the last part of the newsgroup they cover  followed by
+  "-faq", e.g. system-faq.Z, misc-faq.Z.  The .Z means the  file is
+  stored compressed so you'll need to ftp it in binary mode and use
+  either MacCompress, StuffIt Deluxe, or the UNIX uncompress command 
+  to decompress it.  However if you leave off the ".Z" extension when
+   you "get" the file, rtfm will automatically decompress the file
+  before sending it to you. 
+  
+         This introductory document is posted to all of the concerned
+  newsgroups.  The tables of contents for each of the specific FAQ
+  lists are at the beginning of this file so you should be able to
+  get  at least some idea whether your question is answered anywhere
+  else in the FAQ even if you don't have the other parts at hand. 
+  It's not always obvious, especially to newcomers, where a
+  particular question or comment should be posted.  Please
+  familiarize yourself with the FAQ lists in all the major Macintosh
+  newsgroups before posting in any of them.  Which questions appear
+  in which FAQs can serve as a basic guide to what posts belong
+  where. 
+  
+         To jump to a particular question search for
+  section-number.question-number enclosed in parentheses.  For
+  example to find "Where can I FTP Macintosh software?" search for
+  the string  "(2.1)".  To jump to a section instead of a question
+  use a zero for  the question number.
+
+ WHAT OTHER INFORMATION IS AVAILABLE?  (1.2)
+
+      comp.sys.mac.faq provides short answers to a number of 
+  frequently asked questions appropriate for the Usenet newsgroup
+  comp.sys.mac.misc and comp.sys.mac.system.  Four other files are
+  worthy of particular note: Daryl Spitzer maintains a FAQ list
+  covering Macintosh programming for the newsgroup
+  comp.sys.mac.programmer.  It's posted to that group weekly and 
+  available for anonymous ftp from ftp.cs.uoregon (128.223.8.8) in 
+  /pub/mac.  Eric Rosen maintains a frequently asked questions list 
+  for comp.sys.mac.comm available in that newsgroup and from
+  rascal.ics.utexas.edu in mac/faq (where the file you're reading now
+  is also irregularly archived).  This list answers many frequently
+  asked questions about networking, UNIX and the Mac,
+  telecommunications, and foreign file formats.  Norm Walsh has
+  compiled an excellent FAQ for comp.fonts that answers a lot of
+  questions about the various kinds of fonts and cross-platform
+  conversion and printing.  It's available in comp.fonts or by ftp
+  from ibis.cs.umass.edu in /pub/norm/comp.fonts/FAQ*.  Finally Jim
+  Jagielski maintains a FAQ for comp.unix.aux covering Apple's UNIX
+  environment, A/UX.  It's posted every 2 to 3 weeks in comp.unix.aux
+  and news.answers. It's available for anonymous ftp at
+  jagubox.gsfc.nasa.gov.
+
+ WHICH NEWSGROUP SHOULD I POST TO?  (1.3)
+  
+      There are no stupid questions, but there are misplaced ones. 
+  You wouldn't ask your English teacher how to do the definite
+  integral  of ln x between zero and one, would you?  So don't ask
+  the programmer newsgroup why your system is so slow when Microsoft
+  Word is in the background.  Ignorance of basic netiquette is not an
+  excuse. If you want people to help you, you need to learn their
+  ways of  communicating.  
+  
+      Posting questions to the proper newsgroup will fill your
+  mailbox with pearls of wisdom (and maybe a few rotten oysters too
+  :-) ).  Posting to the wrong newsgroup often engenders a thundering
+  silence.  For instance the most common and glaring mispost, one
+  that seems as incongruous to dwellers in the Macintosh regions of
+  Usenet as would a purple elephant to Aleuts in the Arctic, asking a
+  question about networking anywhere except comp.sys.mac.comm,
+  normally produces no useful responses.  Posting the same question
+  to comp.sys.mac.comm ensures that your post is read and considered
+  by dozens of experienced network administrators and not a few
+  network software designers.
+  
+         Please post to exactly ONE newsgroup.  Do not cross-post. 
+  If a question isn't important enough for you to take the extra
+  minute to figure out where it properly belongs, it's not important
+  enough for several thousand people to spend their time reading. 
+  For the same reason comp.sys.mac.misc should not be used as a
+  catch-all newsgroup.
+  
+         The breakdown of questions between different newsgroups in
+  this document can also serve as a reasonable guide to what belongs
+  where.  Specifically questions about productivity applications
+  (software you bought your Macintosh to run, not software you bought
+  to make your Macintosh run better) should go to comp.sys.mac.apps
+  unless the application is covered in a more specific newsgroup. 
+  Communications programs, games, HyperCard, compilers and databases
+  all

@@ -75,12 +75,12 @@ void d_print_results(FILE *output,
         const char *name = document_name_or_empty(get_document_name,
                                                    document_context,
                                                    results->items[i].document_id);// 把回调函数，context，document_id传给document_name_or_empty函数，返回一个指向const char的指针，表示文档ID对应的文件名，如果找不到文件名，则返回一个空字符串
-        fprintf(output, "%zu  %d  %s  %.2f  %zu\n",
-                i + 1,
+        fprintf(output, "%lu  %d  %s  %.2f  %lu\n",
+                (unsigned long)(i + 1),
                 results->items[i].document_id,
                 name,
                 results->items[i].score,
-                results->items[i].matched_term_count);// 打印搜索结果的排名、文档ID、文件名、分数和匹配的术语数量
+                (unsigned long)results->items[i].matched_term_count);// 打印搜索结果的排名、文档ID、文件名、分数和匹配的术语数量
     }
 }
 
@@ -112,12 +112,12 @@ DStatus d_save_results_csv(const char *filename,
                                                    document_context,
                                                    results->items[i].document_id);
 
-        if (fprintf(file, "%zu,%d,", i + 1,
+        if (fprintf(file, "%lu,%d,", (unsigned long)(i + 1),
                     results->items[i].document_id) < 0 ||
             !write_csv_field(file, name) ||
-            fprintf(file, ",%.2f,%zu\n",
+            fprintf(file, ",%.2f,%lu\n",
                     results->items[i].score,
-                    results->items[i].matched_term_count) < 0) {
+                    (unsigned long)results->items[i].matched_term_count) < 0) {
             fclose(file);
             return D_STATUS_IO_ERROR;
         }// 写入搜索结果的排名、文档ID、文件名、分数和匹配的术语数量，如果写入失败，则关闭文件并返回文件I/O错误

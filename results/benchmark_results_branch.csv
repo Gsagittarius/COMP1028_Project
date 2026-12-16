@@ -1,0 +1,29 @@
+query_id,query,kind,method,avg_ms,matched_docs
+1,"one",common,linear,29.3333,42
+1,"one",common,index,0.0100,42
+2,"more",common,linear,29.3333,40
+2,"more",common,index,0.0000,40
+3,"new",common,linear,33.0000,35
+3,"new",common,index,0.0100,35
+4,"two",common,linear,33.6667,34
+4,"two",common,index,0.0100,34
+5,"where",common,linear,33.3333,34
+5,"where",common,index,0.0100,34
+6,"zzzoh",rare,linear,27.0000,1
+6,"zzzoh",rare,index,0.0300,1
+7,"zymos",rare,linear,29.6667,1
+7,"zymos",rare,index,0.0700,1
+8,"zwww",rare,linear,28.6667,1
+8,"zwww",rare,index,0.0200,1
+9,"zw",rare,linear,34.6667,1
+9,"zw",rare,index,0.0600,1
+10,"zvlg0",rare,linear,32.0000,1
+10,"zvlg0",rare,index,0.0300,1
+11,"one more",multi,linear,35.3333,45
+11,"one more",multi,index,0.0100,45
+12,"more new",multi,linear,32.3333,45
+12,"more new",multi,index,0.0100,45
+13,"new two",multi,linear,36.0000,43
+13,"new two",multi,index,0.0100,43
+14,"two where",multi,linear,26.0000,40
+14,"two where",multi,index,0.0300,40

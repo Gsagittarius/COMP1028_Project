@@ -4,6 +4,7 @@
 #include "d_search.h"
 #include "document.h"
 #include "index.h"
+#include "stopwords.h"
 
 /*
  * Adapter between part C and part D. D never sees this file: it only knows
@@ -12,6 +13,7 @@
 typedef struct {
     const DocumentCollection *docs;
     const InvertedIndex      *index;
+    const StopwordList       *stopwords;  /* optional; NULL disables filtering */
 } Bridge;
 
 /* Run one query through D's callback interface. */

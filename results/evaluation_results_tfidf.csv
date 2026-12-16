@@ -1,0 +1,226 @@
+query_id,query,P@5,R@5,P@10,R@10,P@20,R@20,RR,relevant,returned
+1,"what similarity laws must be obeyed when constructing aeroelastic models of heated high speed aircraft .",0.8000,0.1429,0.5000,0.1786,0.2500,0.1786,1.0000,28,466
+2,"what are the structural and aeroelastic problems associated with flight of high speed aircraft .",0.2000,0.0417,0.3000,0.1250,0.2500,0.2083,1.0000,24,574
+3,"what problems of heat conduction in composite slabs have been solved so far .",0.8000,0.5000,0.5000,0.6250,0.3000,0.7500,1.0000,8,430
+4,"can a criterion be developed to show empirically the validity of flow solutions for chemically reacting gas mixtures based on the simplifying assumption of instantaneous local chemical equilibrium .",0.0000,0.0000,0.1000,0.5000,0.0500,0.5000,0.1667,2,1003
+5,"what chemical kinetic system is applicable to hypersonic aerodynamic problems .",0.0000,0.0000,0.1000,0.2500,0.0500,0.2500,0.1667,4,536
+6,"what theoretical and experimental guides do we have as to turbulent couette flow behaviour .",0.2000,0.2500,0.1000,0.2500,0.1000,0.5000,0.2000,4,937
+7,"is it possible to relate the available pressure distributions for an ogive forebody at zero angle of attack to the lower surface pressures of an equivalent ogive forebody at angle of attack .",0.2000,0.2000,0.2000,0.4000,0.1000,0.4000,0.2000,5,920
+8,"what methods -dash exact or approximate -dash are presently available for predicting body pressures at angle of attack.",0.2000,0.0909,0.3000,0.2727,0.2500,0.4545,0.5000,11,727
+9,"papers on internal /slip flow/ heat transfer studies .",0.6000,1.0000,0.3000,1.0000,0.1500,1.0000,1.0000,3,856
+10,"are real-gas transport properties for air available over a wide range of enthalpies and densities .",0.2000,0.1250,0.2000,0.2500,0.1500,0.3750,1.0000,8,594
+11,"is it possible to find an analytical, similar solution of the strong blast wave problem in the newtonian approximation .",0.4000,0.2857,0.2000,0.2857,0.1500,0.4286,0.3333,7,732
+12,"how can the aerodynamic performance of channel flow ground effect machines be calculated .",0.2000,0.2000,0.2000,0.4000,0.1500,0.6000,0.2500,5,953
+13,"what is the basic mechanism of the transonic aileron buzz .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,4,121
+14,"papers on shock-sound wave interaction .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,1.0000,2,351
+15,"material properties of photoelastic materials .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,1.0000,2,149
+16,"can the transverse potential flow about a body of revolution be calculated efficiently by an electronic computer .",0.2000,0.3333,0.1000,0.3333,0.0500,0.3333,1.0000,3,892
+17,"can the three-dimensional problem of a transverse potential flow about a body of revolution be reduced to a two-dimensional problem .",0.2000,0.5000,0.1000,0.5000,0.0500,0.5000,1.0000,2,1074
+18,"are experimental pressure distributions on bodies of revolution at angle of attack available .",0.0000,0.0000,0.0000,0.0000,0.0500,0.3333,0.0769,3,847
+19,"does there exist a good basic treatment of the dynamics of re-entry combining consideration of realistic effects with relative simplicity of results .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0476,9,894
+20,"has anyone formally determined the influence of joule heating, produced by the induced current, in magnetohydrodynamic free convection flows under general conditions .",0.6000,0.3333,0.4000,0.4444,0.3000,0.6667,0.5000,9,828
+21,"why does the compressibility transformation fail to correlate the high speed data for helium and air .",0.2000,0.2500,0.2000,0.5000,0.1000,0.5000,0.2500,4,616
+22,"did anyone else discover that the turbulent skin friction is not over sensitive to the nature of the variation of the viscosity with temperature .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,1,499
+23,"what progress has been made in research on unsteady aerodynamics .",0.4000,0.0625,0.4000,0.1250,0.2500,0.1563,0.5000,32,422
+24,"what are the factors which influence the time required to invert large structural matrices .",0.2000,0.3333,0.1000,0.3333,0.0500,0.3333,0.5000,3,476
+25,"does a practical flow follow the theoretical concepts for the interaction between adjacent blade rows of a supersonic cascade .",0.8000,0.4444,0.4000,0.4444,0.2500,0.5556,1.0000,9,943
+26,"what is a single approximate formula for the displacement thickness of a laminar boundary layer in compressible flow on a flat plate .",0.0000,0.0000,0.1000,0.1667,0.1000,0.3333,0.1111,6,1042
+27,"how is the design of ring or part ring wings by linear theory affected by thickness .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0256,3,737
+28,"what application has the linear theory design of curved wings .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0025,2,674
+29,"what is the effect of cross sectional shape on the flow over simple delta wings with sharp leading edges .",0.8000,0.4444,0.4000,0.4444,0.2500,0.5556,1.0000,9,999
+30,"papers on flow visualization on slender conical wings .",0.2000,0.1429,0.1000,0.1429,0.0500,0.1429,0.2500,7,796
+31,"what size of end plate can be safely used to simulate two-dimensional flow conditions over a bluff cylindrical body of finite aspect ratio .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0011,1,1190
+32,"to find an approximate correction for thickness in slender thin-wing theory .",0.2000,0.1667,0.1000,0.1667,0.0500,0.1667,0.5000,6,782
+33,"how do interference-free longitudinal stability measurements (made using free-flight models) compare with similar measurements made in a low-blockage wind tunnel .",0.6000,1.0000,0.3000,1.0000,0.1500,1.0000,0.5000,3,902
+34,"have wind tunnel interference effects been investigated on a systematic basis .",0.2000,0.1667,0.3000,0.5000,0.2000,0.6667,0.2000,6,558
+35,"are there any papers dealing with acoustic wave propagation in reacting gases .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0098,3,230
+36,"has anyone investigated relaxation effects on gaseous heat transfer to a suddenly heated wall .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0179,2,662
+37,"are there any theoretical methods for predicting base pressure .",0.4000,0.2222,0.2000,0.2222,0.2000,0.4444,0.3333,9,740
+38,"does transition in the hypersonic wake depend on body geometry and size",0.2000,0.1000,0.1000,0.1000,0.0500,0.1000,0.2500,10,482
+39,"how can one detect transition phenomena in boundary layers .",0.2000,0.0769,0.3000,0.2308,0.2000,0.3077,1.0000,13,659
+40,"how can one detect transition phenomena in hypersonic wakes .",0.2000,0.0833,0.1000,0.0833,0.0500,0.0833,0.5000,12,481
+41,"has anyone investigated and developed a simple model for the vortex wake behind a cruciform wing .",0.4000,0.6667,0.2000,0.6667,0.1500,1.0000,1.0000,3,679
+42,"what is a criterion that the transonic flow around an airfoil with a round leading edge be validly analyzed by the linearized transonic flow theory .",0.2000,0.2000,0.2000,0.4000,0.1000,0.4000,0.2000,5,999
+43,"can the transonic flow around an arbitrary smooth thin airfoil be analysed in a simple approximate way .",0.6000,0.5000,0.5000,0.8333,0.2500,0.8333,1.0000,6,982
+44,"what are the details of the rigorous kinetic theory of gases . (chapman-enskog theory) .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,3,503
+45,"has anyone investigated the effect of surface mass transfer on hypersonic viscous interactions .",0.4000,0.1667,0.2000,0.1667,0.1000,0.1667,1.0000,12,790
+46,"what is the combined effect of surface heat and mass transfer on hypersonic flow .",0.4000,0.1333,0.2000,0.1333,0.2000,0.2667,1.0000,15,1005
+47,"what are the existing solutions for hypersonic viscous interactions over an insulated flat plate .",0.2000,0.0714,0.4000,0.2857,0.2500,0.3571,0.3333,14,583
+48,"what controls leading-edge attachment at transonic speeds .",0.4000,0.1818,0.2000,0.1818,0.1000,0.1818,0.5000,11,339
+49,"can the three-point boundary-value problem for the blasius equation be integrated numerically, using suitable transformations, without iteration on the boundary conditions .",0.2000,0.5000,0.1000,0.5000,0.0500,0.5000,1.0000,2,1000
+50,"what are the effects of small amounts of gas rarefaction on the characteristics of the boundary layers on slender bodies of revolution .",0.2000,0.1667,0.1000,0.1667,0.0500,0.1667,1.0000,6,948
+51,"what is the available information pertaining to boundary layers on very slender bodies of revolution in continuum flow (the ?transverse curvature effect) .",0.6000,0.3000,0.5000,0.5000,0.2500,0.5000,1.0000,10,1074
+52,"what is the available information pertaining to the effect of slight rarefaction on boundary layer flows (the ?slip? effect) .",0.6000,0.7500,0.4000,1.0000,0.2000,1.0000,1.0000,4,773
+53,"what investigations have been made of the flow field about a body moving through a rarefied, partially ionized gas in the presence of a magnetic field .",0.4000,0.2000,0.2000,0.2000,0.1000,0.2000,1.0000,10,984
+54,"how is the heat transfer downstream of the mass transfer region effected by mass transfer at the nose of a blunted cone .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0357,9,549
+55,"to what extent can the available information for incompressible boundary layers be applied to problems involving compressible boundary layers .",0.4000,0.2000,0.3000,0.3000,0.1500,0.3000,1.0000,10,780
+56,"to what extent can readily available steady-state aerodynamic data be utilized to predict lifting-surface flutter characteristics .",0.0000,0.0000,0.1000,0.1000,0.2500,0.5000,0.1667,10,779
+57,"what are the significant steady and non-steady flow characteristics which affect the flutter mechanism .",0.0000,0.0000,0.0000,0.0000,0.1000,0.1429,0.0625,14,864
+58,"is it possible to determine rates of forced convective heat transfer from heated cylinders of non-circular cross-section, (the fluid flow being along the generators) .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0435,9,1079
+59,"how much is known about boundary layer flows along non-circular cylinders .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0069,4,829
+60,"is there any simple, but practical, method for numerical integration of the mixing problem (i.e. the blasius problem with three-point boundary conditions) .",0.4000,0.4000,0.2000,0.4000,0.1500,0.6000,1.0000,5,1055
+61,"does there exist a closed-form expression for the local heat transfer around a yawed cylinder .",0.4000,0.4000,0.2000,0.4000,0.1000,0.4000,0.5000,5,633
+62,"how far around a cylinder and under what conditions of flow, if any, is the velocity just outside of the boundary layer a linear function of the distance around the cylinder .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0185,5,1107
+63,"where can i find pressure data on surfaces of swept cylinders .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0139,3,809
+64,"can't the static deflection shapes be used in predicting flutter in place of vibrational shapes . if so, can we provide a justification by means of an example .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,1.0000,2,646
+65,"does the boundary layer on a flat plate in a shear flow induce a pressure gradient .",0.8000,0.2667,0.5000,0.3333,0.3500,0.4667,1.0000,15,1067
+66,"can the procedure of matching inner and outer solutions for a viscous flow problem be applied when the main stream is a shear flow .",0.0000,0.0000,0.1000,0.2000,0.1000,0.4000,0.1111,5,1024
+67,"can series expansions be found for the boundary layer on a flat plate in a shear flow .",1.0000,0.3571,0.6000,0.4286,0.4000,0.5714,1.0000,14,1049
+68,"what possible techniques are available for computing the injection distribution corresponding to an isothermal transpiration cooled hemisphere .",0.0000,0.0000,0.1000,0.2000,0.0500,0.2000,0.1000,5,547
+69,"what is known regarding asymptotic solutions to the exact boundary layer equations .",0.0000,0.0000,0.0000,0.0000,0.1000,0.4000,0.0769,5,769
+70,"previous solutions to the boundary layer similarity equations .",0.0000,0.0000,0.1000,0.1000,0.1500,0.3000,0.1429,10,748
+71,"experimental results on hypersonic viscous interaction .",0.0000,0.0000,0.0000,0.0000,0.0500,0.1250,0.0526,8,827
+72,"what has been done about viscous interactions in relatively low reynolds number flows, particularly at high mach numbers .",0.0000,0.0000,0.0000,0.0000,0.1000,0.1176,0.0667,17,853
+73,"what role does the effect of chemical reaction (particularly when out of equilibrium) play in the similitude laws governing hypersonic flows over slender aerodynamic bodies .",0.4000,0.1000,0.4000,0.2000,0.2000,0.2000,1.0000,20,776
+74,"how significant is the possible pressure of a dissociated free stream with respect to the realization of hypersonic simulation in high enthalpy wind tunnels .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0294,6,930
+75,"do the discrepancies among current analyses of the vorticity effect on stagnation-point heat transfer result primarily from the differences in the viscosity-temperature law assumed .",0.2000,0.2000,0.1000,0.2000,0.0500,0.2000,1.0000,5,791
+76,"how far can one trust the linear viscosity-temperature solution assumed in some of the analyses of hypersonic shock layer at low reynolds number .",0.0000,0.0000,0.1000,0.1429,0.1000,0.2857,0.1667,7,1135
+77,"how close is the comparison of the shock layer theory with existing experiments in the low reynolds number (merged-layer) regime .",0.6000,0.5000,0.3000,0.5000,0.2000,0.6667,0.5000,6,1050
+78,"has anyone explained the kink in the surge line of a multi-stage axial compressor .",0.6000,1.0000,0.3000,1.0000,0.1500,1.0000,0.5000,3,188
+79,"have any aerodynamic derivatives been measured at hypersonic mach numbers and comparison been made with theoretical work .",0.4000,0.4000,0.2000,0.4000,0.1000,0.4000,0.5000,5,928
+80,"are methods of measuring aerodynamic derivatives available which could be adopted for use in short running time facilities .",0.0000,0.0000,0.1000,0.2500,0.0500,0.2500,0.1000,4,574
+81,"what are wind-tunnel corrections for a two-dimensional aerofoil mounted off-centre in a tunnel .",0.0000,0.0000,0.0000,0.0000,0.1000,1.0000,0.0909,2,640
+82,"how do kuchemann's and multhopp's methods for calculating lift distributions on swept wings in subsonic flow compare with each other and with experiment .",0.2000,0.2000,0.1000,0.2000,0.1000,0.4000,0.3333,5,1034
+83,"what is the present state of the theory of quasi-conical flows .",0.0000,0.0000,0.0000,0.0000,0.0500,0.2500,0.0833,4,679
+84,"references on the methods available for accurately estimating aerodynamic heat transfer to conical bodies for both laminar and turbulent flow .",0.4000,0.1818,0.3000,0.2727,0.1500,0.2727,0.5000,11,1076
+85,"what parameters can seriously influence natural transition from laminar to turbulent flow on a model in a wind tunnel .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0125,4,959
+86,"can a satisfactory experimental technique be developed for measuring oscillatory derivatives on slender sting-mounted models in supersonic wind tunnels .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,0.5000,2,795
+87,"what effect has the boundary layer in modifying the basic inviscid flow behind the shock, neglecting effects of leading edge and corner .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0066,8,1108
+88,"how does a satellite orbit contract under the action of air drag in an atmosphere in which the scale height varies with altitude .",0.6000,0.5000,0.5000,0.8333,0.3000,1.0000,1.0000,6,424
+89,"how is the flow at transonic speeds about a delta wing different from that on a closely-related tapered sweptback wing .",0.0000,0.0000,0.1000,0.1667,0.0500,0.1667,0.1250,6,915
+90,"recent data on shock-induced boundary-layer separation .",0.4000,0.1538,0.4000,0.3077,0.2500,0.3846,0.2500,13,795
+91,"what interference effects are likely at transonic speeds .",0.4000,0.2222,0.2000,0.2222,0.2000,0.4444,0.3333,9,455
+92,"given complete freedom in the design of an airplane, what procedure would be used in order to minimize sonic boom intensity, and is there a limit to the degree of minimizing that can be accomplished .",0.4000,0.1538,0.5000,0.3846,0.4000,0.6154,0.5000,13,830
+93,"can methane-air combustion product be used as a hypersonic test medium and predict, within experimental accuracies, the results obtained in air .",0.2000,1.0000,0.1000,1.0000,0.0500,1.0000,0.5000,1,1077
+94,"what is the theoretical heat transfer rate at the stagnation point of a blunt body .",0.6000,0.2500,0.5000,0.4167,0.3000,0.5000,0.5000,12,730
+95,"what is the theoretical heat transfer distribution around a hemisphere .",0.2000,0.5000,0.2000,1.0000,0.1000,1.0000,0.2000,2,629
+96,"has anyone investigated the unsteady lift distributions on finite wings in subsonic flow .",0.2000,0.0769,0.4000,0.3077,0.3000,0.4615,0.5000,13,923
+97,"what information is available for dynamic response of airplanes to gusts or blasts in the subsonic regime .",0.0000,0.0000,0.0000,0.0000,0.0500,0.1000,0.0556,10,308
+98,"will forward or apex located controls be effective at low subsonic speeds and how do they compare with conventional trailing-edge flaps .",0.0000,0.0000,0.1000,0.2000,0.0500,0.2000,0.1667,5,531
+99,"given that an uncontrolled vehicle will tumble as it enters an atmosphere, is it possible to predict when and how it will stop tumbling and its subsequent motion .",0.2000,0.2500,0.1000,0.2500,0.1500,0.7500,0.2000,4,590
+100,"what are the effects of initial imperfections on the elastic buckling of cylindrical shells under axial compression .",0.2000,0.1111,0.2000,0.2222,0.1000,0.2222,0.3333,9,607
+101,"why does the incremental theory and the deformation theory of plastic stress-strain relationship differ greatly when applied to stability problems .",0.6000,0.5000,0.5000,0.8333,0.2500,0.8333,1.0000,6,753
+102,"basic dynamic characteristics of structures continuous over many spans .",0.2000,0.2500,0.2000,0.5000,0.1000,0.5000,1.0000,4,328
+103,"is the information on the buckling of sandwich sphere available .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0104,2,252
+104,"can the load deformation characteristics of a beam be obtained with the material being inelastic and a non uniform temperature being present .",0.0000,0.0000,0.2000,0.4000,0.1500,0.6000,0.1111,5,864
+105,"what is the effect of an internal liquid column on the breathing vibrations of a cylindrical shell .",0.4000,0.4000,0.2000,0.4000,0.1500,0.6000,0.5000,5,427
+106,"experimental techniques in shell vibration .",0.0000,0.0000,0.2000,0.4000,0.1500,0.6000,0.1250,5,417
+107,"in summarizing theoretical and experimental work on the behaviour of a typical aircraft structure in a noise environment is it possible to develop a design procedure .",0.4000,0.2857,0.2000,0.2857,0.1500,0.4286,1.0000,7,736
+108,"what data is there on the fatigue of structures under acoustic loading .",0.6000,0.4286,0.5000,0.7143,0.3000,0.8571,1.0000,7,328
+109,"panels subjected to aerodynamic heating .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0455,5,277
+110,"can increasing the edge loading of a plate beyond the critical value for buckling change the buckling mode .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0435,4,652
+111,"have the effects of an elastic edge restraint been considered in previous papers on panel flutter .",0.2000,0.1429,0.1000,0.1429,0.2000,0.5714,1.0000,7,665
+112,"has the solution of the clamped plate problem, in the classical theory of bending, been reduced to two successive membrane boundary value problems .",0.0000,0.0000,0.1000,0.5000,0.0500,0.5000,0.1667,2,1138
+113,"what data exists on oscillatory aerodynamic forces on control surfaces at transonic mach numbers .",0.2000,0.2500,0.1000,0.2500,0.1000,0.5000,0.2500,4,742
+114,"it is not likely that the airforces on a wing of general planform oscillating in transonic flow can be determined by purely analytical methods . is it possible to determine the airforces on a single particular planform, such as the rectangular one by such method .",0.0000,0.0000,0.1000,0.2500,0.0500,0.2500,0.1000,4,1078
+115,"is the problem of similarity for representative investigations of aeroelastic effects in heated flow as intractable as previous investigations imply .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0034,4,1002
+116,"what is the magnitude and distribution of lift over the cone and the cylindrical portion of a cone-cylinder configuration .",0.2000,0.2000,0.1000,0.2000,0.0500,0.2000,0.3333,5,599
+117,"is there any information on how the addition of a /boat-tail/ affects the normal force on the body of various angles of incidence .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0189,2,606
+118,"what are the aerodynamic interference effects on the fin lift and body lift of a fin-body combination .",0.2000,0.3333,0.2000,0.6667,0.1000,0.6667,0.2000,3,620
+119,"what is the effect of initial axisymmetric deviations from circularity on the non linear (large-deflection) load-deflection response of cylinders under hydrostatic pressure .",0.2000,1.0000,0.1000,1.0000,0.0500,1.0000,0.3333,1,945
+120,"are previous analyses of circumferential thermal buckling of circular cylindrical shells unnecessarily involved or even inaccurate due to the assumed forms of buckling mode .",0.6000,0.3333,0.4000,0.4444,0.2500,0.5556,0.5000,9,643
+121,"what papers are there dealing with circumferential buckling either thermal buckling or due to mechanical loading .",0.4000,0.2857,0.4000,0.5714,0.3000,0.8571,1.0000,7,427
+122,"what analytical investigations have been made of the stability of conical shells . how do the results compare with experiment .",0.6000,0.3333,0.3000,0.3333,0.2000,0.4444,0.3333,9,911
+123,"has any work been done on determining the nature of compressible viscous flow in a straight channel .",0.0000,0.0000,0.0000,0.0000,0.0500,0.5000,0.0556,2,819
+124,"in what areas, other than low density wind tunnel flows, is viscous compressible flow in slender channels a problem . what analytical investigations have been made of the stability of conical shells . how do the results compare with experiment .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0167,4,1124
+125,"jet interference with supersonic flow -dash experimental papers .",0.2000,0.0588,0.2000,0.1176,0.2500,0.2941,1.0000,17,956
+126,"thrust vector control by fluid injection -dash papers .",0.4000,0.2500,0.2000,0.2500,0.1000,0.2500,1.0000,8,269
+127,"is it possible to obtain a reasonably simple analytical solution to the heat equation for an exponential (in time) heat input .",0.2000,0.2000,0.1000,0.2000,0.0500,0.2000,0.5000,5,821
+128,"has anyone programmed a pump design method for a high-speed digital computer .",0.0000,0.0000,0.0000,0.0000,0.0500,0.5000,0.0714,2,661
+129,"has anyone derived simplified pump design equation from the fundamental three-dimensional equations for incompressible nonviscous flow .",0.4000,0.2857,0.3000,0.4286,0.2000,0.5714,0.5000,7,1058
+130,"what are the flutter characteristics of the exposed skin panels of the x-15 vertical stabilizer when subjected to aerodynamic heating .",0.6000,0.6000,0.3000,0.6000,0.2000,0.8000,1.0000,5,563
+131,"what agreement is found between theoretically predicted instability times and experimentally measured collapse times for compressed columns in creep .",0.2000,0.1250,0.2000,0.2500,0.2500,0.6250,0.2500,8,622
+132,"theoretical studies of creep buckling .",0.8000,0.2667,0.7000,0.4667,0.4500,0.6000,1.0000,15,351
+133,"experimental studies of creep buckling .",0.0000,0.0000,0.1000,0.1429,0.1000,0.2857,0.1667,7,444
+134,"is it possible to correlate the results on the creep buckling of widely different structures within the framework of a single theory .",0.0000,0.0000,0.1000,0.5000,0.0500,0.5000,0.1111,2,980
+135,"what are the experimental results for the creep buckling of columns .",0.2000,0.1250,0.4000,0.5000,0.2500,0.6250,1.0000,8,762
+136,"what are the results for the creep buckling of round tubes under external pressure .",0.2000,0.3333,0.1000,0.3333,0.0500,0.3333,1.0000,3,916
+137,"have any analytical studies been conducted on the time-to-failure mechanism associated with creep collapse for a long circular cylindrical shell which exhibits both primary and secondary creep as well as elastic deformations under various distributed force systems .",0.4000,0.5000,0.2000,0.5000,0.1000,0.5000,0.5000,4,713
+138,"has the effect of initial stresses, on the frequencies of vibration of circular cylindrical shells, been investigated .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0323,2,632
+139,"has the effect of the change of initial pressure due to deformation, on the frequencies of vibration of circular cylindrical shells been investigated .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0025,4,930
+140,"what are the discontinuity stresses at junctions in pressurized structures .",0.0000,0.0000,0.0000,0.0000,0.0500,0.1667,0.0909,6,118
+141,"what analytical solutions are available for stresses in edge-loaded shells of revolution .",0.2000,0.1667,0.1000,0.1667,0.1000,0.3333,0.3333,6,610
+142,"what dome contours minimize discontinuity stresses when used as closures on cylindrical pressure vessels .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0021,1,750
+143,"what general solutions for the stresses in pressurized shells of revolution are available .",0.2000,0.5000,0.1000,0.5000,0.1000,1.0000,0.2500,2,577
+144,"can studies of pure membrane cylinders having no wall bending stiffness but maintaining their shape by virtue of internal pressure provide any insight into the behaviour of pressurized cylinders with finite wall stiffness .",0.8000,0.6667,0.6000,1.0000,0.3000,1.0000,1.0000,6,821
+145,"what are the best experimental data and classical small deflection theory analyses available for pressurized cylinders in bending .",0.6000,0.4286,0.4000,0.5714,0.2500,0.7143,1.0000,7,878
+146,"does a membrane theory exist by which the behaviour of pressurized membrane cylinders in bending can be predicted .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,1.0000,2,573
+147,"what are the equations which define the stability of simply supported corrugated core sandwich cylinders .",0.4000,0.2000,0.2000,0.2000,0.1500,0.3000,0.5000,10,483
+148,"papers on small deflection theory for buckling of sandwich cylinders .",0.2000,0.1667,0.2000,0.3333,0.1000,0.3333,1.0000,6,671
+149,"has anyone developed an analysis which accurately establishes the large deflection behaviour of conical shells .",0.6000,0.2727,0.4000,0.3636,0.4000,0.7273,0.5000,11,647
+150,"what is the magnitude of second-order wing-body interference at high supersonic mach number .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,0.5000,2,961
+151,"what is the best theoretical method for calculating pressure on the surface of a wing alone .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0370,5,996
+152,"how can the effect of the boundary-layer on wing pressure be calculated, and what is its magnitude .",0.0000,0.0000,0.0000,0.0000,0.1000,0.3333,0.0714,6,1019
+153,"how should the navier-stokes difference equations be solved .",0.4000,0.2857,0.2000,0.2857,0.1500,0.4286,0.5000,7,329
+154,"which iterative method for solving linear elliptic difference equations is most rapidly convergent .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,1.0000,2,625
+155,"technical report on measurement of ablation during flight .",0.4000,0.3333,0.3000,0.5000,0.1500,0.5000,1.0000,6,239
+156,"what qualitative and quantitative material is available on ablation materials research .",1.0000,0.3571,0.7000,0.5000,0.4000,0.5714,1.0000,14,218
+157,"have flow fields been calculated for blunt-nosed bodies and compared with experiment for a wide range of free stream conditions and body shapes .",0.4000,0.0513,0.6000,0.1538,0.4500,0.2308,0.5000,39,1123
+158,"what are the available properties of high-temperature air .",0.2000,0.1250,0.3000,0.3750,0.1500,0.3750,1.0000,8,608
+159,"what is the magnitude of aerodynamic damping in flexible vibration modes of a slender body of revolution characteristic of launch vehicles .",0.2000,0.1250,0.1000,0.1250,0.1000,0.2500,0.5000,8,528
+160,"compressive circumferential stresses in a torispherical shell reveal the possibility of buckling under internal pressure . has anyone investigated for which ranges of shell parameters these stresses are sufficiently large to cause elastic buckling .",0.0000,0.0000,0.0000,0.0000,0.0500,0.2000,0.0625,5,853
+161,"is there an integral method to give a single and sufficiently accurate method of calculating the laminar separate point for various incompressible and compressible boundary layers with zero heat transfer .",0.2000,0.1667,0.1000,0.1667,0.1500,0.5000,0.2000,6,988
+162,"what accurate or exact solutions of the laminar separation point for various incompressible and compressible boundary layers with zero heat transfer are available .",0.2000,0.1250,0.2000,0.2500,0.1000,0.2500,1.0000,8,971
+163,"can the hypersonic similarity results be applied to the technique of predicting surface pressures of an ogive forebody at angle of attack .",0.0000,0.0000,0.2000,0.6667,0.1000,0.6667,0.1250,3,982
+164,"what determines the onset of shock-induced boundary-layer separation .",0.2000,0.1250,0.2000,0.2500,0.1500,0.3750,0.3333,8,679
+165,"are the stable profiles of a compressible boundary layer induced by a moving wave known .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,0.5000,2,744
+166,"are there experimental results on the stability of a compressible boundary layer induced by a moving wave .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0204,8,1070
+167,"exact solution methods for calculating the ablative mass loss of a material ablating at high temperatures in a hypersonic flight environment .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0294,2,844
+168,"what approximate solutions are known to the direct problem of transonic flow in the throat of a nozzle, i.e. finding the flow in a given nozzle .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0250,2,1093
+169,"what approximate solutions are known to the indirect problem of transonic flow in the throat of a nozzle, i.e. finding a nozzle which has a given axial velocity distribution .",0.2000,0.2500,0.1000,0.2500,0.0500,0.2500,0.5000,4,1163
+170,"why do users of orthodox pitot-static tubes often find that the calibrations appear to be,. - (a) significantly different from those formerly specified, (b) wildly variable at low reynolds numbers .",0.4000,0.3333,0.4000,0.6667,0.2500,0.8333,0.3333,6,410
+171,"has a comparison been made between interference-free drag measurements using free-flight models and similar measurements made in a low-blockage wind tunnel .",0.6000,1.0000,0.3000,1.0000,0.1500,1.0000,0.5000,3,917
+172,"solution of the blasius problem with three-point boundary conditions .",0.6000,0.7500,0.4000,1.0000,0.2000,1.0000,1.0000,4,886
+173,"references on lyapunov's method on the stability of linear differential equations with periodic coefficients .",0.4000,1.0000,0.2000,1.0000,0.1000,1.0000,0.5000,2,792
+174,"obtain all papers and reports that contain shock detachment distance data .",0.2000,0.2000,0.1000,0.2000,0.0500,0.2000,0.2000,5,495
+175,"work on flow in channels at low reynolds numbers .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0417,5,897
+176,"some approximate analytical heat conduction solutions using methods other than biot's principle .",0.2000,0.1429,0.1000,0.1429,0.0500,0.1429,0.2000,7,792
+177,"what mode of stalling can be expected for each stage of an axial compressor .",0.6000,0.6000,0.4000,0.8000,0.2500,1.0000,0.5000,5,275
+178,"has a criterion been established for determining the axial compressor choking line .",0.6000,0.7500,0.4000,1.0000,0.2000,1.0000,1.0000,4,252
+179,"has a theory of quasi-conical flows been developed, in supersonic linearised theory, for which the upwash distribution on the lifting surface, apart from being a homogeneous function in the co-ordinate, is permitted to have a quite general functional form .",0.2000,0.2500,0.1000,0.2500,0.1000,0.5000,0.2500,4,992
+180,"how does scale height vary with altitude in an atmosphere .",0.6000,0.4286,0.3000,0.4286,0.2000,0.5714,1.0000,7,167
+181,"jet interference with supersonic flows theoretical papers .",0.2000,0.2000,0.2000,0.4000,0.1500,0.6000,1.0000,5,589
+182,"effects of leading-edge bluntness on the flutter characteristics of some square-planform double-wedge airfoils at mach numbers less than 15.4.",0.2000,0.5000,0.2000,1.0000,0.1000,1.0000,0.5000,2,857
+183,"what factors have been shown to have a primary influence on sonic boom strength .",0.8000,0.3077,0.5000,0.3846,0.3000,0.4615,0.5000,13,476
+184,"work on small-oscillation re-entry motions .",0.0000,0.0000,0.0000,0.0000,0.0500,0.1429,0.0588,7,371
+185,"experimental studies on panel flutter .",0.6000,0.3333,0.6000,0.6667,0.4000,0.8889,1.0000,9,397
+186,"how can wing-body, flow field interference effects be approximated rationally .",0.6000,0.1875,0.4000,0.2500,0.2500,0.3125,1.0000,16,964
+187,"has anyone analytically or experimentally investigated the effects of internal pressure on the buckling of circular-cylindrical shells under bending .",0.0000,0.0000,0.2000,0.3333,0.1500,0.5000,0.1111,6,909
+188,"what theoretical and experimental work has been done on the excitation and response of typical structures in a noise environment .",0.4000,0.1818,0.3000,0.2727,0.2000,0.3636,1.0000,11,552
+189,"is there a design method for calculating thermal fatigue endurances of components of various types and sizes in a variety of circumstances .",0.4000,0.2222,0.2000,0.2222,0.1000,0.2222,0.3333,9,675
+190,"will an analysis of panel flutter based on arbitrarily assumed modes of deformation prove satisfactory, and if so, what is the minimum number of modes that need be considered .",0.4000,0.4000,0.2000,0.4000,0.2000,0.8000,1.0000,5,945
+191,"what is the criterion for true panel flutter, as opposed to small amplitude vibration arising from acoustic disturbances .",0.8000,0.3077,0.6000,0.4615,0.5000,0.7692,1.0000,13,386
+192,"papers dealing with uniformly loaded sectors .",0.2000,0.2500,0.1000,0.2500,0.1000,0.5000,1.0000,4,71
+193,"general methods of solving clamped plate problems .",0.4000,0.2222,0.5000,0.5556,0.3000,0.6667,1.0000,9,574
+194,"how can the analytical solution of the buckling strength of a uniform circular cylinder loaded in axial compression be refined so as to lower the buckling load .",0.0000,0.0000,0.2000,0.3333,0.1000,0.3333,0.1429,6,729
+195,"in the problem of the buckling strength of uniform circular cylinders loaded in axial compression, does the linear solution help with improving the non-linear one .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0238,3,869
+196,"the problem of similarity for representative investigation of aeroelastic effects in a flow with the absence of heating effects .",0.2000,0.0833,0.1000,0.0833,0.0500,0.0833,0.5000,12,1036
+197,"how is fatigue damage estimated using the normal long-hand method .",0.4000,0.6667,0.3000,1.0000,0.1500,1.0000,1.0000,3,611
+198,"is there any information available on the difference in the effects of various edge conditions on the buckling of cylindrical shells .",0.0000,0.0000,0.1000,0.2500,0.1000,0.5000,0.1667,4,857
+199,"have non-linear large deflection analyses been conducted for shell shapes other than conical .",0.2000,0.1250,0.1000,0.1250,0.0500,0.1250,0.3333,8,521
+200,"are asymptotic methods sufficiently accurate in the determination of pre-buckling stresses in torispherical shells, or must we resort to numerical methods .",0.0000,0.0000,0.1000,0.3333,0.0500,0.3333,0.1000,3,556
+201,"what are the nonequilibrium chemical constituents in the viscous shock layer ahead of a blunt re-entry vehicle .",0.0000,0.0000,0.1000,0.0625,0.1500,0.1875,0.1667,16,677
+202,"how accurate are existing analytical theories in estimating pressure distributions on cones at incidence, at hypersonic speeds .",0.2000,0.0714,0.1000,0.0714,0.1500,0.2143,0.2000,14,828
+203,"are simple empirical methods of any use for estimating pressure distribution in cones .",0.4000,0.1429,0.2000,0.1429,0.2000,0.2857,1.0000,14,876
+204,"do viscous effects seriously modify pressure distributions .",0.2000,0.0714,0.1000,0.0714,0.0500,0.0714,0.5000,14,770
+205,"has anyone investigated theoretically whether surface flexibility can stabilize a laminar boundary layer .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0167,2,745
+206,"how do subsonic and transonic flutter data measured in the new langley transonic dynamics tunnel compare with similar data obtained in other facilities .",0.0000,0.0000,0.1000,0.3333,0.1000,0.6667,0.1667,3,849
+207,"how do large changes in new mass ratio quantitatively affect wing-flutter boundaries .",0.2000,0.2000,0.2000,0.4000,0.1500,0.6000,0.5000,5,654
+208,"what is the effect of the shape of the drag polar of a lifting spacecraft on the amount of reduction in maximum deceleration obtainable by continuously varying the aerodynamic coefficients during re-entry .",0.4000,0.3333,0.2000,0.3333,0.1500,0.5000,0.5000,6,715
+209,"what are the physical significance and characteristics of separated laminar and turbulent boundary layer flows .",0.0000,0.0000,0.0000,0.0000,0.1000,0.1667,0.0667,12,738
+210,"has anyone analytically investigated the stabilizing influence of soft elastic cores on the buckling strength of cylindrical shells subjected to non-uniform external pressure .",0.2000,0.1667,0.2000,0.3333,0.1000,0.3333,1.0000,6,587
+211,"what papers are available on the buckling of empty cylindrical shells under non-uniform pressure .",0.0000,0.0000,0.2000,0.1818,0.2000,0.3636,0.1250,11,763
+212,"what effect do thermal stresses have on the compressive buckling strength of ring-stiffened cylinders .",0.6000,0.2143,0.5000,0.3571,0.3500,0.5000,1.0000,14,535
+213,"what is the effect on cylinder buckling of a circumferential stress system that varies in the axial direction .",0.8000,0.3636,0.6000,0.5455,0.3000,0.5455,1.0000,11,641
+214,"can non-linear shallow shell analysis be reduced to an engineering technique by use of the matrix .",0.2000,0.2500,0.1000,0.2500,0.0500,0.2500,0.5000,4,629
+215,"is it possible to predict the shape of a shroud which will allow simulation of the nose region flow field for a sphere in hypersonic flow .",0.0000,0.0000,0.0000,0.0000,0.0500,0.5000,0.0909,2,921
+216,"what investigations have been made of the wave system created by a static pressure distribution over a liquid surface .",0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0029,1,987
+217,"has anyone investigated the effect of shock generated vorticity on heat transfer to a blunt body .",0.4000,0.1333,0.2000,0.1333,0.2500,0.3333,1.0000,15,809
+218,"what is the heat transfer to a blunt body in the absence of vorticity .",0.2000,0.0667,0.1000,0.0667,0.1500,0.2000,0.2000,15,500
+219,"what are the general effects on flow fields when the reynolds number is small .",0.2000,0.0556,0.1000,0.0556,0.1000,0.1111,1.0000,18,1093
+220,"find a calculation procedure applicable to all incompressible laminar boundary layer flow problems having good accuracy and reasonable computation time .",0.2000,0.0526,0.1000,0.0526,0.1000,0.1053,0.2500,19,1110
+221,"papers applicable to this problem (calculation procedures for laminar incompressible flow with arbitrary pressure gradient) .",0.4000,0.1111,0.2000,0.1111,0.1500,0.1667,0.3333,18,1090
+222,"has anyone investigated the shear buckling of stiffened plates .",0.6000,0.3333,0.4000,0.4444,0.2000,0.4444,0.5000,9,343
+223,"papers on shear buckling of unstiffened rectangular plates under shear .",0.2000,0.2500,0.1000,0.2500,0.0500,0.2500,1.0000,4,273
+224,"in practice, how close to reality are the assumptions that the flow in a hypersonic shock tube using nitrogen is non-viscous and in thermodynamic equilibrium .",0.0000,0.0000,0.0000,0.0000,0.0500,0.1250,0.0769,8,958
+225,"what design factors can be used to control lift-drag ratios at mach numbers above 5 .",0.4000,0.0833,0.3000,0.1250,0.1500,0.1250,0.3333,24,844

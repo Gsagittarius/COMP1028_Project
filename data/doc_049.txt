@@ -1,0 +1,315 @@
+HICN610 Medical Newsletter Part 1/4
+
+------------- cut here -----------------
+Volume  6, Number 10                                           April 20, 1993
+
+              +------------------------------------------------+
+              !                                                !
+              !              Health Info-Com Network           !
+              !                Medical Newsletter              !
+              +------------------------------------------------+
+                         Editor: David Dodell, D.M.D.
+    10250 North 92nd Street, Suite 210, Scottsdale, Arizona 85258-4599 USA
+                          Telephone +1 (602) 860-1121
+                              FAX +1 (602) 451-1165
+
+Compilation Copyright 1993 by David Dodell,  D.M.D.  All  rights  Reserved.  
+License  is  hereby  granted  to republish on electronic media for which no 
+fees are charged,  so long as the text of this copyright notice and license 
+are attached intact to any and all republished portion or portions.  
+
+The Health Info-Com Network Newsletter is  distributed  biweekly.  Articles 
+on  a medical nature are welcomed.  If you have an article,  please contact 
+the editor for information on how to submit it.  If you are  interested  in 
+joining the automated distribution system, please contact the editor.  
+
+E-Mail Address:
+                                    Editor:  
+                          Internet: david@stat.com
+                              FidoNet = 1:114/15
+                           Bitnet = ATW1H@ASUACAD 
+LISTSERV = MEDNEWS@ASUACAD.BITNET (or internet: mednews@asuvm.inre.asu.edu) 
+                         anonymous ftp = vm1.nodak.edu
+               Notification List = hicn-notify-request@stat.com
+                 FAX Delivery = Contact Editor for information
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+                       T A B L E   O F   C O N T E N T S
+
+1.  Comments & News from the Editor
+     OCR / Scanner News ...................................................  1
+
+2.  Centers for Disease Control and Prevention - MMWR
+     [16 April 1993] Emerging Infectious Diseases .........................  3
+     Outbreak of E. coli Infections from Hamburgers .......................  5
+     Use of Smokeless Tobacoo Among Adults ................................ 10
+     Gonorrhea ............................................................ 14
+     Impact of Adult Safety-Belt Use on Children less than 11 years Age ... 17
+     Publication of CDC Surveillance Summaries ............................ 21
+
+3.  Clinical Research News
+     High Tech Assisted Reproductive Technologies ......................... 24
+
+4.  Articles
+     Low Levels Airborne Particles Linked to Serious Asthma Attacks ....... 29
+     NIH Consensus Development Conference on Melanoma ..................... 31
+     National Cancer Insitute Designated Cancer Centers ................... 32
+
+5.  General Announcments
+     UCI Medical Education Software Repository ............................ 40
+
+6.  AIDS News Summaries
+     AIDS Daily Summary April 12 to April 15, 1993 ........................ 41
+
+7.  AIDS/HIV Articles
+     First HIV Vaccine Trial Begins in HIV-Infected Children .............. 47
+     New Evidence that the HIV Can Cause Disease Independently ............ 50
+     Clinical Consultation Telephone Service for AIDS ..................... 52
+
+HICNet Medical Newsletter                                            Page    i
+Volume  6, Number 10                                           April 20, 1993
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+                        Comments & News from the Editor
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+I would like to continue to thank everyone who has sent in a donation for the 
+Mednews OCR/Scanner Fund.  We have reached our goal!  A Hewlett Packard
+Scanjet IIp was purchased this week.
+
+Thank you to the following individuals whose contributions I just received:
+
+John Sorenson
+Carol Sigelman
+Carla Moore
+Barbara Moose
+Judith Schrier
+
+Again, thank you to all who gave!
+
+I have been using Wordscan Plus for the past couple of weeks and would like to 
+review the product.  Wordscan Plus is a product of Calera Recognition Systems.  
+It runs under Windows 3.1 and supports that Accufont Technology of the Hewlett 
+Packard Scanners.  
+
+When initially bringing up the software, it lets you select several options; 
+(1) text / graphics (2) input source ie scanner, fax file, disk file (3) 
+automatic versus manual decomposition of the scanned image. 
+
+I like manual decomposition since the software then lets me select which 
+parts of the document I would like scanned, and in what order.
+
+Once an image is scanned, you can bring up the Pop-Up image verification.  The 
+software gives you two "errors" at this point.  Blue which are words that were 
+converted reliability, but do not match anything in the built-in dictionary.  
+Yellow shade, which are words that Wordscan Plus doesn't think it converted 
+correctly at all.  I have found that the software should give itself more 
+credit.  It is usually correct, instead of wrong.  If a word is shaded blue, 
+you can add it to your personal dictionary.  The only problem is the personal 
+dictionary will only handle about 200 words.  I find this to be very limited, 
+considering how many medical terms are not in a normal dictionary. 
+
+After a document is converted, you can save it in a multitude of word 
+processor formats.  Also any images that were captured can be stored in a 
+seperate TIFF or PCX file format.
+
+I was extremely impressed on the percent accuracy for fax files.  I use 
+
+HICNet Medical Newsletter                                              Page  1
+Volume  6, Number 10                                           April 20, 1993
+
+an Intel Satisfaxtion card, which stores incoming faxs in a PCX/DCX format.  
+While most of my faxes were received in "standard" mode (200x100 dpi), the 
+accuracy of Wordscan Plus was excellent. 
+
+Overall, a very impressive product.  The only fault I could find is the 
+limitations of the size of the user dictionary.  200 specialized words is just 
+too small. 
+
+If anyone has any specific questions, please do not hesitate to send me email.
+
+HICNet Medical Newsletter                                              Page  2
+Volume  6, Number 10                                           April 20, 1993
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+               Centers for Disease Control and Prevention - MMWR
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+                         Emerging Infectious Diseases
+                         ============================
+                   SOURCE: MMWR 42(14)   DATE: Apr 16, 1993
+
+                                 Introduction
+
+     Despite predictions earlier this century that infectious diseases would 
+soon be eliminated as a public health problem (1), infectious diseases remain 
+the major cause of death worldwide and a leading cause of illness and death in 
+the United States. Since the early 1970s, the U.S. public health system has 
+been challenged by a myriad of newly identified pathogens and syndromes (e.g., 
+Escherichia coli O157:H7, hepatitis C virus, human immunodeficiency virus, 
+Legionnaires disease, Lyme disease, and toxic shock syndrome). The incidences 
+of many diseases widely presumed to be under control, such as cholera, 
+malaria, and tuberculosis (TB), have increased in many areas. Furthermore, 
+control and prevention of infectious diseases are undermined by drug 
+resistance in conditions such as gonorrhea, malaria, pneumococcal disease, 
+salmonellosis, shigellosis, TB, and staphylococcal infections (2). Emerging 
+infections place a disproportionate burden on immunocompromised persons, those 
+in institutional settings (e.g., hospitals and child day care centers), and 
+minority and underserved populations. The substantial economic burden of 
+emerging infections on the U.S. health-care system could be reduced by more 
+effective surveillance systems and targeted control and prevention programs 
+(3). 
+     This issue of MMWR introduces a new series, "Emerging Infectious 
+Diseases." Future articles will address these diseases, as well as 
+surveillance, control, and prevention efforts by health-care providers and 
+public health officials. This first article updates the ongoing investigation 
+of an outbreak of E. coli O157:H7 in the western United States (4). 
+
+References
+
+1. Burnet M. Natural history of infectious disease. Cambridge, England: 
+Cambridge University Press, 1963. 
+
+2. Kunin CM. Resistance to antimicrobial drugs -- a worldwide calamity. Ann 
+Intern Med 1993;118:557-61. 
+
+3. Lederberg J, Shope RE, Oaks SC Jr, eds. Emerging infections: microbial 
+threats to health in the United States. Washington, DC: National Academy 
+Press, 1992. 
+
+HICNet Medical Newsletter                                              Page  3
+Volume  6, Number 10                                           April 20, 1993
+
+4. CDC. Preliminary report: foodborne outbreak of Escherichia coli O157:H7 
+infections from hamburgers --western United States, 1993. MMWR 1993;42:85-6.
+
+HICNet Medical Newsletter                                              Page  4
+Volume  6, Number 10                                           April 20, 1993
+
+            Update: Multistate Outbreak of Escherichia coli O157:H7
+             Infections from Hamburgers -- Western United States,
+                                   1992-1993
+            =======================================================
+                   SOURCE: MMWR 42(14)   DATE: Apr 16, 1993
+
+     From November 15, 1992, through February 28, 1993, more than 500 
+laboratory-confirmed infections with E. coli O157:H7 and four associated 
+deaths occurred in four states -- Washington, Idaho, California, and Nevada. 
+This report summarizes the findings from an ongoing investigation (1) that 
+identified a multistate outbreak resulting from consumption of hamburgers from 
+one restaurant chain. Washington 
+     On January 13, 1993, a physician reported to the Washington Department of 
+Health a cluster of children with hemolytic uremic syndrome (HUS) and an 
+increase in emergency room visits for bloody diarrhea. During January 16-17, a 
+case-control study comparing 16 of the first cases of bloody diarrhea or 
+postdiarrheal HUS identified with age- and neighborhood-matched controls 
+implicated eating at chain A restaurants during the week before symptom onset 
+(matched odds ratio OR=undefined; lower confidence limit=3.5). On January 
+18, a multistate recall of unused hamburger patties from chain A restaurants 
+was initiated. 
+     As a result of publicity and case-finding efforts, during January-
+February 1993, 602 patients with bloody diarrhea or HUS were reported to the 
+state health department. A total of 477 persons had illnesses meeting the case 
+definition of culture-confirmed E. coli O157:H7 infection or postdiarrheal HUS 
+(Figure 1). Of the 477 persons, 52 (11%) had close contact with a person with 
+confirmed E. coli O157:H7 infection during the week preceding onset of 
+symptoms. Of the remaining 425 persons, 372 (88%) reported eating in a chain A 
+restaurant during the 9 days preceding onset of symptoms. Of the 338 patients 
+who recalled what they ate in a chain A restaurant, 312 (92%) reported eating 
+a regular-sized hamburger patty. Onsets of illness peaked from January 17 
+through January 20. Of the 477 casepatients, 144 (30%) were hospitalized; 30 
+developed HUS, and three died. The median age of patients was 7.5 years 
+(range: 0-74 years). Idaho 
+     Following the outbreak report from Washington, the Division of Health, 
+Idaho Department of Health and Welfare, identified 14 persons with culture-
+confirmed E. coli O157:H7 infection, with illness onset dates from December 
+11, 1992, through February 16, 1993 (Figure 2A). Four persons were 
+hospitalized; one developed HUS. During the week preceding illness onset, 13 
+(93%) had eaten at a chain A restaurant. California 
+     In late December, the San Diego County Department of Health Services was 
+notified of a child with E. coli O157:H7 infection who subsequently died. 
+Active surveillance and record review then identified eight other persons with 
+E. coli O157:H7 infections or HUS from mid-November through mid-January 1993. 
+Four of the nine reportedly had recently eaten at a chain A restaurant and 
+
+HICNet Medical Newsletter                                              Page  5
+Volume  6, Number 10                                           April 20, 1993
+
+four at a chain B restaurant in San Diego. After the Washington outbreak was 
+reported, reviews of medical records at five hospitals revealed an overall 27% 
+increase in visits or admissions for diarrhea during December 1992 and January 
+1993 compared with the same period 1 year earlier. A case was defined as 
+postdiarrheal HUS, bloody diarrhea that was culture negative or not cultured, 
+or any diarrheal illness in which stool culture yielded E. coli O157:H7, with 
+onset from November 15, 1992, through January 31, 1993. 
+     Illnesses of 34 patients met the case definition (Figure 2B). The 
+outbreak strain was identified in stool specimens of six patients. Fourteen 
+persons were hospitalized, seven developed HUS, and one child died. The median 
+age of case-patients was 10 years (range: 1-58 years). A case-control study of 
+the first 25 case-patients identified and age- and sex-matched community 
+controls implicated eating at a chain A restaurant in San Diego (matched 
+OR=13; 95% confidence interval CI=1.7-99). A study comparing case-patients 
+who ate at chain A restaurants with well meal companions implicated regular-
+sized hamburger patties (matched OR=undefined; lower confidence limit=1.3). 
+Chain B was not statistically associated with illness. Nevada 
+     On January 22, after receiving a report of a child with HUS who had eaten 
+at a local chain A restaurant, the Clark County (Las Vegas) Health District 
+issued a press release requesting that persons with recent bloody diarrhea 
+contact the health department. A case was defined as postdiarrheal HUS, bloody 
+diarrhea that was culture negative or not cultured, or any diarrheal illness 
+with a stool culture yielding the Washington strain of E. coli O157:H7, with 
+onset from December 1, 1992, through February 7, 1993. Because local 
+laboratories were not using sorbitol MacConkey (SMAC) medium to screen stools 
+for E. coli O157:H7, this organism was not identified in any patient. After 
+SMAC medium was distributed, the outbreak strain was detected in the stool of 
+one patient 38 days after illness onset. 
+     Of 58 persons whose illnesses met the case definition (Figure 2C), nine 
+were hospitalized; three developed HUS. The median age was 30.5 years (range: 
+0-83 years). Analysis of the first 21 patients identified and age- and sex-
+matched community controls implicated eating at a chain A restaurant during 
+the week preceding illness onset (matched OR=undefined; lower confidence 
+limit=4.9). A case-control study using well meal companions of case-patients 
+also implicated eating hamburgers at chain A (matched OR=6.0; 95% CI=0.7-
+49.8). Other Investigation Findings 
+     During the outbreak, chain A restaurants in Washington linked with cases 
+primarily were serving regular-sized hamburger patties produced on November 
+19, 1992; some of the same meat was used in "jumbo" patties produced on 
+November 20, 1992. The outbreak strain of E. coli O157:H7 was isolated from 11 
+lots of patties produced on those two dates; these lots had been distributed 
+to restaurants in all states where illness occurred. Approximately 272,672 
+(20%) of the implicated patties were recovered by the recall. 
+     A meat traceback by a CDC team identified five slaughter plants in the 
+United States and one in Canada as the likely sources of carcasses used in the 
+
+HICNet Medical Newsletter                                              Page  6
+Volume  6, Number 10                                           April 20, 1993
+
+contaminated lots of meat and identified potential control points for reducing 
+the likelihood of contamination. The animals slaughtered in domestic slaughter 
+plants were traced to farms and auctions in six western states. No one 
+slaughter plant or farm was identified as the source. 
+     Further investigation of cases related to secondary transmission in 
+families and child day care settings is ongoing. 
+
+Reported by: M Davis, DVM, C Osaki, MSPH, Seattle-King County Dept of Public 
+Health; D Gordon, MS, MW Hinds, MD, Snohomish Health District, Everett; K 
+Mottram, C Winegar, MPH, Tacoma-Pierce County Health Dept; ED Avner, MD, PI 
+Tarr, MD, Dept of Pediatrics, D Jardine, MD, Depts of Anesthesiology and 
+Pediatrics, Univ of Washington School of Medicine and Children's Hospital and 
+Medical Center, Seattle; M Goldoft, MD, B Bartleson, MPH; J Lewis, JM 
+Kobayashi, MD, State Epidemiologist, Washington Dept of Health. G Billman, MD, 
+J Bradley, MD, Children's Hospital, San Diego; S Hunt, P Tanner, RES, M 
+Ginsberg, MD, San Diego County Dept of Health Svcs; L Barrett, DVM, SB Werner, 
+MD, GW Rutherford, III, MD, State Epidemiologist, California Dept of Health 
+Svcs. RW Jue, Central District Health Dept, Boise; H Root, Southwest District 
+Health Dept, Caldwell; D Brothers, MA, RL Chehey, MS, RH Hudson, PhD, Div of 
+Health, Idaho State Public Health Laboratory, FR Dixon, MD, State 
+Epidemiologist, Div of Health, Idaho Dept of Health and Welfare. DJ Maxson, 
+Environmental Epidemiology Program, L Empey, PA, O Ravenholt, MD, VH Ueckart, 
+DVM, Clark County Health District, Las Vegas; A DiSalvo, MD, Nevada State 
+Public Health Laboratory; DS Kwalick, MD, R Salcido, MPH, D Brus, DVM, State 
+Epidemiologist, Div of Health, Nevada State Dept of Human Resources. Center 
+for Food Safety and Applied Nutrition, Food and Drug Administration. Food 
+Safety Inspection Svc, Animal and Plant Health Inspection Svc, US Dept of 
+Agriculture

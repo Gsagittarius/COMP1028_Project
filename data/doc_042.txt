@@ -1,0 +1,367 @@
+Privacy & Anonymity on the Internet FAQ (1 of 3)
+
+Archive-name: net-privacy/part1
+Last-modified: 1993/3/3
+Version: 2.1
+
+IDENTITY, PRIVACY, and ANONYMITY on the INTERNET
+================================================
+
+(c) 1993 L. Detweiler.  Not for commercial use except by permission
+from author, otherwise may be freely copied.  Not to be altered. 
+Please credit if quoted.
+
+SUMMARY
+=======
+
+Information on email and account privacy, anonymous mailing and 
+posting, encryption, and other privacy and rights issues associated
+with use of the Internet and global networks in general.
+
+(Search for <#.#> for exact section. Search for '_' (underline) for
+next section.)
+
+PART 1
+====== (this file)
+
+Identity
+--------
+<1.1> What is `identity' on the internet?
+<1.2> Why is identity (un)important on the internet?
+<1.3> How does my email address (not) identify me and my background?
+<1.4> How can I find out more about somebody from their email address?
+<1.5> Why is identification (un)stable on the internet? 
+<1.6> What is the future of identification on the internet?
+
+Privacy
+-------
+<2.1> What is `privacy' on the internet?
+<2.2> Why is privacy (un)important on the internet?
+<2.3> How (in)secure are internet networks?
+<2.4> How (in)secure is my account?
+<2.5> How (in)secure are my files and directories?
+<2.6> How (in)secure is X Windows?
+<2.7> How (in)secure is my email?
+<2.8> How am I (not) liable for my email and postings?
+<2.9> How do I provide more/less information to others on my identity?
+<2.10> Who is my sysadmin?  What does s/he know about me?
+<2.11> Why is privacy (un)stable on the internet?
+<2.12> What is the future of privacy on the internet?
+
+Anonymity
+---------
+<3.1> What is `anonymity' on the internet?
+<3.2> Why is `anonymity' (un)important on the internet?
+<3.3> How can anonymity be protected on the internet?
+<3.4> What is `anonymous mail'?
+<3.5> What is `anonymous posting'?
+<3.6> Why is anonymity (un)stable on the internet?
+<3.7> What is the future of anonymity on the internet?
+
+PART 2
+====== (next file)
+
+Resources
+---------
+
+<4.1> What UNIX programs are related to privacy?
+<4.2> How can I learn about or use cryptography?
+<4.3> What is the cypherpunks mailing list?
+<4.4> What are some privacy-related newsgroups?  FAQs?
+<4.5> What is internet Privacy Enhanced Mail (PEM)?
+<4.6> What are other Request For Comments (RFCs) related to privacy?
+<4.7> How can I run an anonymous remailer?
+<4.8> What are references on privacy in email?
+<4.9> What are some email, Usenet, and internet use policies?
+<4.10> What is the MIT ``CROSSLINK'' anonymous message TV program?
+
+Miscellaneous
+-------------
+
+<5.1> What is ``digital cash''?
+<5.2> What is a ``hacker'' or ``cracker''?
+<5.3> What is a ``cypherpunk''?
+<5.4> What is `steganography' and anonymous pools?
+<5.5> What is `security through obscurity'?
+<5.6> What are `identity daemons'?
+<5.7> What standards are needed to guard electronic privacy?
+
+Issues
+------
+
+<6.1> What is the Electronic Frontier Foundation (EFF)?
+<6.2> Who are Computer Professionals for Social Responsibility (CPSR)?
+<6.3> What was `Operation Sun Devil' and the Steve Jackson Game case?
+<6.4> What is Integrated Services Digital Network (ISDN)?
+<6.5> What is the National Research and Education Network (NREN)?
+<6.6> What is the FBI's proposed Digital Telephony Act?
+<6.7> What other U.S. legislation is related to privacy on networks?
+<6.8> What are references on rights in cyberspace?
+<6.9> What is the Computers and Academic Freedom (CAF) archive?
+
+Footnotes
+---------
+
+<7.1> What is the background behind the Internet?
+<7.2> How is Internet `anarchy' like the English language?
+<7.3> Most Wanted list
+<7.4> Change history
+
+PART 3
+====== (last file)
+
+Anonymizing
+-----------
+
+<8.1> What are some known anonymous remailing and posting sites?
+<8.2> What are the responsibilities associated with anonymity?
+<8.3> How do I `kill' anonymous postings?
+<8.4> What is the history behind anonymous posting servers?
+<8.5> What is the value of anonymity?
+<8.6> Should anonymous posting to all groups be allowed?
+<8.7> What should system operators do with anonymous postings?
+<8.8> What is going on with anon.penet.fi maintained by J. Helsingius?
+
+* * *
+
+IDENTITY
+========
+
+_____
+<1.1> What is `identity' on the internet?
+
+  Generally, today people's `identity' on the internet is primarily
+  determined by their email address in the sense that this is their
+  most unchanging 'face' in the electronic realm.   This is your
+  login name qualified by the complete address domain information,
+  for example ``ld231782@longs.lance.colostate.edu''.  People see
+  this address when receiving mail or reading USENET posts from you
+  and in other situations where programs record usage.  Some obsolete
+  forms of addresses (such as BITNET) still persist.
+
+  In email messages, additional information on the path that a message
+  takes is prepended to the message received by the recipient.  This
+  information identifies the chain of hosts involved in the
+  transmission and is a very accurate trace of its origination.  This
+  type of identify-and-forward protocol is also used in the USENET
+  protocol to a lesser extent.  Forging these fields requires
+  corrupted mailing software at sites involved in the forwarding and
+  is very uncommon.  Not so uncommon is forging the chain at the
+  origination point, so that all initial sites in the list are faked
+  at the time the message is created.  Tracing these messages can be
+  difficult or impossible when the initial faked fields are names of
+  real machines and represent real transfer routes.
+
+_____
+<1.2> Why is identity (un)important on the internet?
+
+  The concept of identity is closely intertwined with communication,
+  privacy, and security, which in turn are all critical aspects of
+  computer networks. For example, the convenience of communication
+  afforded by email would be impossible without conventions for
+  identification.  But there are many potential abuses of identity
+  possible that can have very severe consequences, with massive
+  computer networks at the forefront of the issue, which can
+  potentially either exacerbate or solve these problems.
+
+  Verifying that an identity is correct is called `authentication',
+  and one classic example of the problems associated with it is
+  H.G.Well's ``War of the Worlds'' radio broadcast that fooled
+  segments of the population into thinking that an alien invasion was
+  in progress.  Hoaxes of this order are not uncommon on Usenet and
+  forged identities makes them more insidious.  People and their
+  reputations can be assaulted by forgery.
+
+  However, the fluidity of identity on the internet is for some one of
+  its most attractive features. Identity is just as useful as it is
+  harmful.  A professor might carefully explain a topic until he
+  finds he is talking to an undergraduate. A person of a particular
+  occupation may be able to converse with others who might normally
+  shun him.  Some prejudices are erased, but, on the other hand, many
+  prejudices are useful!  A scientist might argue he can better
+  evaluate the findings of a paper as a reviewer if he knows more
+  about the authors.  Likewise, he may be more likely to reject it
+  based on unfair or irrelevant criteria.  On the other side of the
+  connection,  the author may find identities of reviewers useful in
+  exerting pressure for acceptance.
+
+  Identity is especially crucial in establishing and regulating
+  `credit' (not necessarily financial) and `ownership' and `usage'. 
+  Many functions in society demand reliable and accurate techniques
+  for identification. Heavy reliance will be placed on digital
+  authentication as global economies become increasingly electronic. 
+  Many government functions and services are based on identification,
+  and law enforcement frequently hinges on it.  Hence, employees of
+  many government organizations push toward stronger identification
+  structures.  But when does identification invade privacy?
+
+  The growth of the internet is provoking social forces of massive
+  proportions. Decisions made now on issues of identity will affect
+  many future users, especially as the network becomes increasingly
+  global, universal, widespread, and entrenched; and the positive or
+  adverse affects of these actions, intended and inadvertent,  will
+  literally be magnified exponentially.
+
+_____
+<1.3> How does my email address (not) identify me and my background?
+
+  Your email address may contain information that influences people's
+  perceptions of your background.  The address may `identify' you as
+  from a department at a particular university, an employee at a
+  company, or a government worker.  It may contain your last name,
+  initials, or cryptic identification codes independent of both.  In
+  the US some are based on parts of social security numbers.  Others
+  are in the form 'u2338' where the number is incremented in the
+  order that new users are added to the system.
+
+  Standard internet addresses  also can contain information  on your
+  broad geographical location or nationhood.  However, none of this
+  information is guaranteed to be correct or be there at all.  The
+  fields in the domain qualification of the username are based on
+  rather arbitrary organization, such as (mostly invisible) network
+  cabling distributions.  The only point to make is that early fields
+  in the address are more specific (such as specific computer names
+  or local networks) and the later ones the most general (such as
+  continental domains).  Typically the first field is the name of the
+  computer receiving mail.
+
+  Gleaning information from the email address alone is sometimes an
+  inspired art or an inconsistent and futile exercise.  (For more
+  information, see the FAQs on email  addresses and known
+  geographical distributions below.)  However, UNIX utilities exist
+  to aid in the quest (see the question on this).
+
+  Common Suffixes
+  ---------------
+
+  .us    United States
+  .uk    United Kingdom
+  .ca    Canada
+  .fi    Finland
+  .au    Australia
+
+  .edu   university or college
+  .com   commercial organization
+  .org   'other' (e.g. nonprofit organization)
+  .gov   government
+  .mil   military site
+ 
+_____
+<1.4> How can I find out more about somebody with a given email address?
+
+  One simple way is to send email to that address, asking.  Another
+  way is to send mail to the postmaster at that address (i.e.
+  postmaster@address), although the postmaster's job is more to help
+  find user ID's of particular people given their real name and solve
+  mail routing problems.  The sysadmin (i.e. `root@address') may also
+  be able to supply information.  Users with related email address
+  may have information.  However, all of these methods rely on the
+  time and patience of others so use them minimally.
+
+  One of the most basic tools for determining identity over the
+  internet is the UNIX utility 'finger'.  The basic syntax is:
+
+    finger user@here.there.everywhere
+
+  This utility uses communication protocols to query the computer
+  named in the address for information on the user named.  The
+  response is generated completely by the receiving computer and may
+  be in any format.  Possible responses are as follows:
+
+  - A message `unknown host' meaning some aspect of the address is
+    incorrect, two lines with no information and '???'.
+  
+  - A message 'In real life: ???' in which case the receiving computer
+    could not find any kind of a match on the username. The finger
+    utility may return this response in other situations.
+  
+  - A listing of information associated with multiple users. Some
+    computers will search only for matching user IDs, others will
+    attempt to find the username you specified as a substring of all
+    actual full names of users kept in a local database.
+  
+  At some sites 'finger' can be used to get a list of all users on the
+  system with a `finger @address'.  In general this is often
+  considered weak security, however, because `attackers' know valid
+  user ID's to `crack' passwords.
+
+  More information on the fields returned by `finger' is given below. 
+  More information on `finger' and locating people's email addresses
+  is given in the email FAQ (such as the WHOIS lookup utility).  Just
+  as you can use these means to find out about others, they can use
+  them to find out about you.  You can `finger' yourself to find out
+  what is publicly reported by your UNIX system about you.  Be
+  careful when modifying `finger' data; virtually anyone with
+  internet access worldwide can query this information.  In one
+  amazing case, the New York Times writer J. Markoff uncovered the
+  identity of R. Morris, author of the Internet Worm,  through
+  the use of an anonymous tip and 'finger'.  See the book Cyberspace
+  by K. Hafner and J. Markoff.
+
+_____
+<1.5> Why is identification (un)stable on the internet?
+
+  Generally, identity is an amorphous and almost nonexistent concept
+  on the Internet for a variety of reasons.  One is the inherent
+  fluidity of `cyberspace' where people emerge and submerge
+  frequently, and absences are not readily noted in the `community'. 
+  Most people remember faces and voices, the primary means of casual
+  identification in the 'real world'.  The arbitary and cryptic 
+  sequences of letters and digits comprising most email addresses are
+  not particularly noticeable or memorable and far from a unique
+  identification of an individual, who may use multiple accounts on
+  multiple machines anywhere in the world.
+
+  Currently internet users do not really have any great assurances
+  that the messages in email and USENET are from who they appear to
+  be. A person's mailing address is far from an identification of an
+  individual.  
+  
+  - Anyone with access to the account, e.g. they know the password,
+    either legitimately or otherwise, can send mail with that address
+    in the From: line.
+  
+  - Email addresses for an individual tend to change frequently as
+    they switch jobs or make moves inside their organizations. 
+
+  - As part of current mailing protocol standards, forging the From:
+    line in mail messages is a fairly trivial operation for many
+    hackers.
+    
+  The status and path information prepended to messages by
+  intermediate hosts is generally unforgeable. In general, while
+  possible, forgeries are fairly rare on most newsgroups and in
+  email.  Besides these pathological cases abve there are many basic
+  problems with today's internet protocols affecting identification
+  on the internet:
+
+  - Internet mail standards, described in RFC-822, are still evolving
+    rapidly and not entirely orderly.  For example, standards for
+    mail address `munging' or `parsing' tend to vary slightly between
+    sites and frequently mean the difference between finding
+    addresses and bouncing mail.
+  
+  - Domain names and computer names are frequently changed at sites,
+    and there are delays in the propagation of this data.
+  
+  - Addresses cannot be resolved when certain critical computers
+    crash, such as the receiving computer or other computers involved
+    in resolving names into addresses called `nameservers'. 
+  
+  - A whole slew of problems is associated with  `nameservers'; if
+    they are not updated they will not find name addresses, and even
+    the operation of what constitutes `updating' has different
+    interpretations at different sites.
+  
+  The current internet mailing and addressing protocols are slightly
+  anachronistic in that they were created when the network was
+  somewhat obscure and not widespread, with only a fraction of the
+  traffic it now sees.  Today a large proportion of internet traffic
+  is email, comprising  millions of messages.
+
+_____
+<1.6> What is the future of identification on the internet?
+
+  Some new technologies and standards are introducing facial images
+  and voice messages  into mail and these will improve the sense of
+  community that comes from the

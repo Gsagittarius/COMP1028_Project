@@ -1,0 +1,340 @@
+rec.sport.hockey Frequently Asked Questions
+
+Archive-name: hockey-faq
+
+rec.sport.hockey answers to Frequently Asked Questions and other news:
+ 
+Contents:
+
+0. New Info.
+1. NHL
+2. NHL Minor Leagues
+3. College Hockey (North America)
+4. Other leagues (e.g. Europe, Canada Cup tournament)
+5. E-mail files
+6. USENET Hockey Pool
+7. Up-coming Dates
+8. Answers to some frequently asked questions
+9. Miscellaneous
+ 
+ Send comments, suggestions and criticisms regarding this FAQ list via e-
+mail to hamlet@u.washington.edu.
+ 
+--------------------------------------------------------------------------
+ 
+ 0. New Info.
+ 
+ This section will describe additions since the last post so that you can 
+decide if there is anything worth reading. Paragraphs containing new 
+information will be preceded by two asterisks (**).
+
+ 1.: New Anaheim contact, Winnipeg to keep affiliate in Moncton.
+ 2.: New Milwaukee contact, IHL broadcaster of the year named, Rheaume to 
+start against Cyclones, San Diego sets record.
+ 3.: Ticket info included for 1994 NCAA Division I Championships.
+ 4.: World Championship Pool B results listed, Sweden Hockey Games final 
+standings listed, Swedish Elite League final standings listed, new Olypmic 
+Hockey mailing list.
+ 5.: New Montreal mailing list address.
+ 6.: 
+ 7.: 
+ 8.: 
+ 9.: 
+
+--------------------------------------------------------------------------
+ 
+  1. NHL - National Hockey League
+ 
+ For detailed information concerning a team (particularly where to get 
+tickets and merchandise, where to watch games in town....), send e-mail to 
+the net contact(s) for the team.
+
+                             First   # of   Last
+ Team                   Div  Season  Cups   Cup    Net Contacts
+ ---------------------  ---  ------  ----  ------ ----------------------
+**
+ Anaheim Mighty Ducks    -   93-94      -    -    Kris Myers
+                                                  kris@fs2.assist.uci.edu
+ Boston Bruins           A   24-25      5  71-72  
+ Buffalo Sabres          A   70-71      0    -    Jeff Horvath
+                                                  jhorvath@macc.wisc.edu
+ Calgary Flames          S   80-81*     1  88-89  CALDWELL8102@mtroyal.ab.ca
+ Chicago Blackhawks      N   26-27      3  60-61  John Scholvin
+                                                  scholvin@casbah.acns.nwu.edu
+ Detroit Red Wings       N   33-34*     7  54-55  SGLENN@cmsa.gmr.com
+ Edmonton Oilers         S   79-80*     5  89-90  Andrew Scott
+                                                  andrew@idacom.hp.com
+ Hartford Whalers        A   79-80*     0    -    Matthew Olsen
+                                                  dmolsen@athena.mit.edu
+ Los Angeles Kings       S   67-68      0    -    Stan Willis
+                                                  willis@empire.dnet.hac.com
+ Minnesota North Stars   N   67-68*     0    -    Mitch McGowan
+                                                  hamlet@u.washington.edu
+ Montreal Canadiens      A   17-18     22  85-86  
+ New Jersey Devils       P   82-83*     0    -    
+ New York Islanders      P   72-73      4  82-83  Mark Anania
+                                                  ananim@rpi.edu
+ New York Rangers        P   26-27      3  39-40  Paul Romano
+                                                  romano@monolith.bellcore.com
+ Ottawa Senators         A   92-93      0    -    Scott Simpson
+                                                  simpson@bnr.ca
+ Philadelphia Flyers     P   67-68      2  74-75  Pete Clark
+                                                  seth@hos1cad.att.com
+ Pittsburgh Penguins     P   67-68      2  91-92  Lori Iannamico
+                                                  lli+@cs.cmu.edu
+                                                  Thomas Sullivan
+                                                  tms@cs.cmu.edu
+ Quebec Nordiques        A   79-80*     0    -
+ St. Louis Blues         N   67-68      0    -    Joseph Achkar
+                                                  jca2@cec1.wustl.edu
+ San Jose Sharks         S   91-92      0    -    Nelson Lu
+                                                  claudius@leland.stanford.edu
+**
+ South Florida           -   93-94      -    -    
+ Tampa Bay Lightning     N   92-93      0    -    Tom Wilson
+                                                  wilson@eola.cs.ucf.edu
+ Toronto Maple Leafs     N   26-27*    11  66-67  Darryl Gamble
+                                                  darryl@cs.yorku.ca
+ Vancouver Canucks       S   70-71      0    -    Alan Chim
+                                                  chim@sfu.ca
+ Washington Capitals     P   74-75      0    -    David Lu
+                                                  david@eng.umd.edu
+ Winnipeg Jets           S   79-80*     0    -    umturne4@ccu.umanitoba.ca
+ 
+ A=Adams N=Norris P=Patrick S=Smythe
+ 
+ *Calgary: formerly Atlanta Flames (72/73-79/80)
+  Detroit: formerly Detroit Cougars (26/27-29/30) -> Detroit Falcons 
+(30/31-32/33)
+  Edmonton: formerly Alberta Oilers (WHA) (72/73) -> Edmonton Oilers (WHA) 
+(72/73-78/79)
+  Hartford: formerly New England Whalers (WHA) (72/73-78/79)
+  Minnesota: Cleveland Barons were merged with Minnesota for the 1978/79 
+season.
+  New Jersey: formerly Kansas City Scouts (74/75-75/76) -> Colorado 
+Rockies (76/77-81/82)
+  Quebec: formerly Quebec Nordiques (WHA) (72/73-78/79)
+  Toronto: formerly Toronto Arenas (17/18-18/19) -> Toronto St. Patricks 
+(19/20-25/26)
+  Winnipeg: formerly Winnipeg Jets (WHA) (72/73-78/79)
+
+ Teams with mailing lists, see section 5 for addresses: Boston, Buffalo, 
+Los Angeles, Montreal, Philadelphia, Pittsburgh, St. Louis, San Jose, 
+Tampa Bay, Vancouver, Washington.
+
+-----
+ 
+- Schedule
+
+ 1992-1993 Schedule for the NHL
+
+                                 April
+    Sun       Mon       Tue       Wed       Thu       Fri       Sat
++---------+---------+---------+---------+---------+---------+---------+
+!         !         !         !         ! 1       ! 2       ! 3       !
+!         !         !         !         !Min @ Cal!Mon @ Was!Buf @ Bos!
+!         !         !         !         !Det @ Chi!NYI @ NYR!Cal @ SJ !
+!         !         !         !         !Har @ Pit!         !Chi @ StL!
+!         !         !         !         !Que @ Ott!         !Van @ Det!
+!         !         !         !         !Tor @ Phi!         !Win @ Edm!
+!         !         !         !         !Win @ SJ !         !Ott @ Har!
+!         !         !         !         !Van @ TB !         !Min @ LA !
+!         !         !         !         !         !         !Mon @ NYI!
+!         !         !         !         !         !         !NJ  @ Tor!
+!         !         !         !         !         !         !TB  @ Phi!
+!         !         !         !         !         !         !Pit @ Que!
++---------+---------+---------+---------+---------+---------+---------+
+! 4       ! 5       ! 6       ! 7       ! 8       ! 9       !10       !
+!Bos @ Buf!Har @ NYR!Bos @ Que!Edm @ Van!Que @ Bos!Van @ Cal!Bos @ Mon!
+!Cal @ SJ !         !Buf @ Min!Har @ Ott!Chi @ NYI!Pit @ NYR!Buf @ Det!
+!StL @ Chi!         !Cal @ LA !Mon @ Pit!Det @ TB !         !Chi @ TB !
+!Pit @ NJ !         !Edm @ SJ !NYR @ NJ !SJ  @ LA !         !Har @ Que!
+!NYR @ Was!         !NYI @ Was!         !Was @ Phi!         !LA  @ SJ !
+!Van @ Ott!         !Phi @ Win!         !Tor @ Win!         !StL @ Min!
+!         !         !StL @ TB !         !         !         !NJ  @ Was!
+!         !         !         !         !         !         !Ott @ NYI!
+!         !         !         !         !         !         !NYR @ Pit!
+!         !         !         !         !         !         !Phi @ Tor!
++---------+---------+---------+---------+---------+---------+---------+
+!11       !12       !13       !14       !15       !16       !17       !
+!Ott @ Bos!Was @ Mon!Mon @ Buf!Bos @ Ott!Phi @ Buf!         !         !
+!Que @ Buf!NYR @ Phi!Cal @ Edm!NYI @ Har!SJ  @ Cal!         !         !
+!Cal @ Van!         !Chi @ Min!Pit @ NJ !Tor @ Chi!         !         !
+!TB  @ Chi!         !LA  @ Van!Was @ NYR!Min @ Det!         !         !
+!Win @ Edm!         !Ott @ Que!         !Edm @ Win!         !         !
+!Tor @ Har!         !StL @ Tor!         !Har @ NYI!         !         !
+!Min @ StL!         !TB  @ Win!         !Van @ LA !         !         !
+!NYI @ NJ !         !         !         !NJ  @ Pit!         !         !
+!         !         !         !         !TB  @ StL!         !         !
++---------+---------+---------+---------+---------+---------+---------+
+
+ The season will begin on 10/6 and end on 4/15. Playoffs will begin on 
+4/18 and end on or before 6/14. 24 NHL regular season games will be played 
+in non-NHL cities during 92-93 season. Cities: Milwaukee (2), Sacramento 
+(2), Cleveland (2), Indianapolis, Phoenix, Miami, Oklahoma City, Dallas, 
+Atlanta, Cincinnati, Providence, Peoria, Hamilton (4), Saskatoon (4), 
+Halifax.
+
+ Here is a chart showing the number of games between the teams (84 games 
+each):
+
+      N N N P P W   B B H M O Q   C D M S T T   C E L S V W
+      J Y Y h i a   o u a o t u   h e i t B o   a d A J a i
+        I R i t s   s f r n t e   i t n L   r   l m     n n
+      = = = = = =   = = = = = =   = = = = = =   = = = = = =
+ NJ : - 7 7 7 9 7   4 4 4 3 4 4   2 2 2 2 2 2   2 2 2 2 2 2
+ NYI: 7 - 7 9 7 7   4 3 4 4 3 3   2 2 2 3 2 2   2 3 2 2 2 2
+ NYR: 7 7 - 7 7 9   3 4 3 4 3 4   2 2 2 2 3 2   2 2 2 3 2 2
+ Phi: 7 9 7 - 7 7   4 3 3 4 3 4   2 3 2 2 2 2   3 2 2 2 2 2
+ Pit: 9 7 7 7 - 7   5 4 3 3 4 3   2 2 2 2 2 2   2 3 2 2 2 2
+ Was: 7 7 9 7 7 -   3 4 4 3 4 3   3 3 2 2 2 2   2 2 2 2 2 2
+
+ Bos: 4 4 3 4 5 3   - 7 7 9 7 7   2 2 2 2 2 2   2 2 2 2 2 2
+ Buf: 4 3 4 3 4 4   7 - 9 7 7 7   2 2 2 2 2 2   2 2 2 2 3 2
+ Har: 4 4 3 3 3 4   7 9 - 7 7 7   2 2 2 3 2 2   2 2 2 2 2 3
+ Mon: 3 4 4 4 3 3   9 7 7 - 7 7   2 2 2 2 2 2   2 2 3 3 2 2
+ Ott: 4 3 3 3 4 4   7 7 7 7 - 9   2 2 2 2 2 3   2 2 2 2 2 3
+ Que: 4 3 4 4 3 3   7 7 7 7 9 -   2 2 2 2 3 3   2 2 2 2 2 2
+
+ Chi: 2 2 2 2 2 3   2 2 2 2 2 2   - 9 7 7 7 7   3 4 5 3 4 3
+ Det: 2 2 2 3 2 3   2 2 2 2 2 2   9 - 7 7 7 7   4 3 4 4 3 3
+ Min: 2 2 2 2 2 2   2 2 2 2 2 2   7 7 - 9 7 7   4 4 3 3 5 4
+ StL: 2 3 2 2 2 2   2 2 3 2 2 2   7 7 9 - 7 7   4 3 3 3 4 4
+ TB : 2 2 3 2 2 2   2 2 2 2 2 3   7 7 7 7 - 9   3 4 3 4 3 4
+ Tor: 2 2 2 2 2 2   2 2 2 2 3 3   7 7 7 7 9 -   4 3 4 4 3 3
+
+ Cal: 2 2 2 3 2 2   2 2 2 2 2 2   3 4 4 4 3 4   - 7 7 9 7 7
+ Edm: 2 3 2 2 3 2   2 2 2 2 2 2   4 3 4 3 4 3   7 - 7 7 7 9
+ LA : 2 2 2 2 2 2   2 2 2 3 2 2   5 4 3 3 3 4   7 7 - 7 9 7
+ SJ : 2 2 3 2 2 2   2 2 2 3 2 2   3 4 3 3 4 4   9 7 7 - 7 7
+ Van: 2 2 2 2 2 2   2 3 2 2 2 2   4 3 5 4 3 3   7 7 9 7 - 7
+ Win: 2 2 2 2 2 2   2 2 3 2 3 2   3 3 4 4 4 3   7 9 7 7 7 -
+
+ Valerie Hammerl <hammerl@acsu.buffalo.edu> has posted this year's version 
+of nhl.c, a schedule program for NHL games.  For example, users can find 
+out the games played on a certain date or find out the next ten games 
+played by team x. A copy can be obtained by e-mailing 
+<hammerl@acsu.buffalo.edu>
+
+ Following is the neutral site schedule:
+
+ Tue 10/13:  Calgary vs. Minnesota @ Saskatoon
+ Tue 10/20:  Ottawa vs. Toronto @ Hamilton
+ Tue 11/03:  Chicago vs. Washington @ Indianapolis
+ Tue 11/17:  Toronto vs. Quebec @ Hamilton
+ Wed 11/18:  Buffalo vs. New Jersey @ Hamilton
+ Tue 12/01:  Los Angeles vs. Chicago @ Milwaukee
+ Tue 12/08:  Montreal vs. Los Angeles @ Phoenix
+ Wed 12/09:  Tampa Bay vs. New York Rangers @ Miami
+ Sun 12/13:  Edmonton vs. New York Islanders @ Oklahoma City
+ Tue 12/15:  New York Islanders vs. St. Louis @ Dallas
+ Mon 01/04:  San Jose vs. Montreal @ Sacramento
+ Mon 01/18:  Hartford vs. Winnipeg @ Saskatoon
+ Mon 02/08:  Boston vs. Pittsburgh @ Atlanta
+ Mon 02/08:  St. Louis vs. Hartford @ Peoria
+ Tue 02/16:  Philadelphia vs. Calgary @ Cincinnati
+ Sat 02/20:  Quebec vs. Tampa Bay @ Halifax
+ Mon 02/22:  New York Rangers vs. San Jose @ Sacramento
+ Mon 02/22:  Detroit vs. Philadelphia @ Cleveland
+ Tue 02/23:  Winnipeg vs. Ottawa @ Saskatoon
+ Mon 03/01:  Vancouver vs. Buffalo @ Hamilton
+ Thu 03/11:  Minnesota vs. Vancouver @ Saskatoon
+ Tue 03/16:  Washington vs. Detroit @ Milwaukee
+ Tue 03/16:  New Jersey vs. Boston @ Providence  *
+ Sun 03/21:  Pittsburgh vs. Edmonton @ Cleveland
+
+ * Location subject to change
+
+NHL Playoff Schedule:
+
+Wales Conference Division Semifinals: April 18, 20, 22, 24, 26*, 28*, 30*
+Campbell Conference Division Semifinals: April 19, 21, 23, 25, 27*, 29*, May 1*
+Wales Conference Division Finals: May 2, 4, 6, 8, 10*, 12*, 14*
+Campbell Conference Division Finals: May 3, 5, 7, 9, 11*, 13*, 15*
+Wales Conference Final: May 16, 18, 20, 22, 24*, 26*, 28*
+Campbell Conference Final: May 17, 19, 21, 23, 25*, 27*, 29*
+Stanley Cup Final: June 1, 3, 5, 7, 9*, 11*, 14*
+
+* - if neccessary
+
+-----
+ 
+- News & Scores
+ 
+ SPIKE (bryan.k.strouse) <bks@cbnewsh.cb.att.com> posts weekday news and 
+box scores (Sunday through Thursday). John P. Curcio 
+<jpc@philabs.philips.com> posts weekend news and box scores. Both maintain 
+e-mail lists for faster delivery.
+ Net contacts post team news as they see/hear/read it.
+ 
+-----
+ 
+- Notable team news (transactions and announcements)
+ 
+ Note that this information is culled from press releases and posts.  It 
+is updated each month and only information currently under discussion or 
+of continuing importance or interest will be listed for more than two 
+postings.
+ 
+ Boston Bruins
+  Boston legislators and the developers proposing a new Boston Garden 
+finally agreed to a deal that puts the 19,000-seat, $160 million project 
+back on track to be finished in September 1995.
+  Right wing Daniel Marois will be sidelined indefinitely following 
+surgery to repair a herniated disc in his back.
+**
+  Sent defenseman Glen Murray to Providence of the American Hockey League.
+
+ Buffalo Sabres
+1-800-333-PUCK (1-800-333-7825)
+  Acquired left winger Bob Errey from Pittsburgh for defenseman Mike 
+Ramsey.
+**
+  Veteran Buffalo Sabres broadcaster Ted Darling will be inducted into the 
+club's Hall of Fame Sunday, April 11.  Darling, who joined the expansion 
+Sabres in 1970, was the team's play-by-play announcer on both television 
+and radio until illness forced him out of the booth during last season.
+**
+  Recalled forwards Viktor Gordiouk and Doug MacDonald from Rochester of 
+American Hockey League.
+
+ Calgary Flames
+  Acquired veteran right wing Greg Paslawski from Philadelphia for future 
+considerations.
+**
+  Recalled center Todd Harkins and left winger Tomas Forslund from Salt 
+Lake City of International Hockey League.
+
+ Chicago Blackhawks
+        The $175 million, privately financed United Center, scheduled to 
+open in August 1994, will be home to the NBA's Chicago Bulls and NHL's 
+Chicago Blackhawks. The stadium is owned by entities controlled by the two 
+teams. The owners apparently still have not made a decision on whether the 
+old Chicago Stadium will be razed for parking space once the new facility, 
+located directly across the street, opens.
+  Suspended defenseman Craig Muni indefinitely for failing to report 
+following a trade with Edmonton.
+
+ Detroit Red Wings
+  Acquired defenseman Steve Konroyd from Hartford for a sixth-round draft 
+pick.
+  Annnounced the signing of right wing Joe Frederick, their 13th pick in 
+the 1989 National Hockey League entry draft.
+**
+  Two contrite hockey fans have returned the stolen Michigan Sports Hall 
+of Fame plaque honoring Detroit Red Wing great Gordie Howe. The bronze 
+plaque was stolen more than four years ago from Cobo Hall in Detroit, site 
+of the Michigan Hall of Fame.
+
+ Edmonton Oilers
+  Sent forward Esa Tikkanen to the New York Rangers for center Doug 
+Weight.
+  Traded defenseman Craig Muni to Chicago for forward Mike Hudson.
+  NHL commissioner Gary Bettman said the Edmonton Oilers' lease with 
+Northlands Coliseum must be improved if the team is to survive in the 
+city. Edmonton Northlands is a non-profit agency set up by the city to 
+administer exhibition facilities including the Coliseum.  Oilers owner 
+Peter Pocklington calls his lease with Northlands horrendous and has 
+threatened to move the team if he doesn't get a better deal. He makes no 
+money from parking, concessions or building advertising. The 17,313-seat 
+Coliseum also has few of the
